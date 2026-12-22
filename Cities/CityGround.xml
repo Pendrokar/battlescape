@@ -1,0 +1,36 @@
+<CityGround>
+	<!-- The paved ground under the cities (CClientCityGround, Decals/CityGround.fxh): pavement on the blocks and
+	     plazas, asphalt on the streets and roads, the terrain left in the parks and lots. Every value is optional.
+	     The mask textures are baked by Props/Scripts/ProduceCityGround.py. -->
+
+	<!-- The decal material drawing it (made by Props/Scripts/GenerateCityDecalMaterials.py, tuned in the editor): its
+	     colours, roughness and tiling detail are its own. Without it no city ground is drawn. -->
+	<Material Name="Props/City/M_CityGround" />
+
+	<!-- km from the camera to a city's rectangle: drawn under DrawKm, fading out from FadeKm; a mask's textures load
+	     under LoadKm and are freed past FreeKm of every city using it. Seen from high orbit (1000 km). -->
+	<Range DrawKm="1500" FadeKm="1200" LoadKm="1600" FreeKm="2000" />
+
+	<!-- Ground steeper than CosMin (cosine of its slope) keeps the terrain; flatter than CosMax is fully paved. -->
+	<Slope CosMin="0.3" CosMax="0.6" />
+
+	<!-- Puddles on the paved ground and on the road decks of wet planets (Effects/Puddles.fxh; drawn by the city
+	     ground's material and the road surface's, tuned in the editor). A planet's wetness is the Wetness (0 to 1)
+	     of its themes listed here, each weighed by its share of the planet; Frozen (0 to 1) turns the water to ice.
+	     A theme not listed is dry. Override / OverrideFrozen: the same value on every planet, for tuning; under 0,
+	     the themes'.
+	     Weather: that wetness follows the cloud cover over the city nearest the camera (0 to 1, the share of the sky
+	     under cloud there; the weather is fixed on the planet) -- dry under CoverDry, the themes' wetness over
+	     CoverWet -- reached in WetSeconds (getting wet) or DrySeconds (drying) when the nearest city changes. Ice
+	     stays whatever the sky; an Override leaves the weather out.
+	     Sheen: the rain on the ground between the puddles -- under full rain (the planet's whole wetness) the whole
+	     paved surface's roughness drops by SheenRoughness and its albedo darkens by SheenAlbedo, in proportion as the
+	     weather gives less; on a frozen planet the same, as a glaze (black ice); 0 for none. -->
+	<Puddles Override="-1" OverrideFrozen="-1" SheenRoughness="0.6" SheenAlbedo="0.15">
+		<Weather CoverDry="0.25" CoverWet="0.65" WetSeconds="20" DrySeconds="180" />
+		<Theme Name="temperate" Wetness="0.3" />
+		<Theme Name="tropical" Wetness="0.6" />
+		<Theme Name="swamp" Wetness="0.9" />
+		<Theme Name="glacial" Wetness="0.5" Frozen="1" />
+	</Puddles>
+</CityGround>

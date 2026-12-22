@@ -52,13 +52,19 @@
         	<SidesSize X="0.004" Y="0.0030" Z="0.0052" />
             <Offset X="0" Y="0" Z="0" />
             <Mass>1.0</Mass>
-            <Bounce>0.0</Bounce>
-            <Friction>0.2</Friction>
+            <Bounce>0.1</Bounce>
+            <Friction>0.8</Friction>
+            <BounceVel>0.0005</BounceVel>
 			<CollisionScale>5</CollisionScale>
         </PhysicsBody>
 	</CBodyComponent>
 	<CHullComponent>
 		<HitPoints>1000</HitPoints>
+		<!-- Drag defaults to zero, which left a crate falling through an atmosphere with no terminal velocity.
+		     Coefficients match the smallest debris class; the areas are uniform because a tumbling crate has no
+		     preferred face to the airflow. -->
+		<DragCoeffs X="0.06" Y="2" />
+		<DragAreas X="0.8" Y="0.8" Z="0.8" />
 		<DyingDuration>0.0</DyingDuration>
 		<DeathDuration>0.0</DeathDuration>
 		<DeathCredits>0</DeathCredits>

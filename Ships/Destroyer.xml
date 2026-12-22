@@ -1,6 +1,7 @@
 <ActorConfig>
 	<Meta>
 		<ActorType>Ship</ActorType>
+		<SmogSolid>true</SmogSolid>
 		<IsCapShip>true</IsCapShip>
 		<SpawnType>Capship</SpawnType>
 		<IsPlayerSpawnable>true</IsPlayerSpawnable>
@@ -12,6 +13,7 @@
 		<ClassAbbrev>DST</ClassAbbrev>
 		<WorldBoxSize X ="0.28667" Y="0.06373" Z="0.3563" />
 		<IndicatorCornerClassID>1</IndicatorCornerClassID>
+		<PreloadDebug>true</PreloadDebug>
 	</Meta>
 	<CClientNodeComponent>
         <Object Mesh="Ships/SFC-Destroyer/SM_SFC_Destroyer_Lod0" >
@@ -34,6 +36,7 @@
 				<Name>Omni017</Name>
 				<Color X="1.0" Y="0.176471" Z="0.176471" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.097991995513439178467" y="-0.077300138771533966064" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -42,6 +45,7 @@
 				<Name>Omni016</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.12845301628112792969" y="-0.034305185079574584961" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -50,6 +54,7 @@
 				<Name>Omni015</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.12845301628112792969" y="0.031724996864795684814" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -58,6 +63,7 @@
 				<Name>Omni014</Name>
 				<Color X="0.721569" Y="0.870588" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.081526011228561401367" y="0.072024859488010406494" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -66,6 +72,7 @@
 				<Name>Omni013</Name>
 				<Color X="0.721569" Y="0.870588" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.025999994948506355286" y="-0.15143822133541107178" z="-0.02808008342981338501" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -74,6 +81,7 @@
 				<Name>Omni012</Name>
 				<Color X="0.721569" Y="0.870588" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.025999996811151504517" y="-0.15143822133541107178" z="-0.02808008342981338501" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -82,6 +90,7 @@
 				<Name>Omni011</Name>
 				<Color X="0.721569" Y="0.870588" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.025999994948506355286" y="-0.15143822133541107178" z="0.025992807000875473022" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -90,6 +99,7 @@
 				<Name>Omni010</Name>
 				<Color X="0.721569" Y="0.870588" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.025999996811151504517" y="-0.15143822133541107178" z="0.025992807000875473022" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -98,6 +108,7 @@
 				<Name>Spot004</Name>
 				<Color X="0.721569" Y="0.870588" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.0079999975860118865967" y="-0.031648583710193634033" z="-0.027247458696365356445" Type="3dsMax"/>
@@ -110,6 +121,7 @@
 				<Name>Spot003</Name>
 				<Color X="0.721569" Y="0.870588" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.0080000013113021850586" y="-0.031648583710193634033" z="-0.027248000726103782654" Type="3dsMax"/>
@@ -122,6 +134,7 @@
 				<Name>Omni009</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.013999998569488525391" y="0.12831094861030578613" z="-0.016865361481904983521" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -130,6 +143,7 @@
 				<Name>Omni008</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.013999998569488525391" y="0.12831094861030578613" z="-0.016865361481904983521" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -138,6 +152,7 @@
 				<Name>Omni007</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.013999998569488525391" y="0.12831094861030578613" z="0.016992805525660514832" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -146,6 +161,7 @@
 				<Name>Omni006</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.013999998569488525391" y="0.12831094861030578613" z="0.016992805525660514832" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -154,6 +170,7 @@
 				<Name>Omni005</Name>
 				<Color X="1.0" Y="0.176471" Z="0.176471" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.097991995513439178467" y="-0.077300138771533966064" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -162,6 +179,7 @@
 				<Name>Omni004</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.12845294177532196045" y="-0.034305185079574584961" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -170,6 +188,7 @@
 				<Name>Omni003</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.12845294177532196045" y="0.031724996864795684814" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -178,6 +197,7 @@
 				<Name>Omni002</Name>
 				<Color X="0.721569" Y="0.870588" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.081525661051273345947" y="0.072024859488010406494" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -186,6 +206,7 @@
 				<Name>Omni001</Name>
 				<Color X="0.721569" Y="0.870588" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0" y="0.14347606897354125977" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -194,6 +215,7 @@
 				<Name>Spot002</Name>
 				<Color X="0.721569" Y="0.870588" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.0079999975860118865967" y="-0.031648583710193634033" z="0.02724801190197467804" Type="3dsMax"/>
@@ -206,6 +228,7 @@
 				<Name>Spot001</Name>
 				<Color X="0.721569" Y="0.870588" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.0080000013113021850586" y="-0.031648583710193634033" z="0.02724801190197467804" Type="3dsMax"/>
@@ -223,6 +246,7 @@
         <EmissiveIntensity>50000.0</EmissiveIntensity>
 		<ThrustersEmissiveScale>5.0</ThrustersEmissiveScale>
 
+		<DeathCameraDistScale>2.0</DeathCameraDistScale>
 		<DyingExplosions>40</DyingExplosions>
 		<DyingEffect>DyingExplosion</DyingEffect>
 		<DyingEffectScale>0.45</DyingEffectScale>
@@ -307,8 +331,8 @@
 		<SurfaceType>Metal</SurfaceType>
 	</CActorComponent>
 	<CBodyComponent>
-    	<PhysicsBody Type="Mesh" >
-			<CollisionFile>$Dev/Ships/SFC-Destroyer/Collision/f2816f6c.insm</CollisionFile>
+    	<PhysicsBody Type="Convex" >
+			<CollisionFile>$Dev/Ships/SFC-Destroyer/Collision/209c2ccf.insm</CollisionFile>
 			<Dynamic>true</Dynamic>
             <Mass>13500.0</Mass>
             <Collisions>true</Collisions>
@@ -317,15 +341,6 @@
 			<CollisionFile>$Dev/Ships/SFC-Destroyer/Collision/f2816f6c.insm</CollisionFile>
 			<SplitCost>0.001</SplitCost>
 		</HitMesh>
-<!--     	<PhysicsBody Type="Box" >
-        	<SidesSize X ="0.28667" Y="0.06373" Z="0.3563" />
-            <Offset X="0" Y="0.0002928" Z="-0.008" />
-            <Mass>18000.0</Mass>
-            <Collisions>true</Collisions>
-        </PhysicsBody> -->
-<!-- 		<CollisionBody>
-			<CollisionFile>$Dev/Ships/SFC-Destroyer/Collision/f2816f6c.insm</CollisionFile>
-		</CollisionBody> -->
 	</CBodyComponent>
     <CPropulsionComponent>
         <RampUpSpeed>0.2</RampUpSpeed>
@@ -352,35 +367,27 @@
 		<HitPoints>20000</HitPoints>
 		<DeathDuration>18.0</DeathDuration>
 		<DeathTiming>0.0</DeathTiming>
-		<KillCamTiming>3.0</KillCamTiming>
+		<KillCamTiming>10.0</KillCamTiming>
 		<DeathDebrisTiming>5.0</DeathDebrisTiming>
 		<DeathDebrisCount>0</DeathDebrisCount>
 		<DeathDebrisScale>1.0</DeathDebrisScale>
-		<DeathDebris X="-83.7131" Z="-1.83797" Y="0.857503">ShipDebris1</DeathDebris>
-		<DeathDebris X="-43.2575" Z="71.9674" Y="0.857503">ShipDebris2</DeathDebris>
-		<DeathDebris X="27.3437" Z="80.4005" Y="0.857503">ShipDebris3</DeathDebris>
-		<DeathDebris X="79.1102" Z="0.0260509" Y="0.857503">ShipDebris4</DeathDebris>
-		<DeathDebris X="124.19" Z="0" Y="0.857503">ShipDebris5</DeathDebris>
-		<DeathDebris X="0" Z="-79.5174" Y="3.43173">ShipDebris6</DeathDebris>
-		<DeathDebris X="12.4395" Z="1.65329" Y="-18.0485">ShipDebris7</DeathDebris>
-		<DeathDebris X="91.3624" Z="-50.4448" Y="0">ShipDebris8</DeathDebris>
-		<DeathDebris X="0.0590725" Z="-120.126" Y="-16.5578">ShipDebris9</DeathDebris>
 		<DeathCredits>200</DeathCredits>
-		<MainDeathDebrisCount>9</MainDeathDebrisCount>
-		<MainDeathDebris>DestroyerDebris1</MainDeathDebris>
-		<MainDeathDebris>DestroyerDebris2</MainDeathDebris>
-		<MainDeathDebris>DestroyerDebris3</MainDeathDebris>
-		<MainDeathDebris>DestroyerDebris4</MainDeathDebris>
-		<MainDeathDebris>DestroyerDebris5</MainDeathDebris>
-		<MainDeathDebris>DestroyerDebris6</MainDeathDebris>
-		<MainDeathDebris>DestroyerDebris7</MainDeathDebris>
-		<MainDeathDebris>DestroyerDebris8</MainDeathDebris>
-		<MainDeathDebris>DestroyerDebris9</MainDeathDebris>
+		<MainDeathDebris X="-83.7131" Z="-1.83797" Y="0.857503">DestroyerDebris1</MainDeathDebris>
+		<MainDeathDebris X="-43.2575" Z="71.9674" Y="0.857503">DestroyerDebris2</MainDeathDebris>
+		<MainDeathDebris X="27.3437" Z="80.4005" Y="0.857503">DestroyerDebris3</MainDeathDebris>
+		<MainDeathDebris X="79.1102" Z="0.0260509" Y="0.857503">DestroyerDebris4</MainDeathDebris>
+		<MainDeathDebris X="124.19" Z="0" Y="0.857503">DestroyerDebris5</MainDeathDebris>
+		<MainDeathDebris X="0" Z="-79.5174" Y="3.43173">DestroyerDebris6</MainDeathDebris>
+		<MainDeathDebris X="12.4395" Z="1.65329" Y="-18.0485">DestroyerDebris7</MainDeathDebris>
+		<MainDeathDebris X="91.3624" Z="-50.4448" Y="0">DestroyerDebris8</MainDeathDebris>
+		<MainDeathDebris X="0.0590725" Z="-120.126" Y="-16.5578">DestroyerDebris9</MainDeathDebris>
 		<SalvageDebrisCount>2</SalvageDebrisCount>
 		<GriefCredits>60</GriefCredits>
 		<DeathXP>125</DeathXP>
 		<DragCoeffs X="0.0001" Y="0.02" />
 		<DragAreas X="0.7" Y="0.1" Z="1" />
+		<!-- weathervane (CPlanetComponent::weathervaneTorque): Share of the rotation authority at CapSpeed in TestPlanet's sea-level air, 90 degrees off the flight path -->
+		<Weathervane Share="0.3" />
 		<ArmorPoints>3</ArmorPoints>
 
 		<Skin>

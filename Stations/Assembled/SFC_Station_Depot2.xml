@@ -416,16 +416,17 @@
 	<CBodyComponent>
 		<PhysicsBody Type="Static" >
             <Collisions>true</Collisions>
-            <Bounce>0.0</Bounce>
-            <Friction>0.2</Friction>
+            <Bounce>0.1</Bounce>
+            <Friction>0.8</Friction>
+            <BounceVel>0.0005</BounceVel>
         </PhysicsBody>
 	</CBodyComponent>
 	<CHullComponent>
 		<HitPoints>100000000</HitPoints>
 	</CHullComponent>
 	<CEngineComponent>
-		<EnergyPoints>7500</EnergyPoints>
-		<HeatPoints>10000</HeatPoints>
+		<EnergyPoints>70000</EnergyPoints>
+		<HeatPoints>70000</HeatPoints>
 	</CEngineComponent>
     <CHardpointComponent>
 		<Group ID="0" />
@@ -465,5 +466,18 @@
 	<CServerModulesComponent>
 		<MineField>false</MineField>
 		<AsteroidField>false</AsteroidField>
+		<Traffic>
+			<Scale>1.0</Scale>
+			<Class Name="Interceptor" Weight="2.5" />
+			<Class Name="Bomber" Weight="2" />
+			<Class Name="Corvette" Weight="1.5" />
+			<Class Name="Destroyer" Weight="0.8" />
+			<Class Name="Cruiser" Weight="0.4" />
+			<Class Name="Carrier" Weight="0.05" />
+			<Class Name="Hauler" Weight="0.8" />
+			<Class Name="Hades" Weight="2" />
+			<Class Name="Armormite" Weight="1.5" />
+			<Class Name="Skybear" Weight="1" />
+		</Traffic>
 	</CServerModulesComponent>
 </ActorConfig>

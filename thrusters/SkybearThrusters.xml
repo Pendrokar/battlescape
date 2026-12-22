@@ -2,22 +2,61 @@
 
     <MLQ>4096.0</MLQ>
 
+    <!-- Group 0: the two main engines in the tail. -->
     <Group ID="0" DeltaIntensity="5.0" AngAccFactor="1.0" >
 		<Range>1.5</Range>
-        <Light Intensity="200000.0" Offset="0.00060" >
+        <Light Intensity="200000.0" SourceRadius="0.00045" Offset="0.00060" >
             <Color X="0.05" Y="0.3" Z="1.0" />
             <FadingSize Min="0.1" Max="0.2" />
         </Light>
-        <Particles Name="ParticleEffects/Thrusters/P_SmallShipThruster" SizeScale="1.0" UseMeshParticles="true" Intensity="150000.0" Offset="-0.0012" />
+        <Particles Name="ParticleEffects/Thrusters/P_SmallShipThruster" SizeScale="2.0" UseMeshParticles="true" Intensity="150000.0" Offset="-0.0012" />
     </Group>
 
+    <!-- Group 1: the two retros in the nose, braking. -->
     <Group ID="1" DeltaIntensity="5.0" AngAccFactor="1.0" >
 		<Range>0.8</Range>
-        <Light Intensity="50000.0" Offset="0.00100" >
+        <Light Intensity="50000.0" SourceRadius="0.00023" Offset="0.00100" >
             <Color X="0.77" Y="0.91" Z="1" />
             <FadingSize Min="0.1" Max="0.2" />
         </Light>
-        <Particles Name="ParticleEffects/Thrusters/P_Mjet" SizeScale="0.02" />
+        <Particles Name="ParticleEffects/Thrusters/P_Mjet" SizeScale="0.04" />
     </Group>
+
+    <!-- Group 2: the four lift jets under the pods, two a side. -->
+    <Group ID="2" DeltaIntensity="5.0" AngAccFactor="1.0" >
+		<Range>0.8</Range>
+        <Light Intensity="80000.0" SourceRadius="0.00030" Offset="0.00080" >
+            <Color X="0.77" Y="0.91" Z="1" />
+            <FadingSize Min="0.1" Max="0.2" />
+        </Light>
+        <Particles Name="ParticleEffects/Thrusters/P_Mjet" SizeScale="0.06" />
+    </Group>
+
+    <Thruster ID="0" Name="s_Main-Port" GroupID="0" CustomOrientation="true" >
+		<Direction X="0" Y="0" Z="-1" />
+	</Thruster>
+    <Thruster ID="1" Name="s_Main-Star" GroupID="0" CustomOrientation="true" >
+		<Direction X="0" Y="0" Z="-1" />
+	</Thruster>
+
+    <Thruster ID="2" Name="s_Retro-Port" GroupID="1" CustomOrientation="true" >
+		<Direction X="0" Y="0" Z="1" />
+	</Thruster>
+    <Thruster ID="3" Name="s_Retro-Star" GroupID="1" CustomOrientation="true" >
+		<Direction X="0" Y="0" Z="1" />
+	</Thruster>
+
+    <Thruster ID="4" Name="s_Lift-FWD-Port" GroupID="2" CustomOrientation="true" >
+		<Direction X="0" Y="-1" Z="0" />
+	</Thruster>
+    <Thruster ID="5" Name="s_Lift-FWD-Star" GroupID="2" CustomOrientation="true" >
+		<Direction X="0" Y="-1" Z="0" />
+	</Thruster>
+    <Thruster ID="6" Name="s_Lift-AFT-Port" GroupID="2" CustomOrientation="true" >
+		<Direction X="0" Y="-1" Z="0" />
+	</Thruster>
+    <Thruster ID="7" Name="s_Lift-AFT-Star" GroupID="2" CustomOrientation="true" >
+		<Direction X="0" Y="-1" Z="0" />
+	</Thruster>
 
 </ThrustModel>

@@ -19,6 +19,7 @@
 				<Name>low2</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>3000000</Lumens>
+				<SourceRadius>0.000954</SourceRadius>
 				<position x="-0.04823200032114982605" y="0.13733290135860443115" z="0.16031080484390258789" Type="3dsMax"/>
 				<Cutoff>1024.0</Cutoff>
 			</Light>
@@ -27,6 +28,7 @@
 				<Name>low4</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>3000000</Lumens>
+				<SourceRadius>0.000954</SourceRadius>
 				<position x="0.048232268542051315308" y="0.13733290135860443115" z="0.16031080484390258789" Type="3dsMax"/>
 				<Cutoff>1024.0</Cutoff>
 			</Light>
@@ -74,6 +76,9 @@
 			<ServerModule>
 				<CreditsReward>20</CreditsReward>
 				<OnDestroyedPopupText>Server_Destroyed_Module_DefenseTower_Text_Self</OnDestroyedPopupText>
+				<DeathEffectName>ModuleDeathDefenseTower</DeathEffectName>
+				<DeathEffectScale>2.0</DeathEffectScale>
+				<DeathEffectOffset X="0" Y="0.15" Z="0" />
 			</ServerModule>
 		</TransformNode>
 	</Condition>

@@ -7,7 +7,7 @@
 		    <LOD Level="4" Mesh="Structures/SFC-Factory/SM_SFC_Factory_GunTower_Lod4" />
 		    <LOD Level="5" Mesh="Structures/SFC-Factory/SM_SFC_Factory_GunTower_Lod5" />
 		    <LOD Level="6" Mesh="Structures/SFC-Factory/SM_SFC_Factory_GunTower_Lod6" />
-		    <LODPower>0.5</LODPower>
+		    <LODPower>0.6</LODPower>
 			<RejectionSize>0.005</RejectionSize>
 		
 		     <PhysicsBody Type="Mesh" >
@@ -57,6 +57,9 @@
 			<ServerModule>
 				<CreditsReward>20</CreditsReward>
 				<OnDestroyedPopupText>Server_Destroyed_Module_DefenseTower_Text_Self</OnDestroyedPopupText>
+				<DeathEffectName>ModuleDeathDefenseTower</DeathEffectName>
+				<DeathEffectScale>2.0</DeathEffectScale>
+				<DeathEffectOffset X="0" Y="0.2" Z="0" />
 			</ServerModule>
 		</TransformNode>
 	</Condition>

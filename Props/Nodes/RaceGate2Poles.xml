@@ -5,8 +5,9 @@
             <PhysicsBody Type="Mesh" >
                 <CollisionFile>$Dev/Props/RaceGates/Models/9fc03f30.insm</CollisionFile>
                 <Collisions>true</Collisions>
-                <Bounce>0.25</Bounce>
-                <Friction>0.01</Friction>
+                <Bounce>0.1</Bounce>
+                <Friction>0.8</Friction>
+                <BounceVel>0.0005</BounceVel>
             </PhysicsBody>
 			<Module>
 		        <Class>Indestructible</Class>
@@ -19,8 +20,9 @@
             <PhysicsBody Type="Mesh" >
                 <CollisionFile>$Dev/Props/RaceGates/Models/9fc03f30.insm</CollisionFile>
                 <Collisions>true</Collisions>
-                <Bounce>0.25</Bounce>
-                <Friction>0.01</Friction>
+                <Bounce>0.1</Bounce>
+                <Friction>0.8</Friction>
+                <BounceVel>0.0005</BounceVel>
             </PhysicsBody>
 			<Module>
 		        <Class>Indestructible</Class>

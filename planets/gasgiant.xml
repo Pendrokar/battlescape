@@ -25,25 +25,56 @@
 	</CClientActorComponent>
 	<CBodyComponent>
 	</CBodyComponent>
+	<CServerPlanetComponent>
+		<StationOrbit AltMin="60.0" AltMax="350.0" />
+	</CServerPlanetComponent>
 	<CPlanetComponent>
 		<Type>GasGiant</Type>
+		<IsAuthored>true</IsAuthored>
 		<Radius>78000.0</Radius>
 		<RotationSpeed Value="0.0" />
         <GravityMass>3.485e23</GravityMass>
 		<Atmosphere>
-			<Density>1000.0</Density>
-			<Decay>0.2</Decay>
+			<Density>38.56</Density>
+			<Decay>0.025</Decay>
+			<DensityMax>1000</DensityMax>
 		</Atmosphere>
 	</CPlanetComponent>
 	<CClientPlanetComponent>
 	    <Atmosphere State="true" >
-	        <Thickness Value="2000.0" />
+	        <Thickness Value="1200.0" />
 	        <BetaR Red="0.0004" Green="0.001" Blue="0.02" />
-	        <HR Value="200.0" />
-	        <BetaMSca Red="0.0" Green="0.0" Blue="0.0" />
-	        <BetaMEx Red="0.0" Green="0.0" Blue="0.0" />
-	        <HM Value="8" />
+	        <HR Value="120.0" />
+	        <BetaMSca Red="0.005" Green="0.012" Blue="0.030" />
+	        <HM Value="13" />
 	        <G Value="0.75" />
+			<Fog State="true">
+				<Density Value="0.03" />
+				<ScaleHeight Value="64" />
+				<G Value="0.73" />
+				<Albedo Value="0.95" />
+				<Tint Red="0.13" Green="0.3" Blue="0.6" />
+				<Intensity Value="1.0" />
+			</Fog>
+			<Clouds2 State="false" Seed="4321" Bottom="0" Top="400">
+				<Weather Scale="4000" Coverage="0.35" Bands="1.0" Resolution="2048" Generator="Flow" Jets="1.0" Eddies="1.0" JetWaves="5" Fronts="1.0" Cells="1.0" Veils="1.0" Cyclones="3.0" TropicalStorms="3.0" />
+				<Density Value="2.0" />
+				<Shape Scale="100.0" Detail="10.0" />
+				<Type Min="0.0" Max="1.0" />
+				<Albedo Value="0.98" />
+				<Volume State="true">
+					<Regions Curve="1.0" WidthBase="0.12" WidthTop="0.35" Weather="0.5" WeatherState="true" />
+					<Masses State="true" Scale="2500.0" Flat="3.0" />
+					<Billows State="false" Scale="250.0" Flat="1.2" Amplitude="0.0" />
+					<Large State="false" Scale="500.0" Flat="2.5" Erosion="0.35" />
+					<Small State="false" Flat="3.0" Fringe="0.5" />
+					<BaseDeck State="true" />
+					<Detail State="true" />
+					<Storms State="false" Scale="150.0" Share="0.0" TopMin="0.7" TopMax="1.0" Anvil="3.0" Lean="0.2" Coverage="0.62" />
+					<DeepTint Red="0.9" Green="1.0" Blue="0.8" Curve="1.0" />
+					<TopTint Red="1.0" Green="0.96" Blue="0.88" />
+				</Volume>
+			</Clouds2>
 	    </Atmosphere>
 	    <Cloud LayerID="0" State="true" Transparent="true" >
 	        <Altitude Value="80.0" />
@@ -187,7 +218,7 @@
                 <Key Param="1.0" X="0.125" Y="0.325" Z="0.375" W="1" />
             </ColorTable>
 	    </Cloud>
-		<WindGrid ID="0" >
+  		<WindGrid ID="0" >
 			<MinAltitude>8.0</MinAltitude>
 			<MeanAltitude>15.0</MeanAltitude>
 			<GridDimension>17</GridDimension>
@@ -197,7 +228,7 @@
 			<DustProbaOffset>2.0</DustProbaOffset>
 			<DustProbaScale>1.0</DustProbaScale>
 			<DustColor X="0.175" Y="0.375" Z="0.325" W="1" />
-			<DustAlpha>2.0</DustAlpha>
+			<DustAlpha>1.0</DustAlpha>
 			<DustAmbient>0.2</DustAmbient>
 			<DustOctaves>6</DustOctaves>
 			<DustLacunarity>2.0</DustLacunarity>
@@ -222,7 +253,7 @@
 			<DustProbaOffset>0.75</DustProbaOffset>
 			<DustProbaScale>3.0</DustProbaScale>
 			<DustColor X="0.45" Y="0.45" Z="0.50" W="1" />
-			<DustAlpha>5.0</DustAlpha>
+			<DustAlpha>2.5</DustAlpha>
 			<DustAmbient>0.2</DustAmbient>
 			<DustOctaves>6</DustOctaves>
 			<DustLacunarity>2.0</DustLacunarity>
@@ -247,7 +278,7 @@
 			<DustProbaOffset>0.5</DustProbaOffset>
 			<DustProbaScale>1.0</DustProbaScale>
 			<DustColor X="0.6" Y="0.55" Z="0.50" W="1" />
-			<DustAlpha>2.0</DustAlpha>
+			<DustAlpha>1.0</DustAlpha>
 			<DustAmbient>0.1</DustAmbient>
 			<DustOctaves>6</DustOctaves>
 			<DustLacunarity>2.0</DustLacunarity>

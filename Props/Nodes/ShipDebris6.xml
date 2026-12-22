@@ -7,8 +7,9 @@
                 <CollisionFile>$Dev/Ships/Debris/5245c0e1.insm</CollisionFile>
 				<CollisionScale>8</CollisionScale>
                 <Collisions>true</Collisions>
-                <Bounce>0.25</Bounce>
-                <Friction>0.01</Friction>
+                <Bounce>0.1</Bounce>
+                <Friction>0.8</Friction>
+                <BounceVel>0.0005</BounceVel>
             </PhysicsBody>
 			<Module>
 		        <Class>Indestructible</Class>
@@ -22,8 +23,9 @@
                 <CollisionFile>$Dev/Ships/Debris/5245c0e1.insm</CollisionFile>
 				<CollisionScale>8</CollisionScale>
                 <Collisions>true</Collisions>
-                <Bounce>0.25</Bounce>
-                <Friction>0.01</Friction>
+                <Bounce>0.1</Bounce>
+                <Friction>0.8</Friction>
+                <BounceVel>0.0005</BounceVel>
             </PhysicsBody>
 			<Module>
 		        <Class>Indestructible</Class>

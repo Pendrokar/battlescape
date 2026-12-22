@@ -1,0 +1,86 @@
+<ShipNames TeamBias="0.35">
+	<!-- Ship names: invented places, kennings, word lists, team themes and per-category templates. Read by
+	     CServerNamePool; reference implementation Docs/Claude/Server/Scripts/NameGenPoC.py. -->
+	<Blocklist>anal, anus, arse, butt, cock, cum, dick, fag, fuck, nazi, nig, piss, rape, shit, slut, tit, twat, wank, hitler, satan, cunt, penis, vagin, porn, sex, jew, gay, homo, kkk, isis</Blocklist>
+	<Famous>Skywalker, Moonwalker, Stormbreaker, Stormbringer, Oathkeeper, Doomhammer, Nightwing, Enterprise, Voyager, Defiant, Excelsior, Galactica, Serenity, Normandy, Rocinante, Nostromo, Sulaco, Executor, Pegasus, Discovery, Intrepid, Endeavour, Challenger, Columbia, Atlantis, Titanic, Bismarck, Yamato, Hood, Nimitz, Arizona</Famous>
+	<Places MidProb="0.35" VowelEndingProb="0.65" MinLen="4" MaxLen="11">
+		<First>Ar, Bel, Cal, Dar, El, Fal, Gal, Hal, Is, Kar, Kes, Lor, Mar, Nor, Or, Pel, Ral, Sar, Tal, Val, Ven, Vor, Zan, Al, Ber, Cor, Dor, Est, Gor, Hel, Kel, Lan, Mer, Nar, Os, Per, Ros, Ser, Tor, Var, Wen, Ath, Bran, Cas, Del, Ern, Fen, Gar, Hes, Ist, Jor, Kal, Lys, Mor, Ner, Ost, Pra, Rhe, Sol, Thal, Ul, Vel, Wes, Zar, Ald, Bren, Cyr, Dra, Ery, Fyr, Hyr, Tev, Cael, Aur, Eld, Iv, Quel, Tir, Tyr, Sev, Nev, Lev, Mal, Ard, Bor, Dun, Gil, Kor, Lum, Myr, Pyr, Rav, Syl, Tam, Vas, Zel, Brev, Cald, Dres, Hald, Karn, Mord, Serr, Vard</First>
+		<Mid>a, e, i, o, an, en, ar, er, el, is, os, al, in, on, ir</Mid>
+		<VowelEndings>ia, is, on, ar, eth, ara, ene, ira, ost, oth, anth, elle, ine, ora, ium, ax, ane, ard, ath, avel, esse, ion, ius, ond, ova, ule, yr, ys, ea, andra, eris, orin, avia, onia, emar, idor, arra, ellis, ador, enna</VowelEndings>
+		<ConsonantEndings>heim, gard, holt, mere, wick, ven, dor, mar, haven, ford, fall, crest, moor, stead, vale, watch, hold, march, spire, wyn, thas, nor, ria, rion, vir, lis, dris, more, bourne, stone, ridge, gate, mont, cairn, fell, tarn, helm, dale</ConsonantEndings>
+		<Pair Last="n" Next="dthwgvfms" />
+		<Pair Last="r" Next="dtmnwhvgfksb" />
+		<Pair Last="l" Next="dtmhwvfgksb" />
+		<Pair Last="s" Next="thwmv" />
+		<Pair Last="d" Next="hwm" />
+		<Pair Last="t" Next="hwm" />
+		<Pair Last="m" Next="bhwf" />
+		<Pair Last="h" Next="w" />
+	</Places>
+	<Kenning>
+		<First>Storm, Night, Dawn, Star, Sun, Iron, Void, Ash, Frost, Fire, Shadow, Thunder, Sky, Sea, Stone, Moon, Wind, Dusk, Light, Doom, Oath, Steel, Ember, Cinder, Gloom, Dread, War, Grave, Wraith, Tide, Wave, Rift, Flame, Gale, Hail, Mist, Sand, Blood, Bone, Rune</First>
+		<Second>breaker, bringer, caller, reaver, bane, forge, fall, hammer, hunter, runner, rider, seeker, striker, walker, warden, watcher, blade, brand, crown, fang, flight, guard, heart, keeper, lance, shield, spear, splitter, stalker, strider, wake, ward, wing, borne, cleaver, render, singer, weaver, sworn, born</Second>
+	</Kenning>
+	<Words Name="quality">Relentless, Resolute, Vigilant, Indomitable, Unyielding, Steadfast, Tenacious, Implacable, Valiant, Dauntless, Formidable, Audacious, Unbowed, Inexorable, Redoubtable, Undaunted, Stalwart, Fearless, Tireless, Unbroken, Remorseless, Merciless, Righteous, Triumphant, Victorious, Illustrious, Venerable, Ardent, Zealous, Vehement, Resplendent, Imperious, Inflexible, Unrelenting, Adamant, Unwavering, Obdurate, Pitiless, Unflinching, Unassailable, Unconquered, Stoic, Swift, Silent, Stern, Grim, Bold, Fierce, Wrathful, Vengeful, Watchful, Wakeful, Patient, Proud, Ruthless, Unsparing, Tempered, Hardened, Unfaltering, Gallant, Noble, Loyal, Invictus, Tenebrous, Sombre, Austere, Vigorous, Unerring, Unswerving, Sleepless</Words>
+	<Words Name="abstract">Endurance, Resolve, Vigilance, Fortitude, Tenacity, Valor, Prowess, Constancy, Perseverance, Retribution, Reckoning, Vengeance, Dominion, Ascendancy, Providence, Covenant, Absolution, Audacity, Defiance, Resilience, Judgement, Verdict, Penance, Redemption, Atonement, Temerity, Rigor, Discipline, Duty, Honor, Sacrifice, Resistance, Allegiance, Fidelity, Conviction, Purpose, Wrath, Fury, Ire, Menace, Malice, Rancor, Vindication, Deliverance, Reprisal, Recompense, Requital, Consequence, Inevitability, Obligation</Words>
+	<Words Name="martial">Sentinel, Vanguard, Warden, Bulwark, Aegis, Rampart, Bastion, Paladin, Harbinger, Herald, Arbiter, Enforcer, Avenger, Reaver, Marauder, Corsair, Striker, Lancer, Halberd, Claymore, Gladius, Trident, Javelin, Longbow, Scimitar, Anvil, Hammer, Spear, Lance, Blade, Sabre, Talon, Gauntlet, Citadel, Fortress, Monolith, Colossus, Titan, Leviathan, Behemoth, Juggernaut, Warlord, Conqueror, Guardian, Protector, Defender, Champion, Sentry, Custodian, Vindicator, Justicar, Tribune, Consul, Praetor, Legate, Centurion, Marshal, Regent, Monarch, Castellan, Seneschal, Templar, Crusader, Outrider, Skirmisher, Interdictor, Ironclad, Hoplite, Phalanx, Legion, Cohort, Trebuchet, Ballista, Onager, Mangonel</Words>
+	<Words Name="predator">Wolf, Hawk, Falcon, Kestrel, Harrier, Osprey, Condor, Raptor, Viper, Cobra, Mamba, Adder, Panther, Jaguar, Tiger, Lynx, Puma, Leopard, Shark, Barracuda, Orca, Mako, Scorpion, Hornet, Wasp, Mantis, Raven, Vulture, Griffon, Wyvern, Drake, Basilisk, Manticore, Chimera, Hydra, Kraken, Hound, Jackal, Wolverine, Eagle, Merlin, Goshawk, Peregrine, Gyrfalcon, Sparrowhawk, Shrike, Caracal, Ocelot, Taipan, Krait, Sidewinder, Moray, Piranha, Stingray, Marlin, Swordfish</Words>
+	<Words Name="weather">Tempest, Storm, Thunder, Lightning, Cyclone, Typhoon, Hurricane, Maelstrom, Whirlwind, Squall, Gale, Monsoon, Blizzard, Avalanche, Torrent, Deluge, Firestorm, Sandstorm, Eclipse, Aurora, Nova, Supernova, Pulsar, Quasar, Comet, Meteor, Solstice, Equinox, Nebula, Zenith, Meridian, Corona, Flare, Ember, Inferno, Blaze, Wildfire, Cinder, Frost, Rime, Glacier, Hailstorm, Thunderhead, Tornado, Sirocco, Mistral, Tramontane, Harmattan, Chinook</Words>
+	<Words Name="desc">Iron, Steel, Black, Crimson, Scarlet, Grey, Silver, Obsidian, Onyx, Ashen, Cobalt, Azure, Golden, Ivory, Jade, Sable, Ebon, Pale, White, Red, Emerald, Bronze, Midnight, Silent, Hollow, Burning, Frozen, Distant, Lone, Swift, Grim, Dire, Savage, Wild, Fierce, Hidden, Restless, Wandering, Endless, Last, Northern, Dark, Shining, Blazing, Howling, Rising, Waning, Sleepless, Shrouded, Veiled</Words>
+	<Words Name="grand">Sovereign, Dominion, Majesty, Throne, Crown, Ascendancy, Covenant, Providence, Destiny, Legacy, Heritage, Triumph, Glory, Victory, Apex, Paragon, Pinnacle, Jubilee, Concordance, Unity, Harmony, Liberty, Accord, Mandate, Imperium, Hegemony, Primacy, Supremacy, Magnificence, Splendor, Grandeur, Eminence, Exaltation, Apotheosis, Summit, Sanctuary, Haven, Ark, Empress, Matriarch, Patriarch, Monarch, Suzerain, Hierarch, Dynasty, Diadem, Sceptre, Aegis, Bastion, Citadel</Words>
+	<Words Name="celestialAdj">Eternal, Radiant, Immortal, Everlasting, Undying, Celestial, Exalted, Hallowed, Sacred, Supreme, Imperial, Majestic, Glorious, Infinite, Boundless, Luminous, Resplendent, Unbroken, Ascendant, Endless, Serene, Venerable, Indomitable, Invincible, Unconquerable, Magnificent, Triumphant, Victorious, Sovereign</Words>
+	<Words Name="celestial">Empyrean, Firmament, Aether, Dawn, Dusk, Twilight, Daybreak, Starfall, Starlight, Radiance, Halo, Infinity, Eternity, Genesis, Exodus, Odyssey, Horizon, Zenith, Solstice, Equinox, Aurora, Nova, Apogee, Perihelion, Parallax, Meridian, Aphelion, Syzygy, Corona, Evenstar, Morningstar, Lodestar, Polestar</Words>
+	<Words Name="merchantAdj">Lucky, Honest, Fair, Prosperous, Humble, Quiet, Patient, Steady, Faithful, Hopeful, Plucky, Thrifty, Stubborn, Weary, Old, Golden, Silver, Copper, Brass, Rusty, Salty, Merry, Jolly, Gentle, Wandering, Restless, Distant, Second, Last, Lonely, Busy, Diligent, Bountiful, Bold, Tardy, Dusty, Sturdy, Stout, Nimble, Heavy, Laden, Grateful, Generous, Prudent, Frugal, Modest, Cheerful, Tireless, Unsinkable, Reliable, Scrappy, Wily, Crafty, Canny, Shrewd, Lazy, Sleepy, Contented, Homeward, Outbound, Midnight, Morning, Evening, Borrowed, Mended, Patched, Faded, Humming, Singing, Whistling</Words>
+	<Words Name="merchantNoun">Venture, Margin, Fortune, Wager, Bargain, Harvest, Tortoise, Mule, Ox, Pelican, Albatross, Heron, Gull, Barge, Drifter, Wanderer, Trader, Peddler, Courier, Tinker, Pilgrim, Nomad, Promise, Dividend, Ledger, Tally, Bounty, Dowry, Windfall, Hearth, Homestead, Lantern, Kettle, Anchor, Compass, Keel, Ballast, Caravan, Sparrow, Magpie, Beetle, Otter, Walrus, Whale, Manatee, Duchess, Matron, Widow, Belle, Maiden, Penny, Farthing, Shilling, Guilder, Ducat, Florin, Doubloon, Nugget, Payload, Haul, Consignment, Cask, Barrel, Crate, Parcel, Errand, Endeavor, Gambit, Gamble, Hunch</Words>
+	<Words Name="material">Salt, Copper, Iron, Honey, Rust, Silk, Spice, Tin, Brass, Coal, Amber, Ash, Pepper, Tallow, Tar, Wool, Ore, Quartz, Gravel, Clay, Timber, Grain, Cider, Rum, Vinegar, Soot, Chalk, Sulfur, Nickel, Cobalt, Lead, Zinc, Cinnamon, Clove, Saffron, Indigo, Pearl, Opal, Slate, Marble, Flint, Hemp, Linen, Leather, Resin, Oil, Barley, Rye</Words>
+	<Words Name="merchantTitle">Belle, Trader, Maid, Queen, Star, Rose, Lady, Spirit, Wanderer, Runner, Courier, Packet, Clipper, Merchant, Venture, Promise, Dawn, Jewel, Gem, Gold, Harvest, Lantern, Hope, Fortune, Dream</Words>
+	<Team Indicator="HVK">
+		<Words Name="quality">Ravenous, Savage, Brutal, Merciless, Vicious, Feral, Rabid, Furious, Wrathful, Vengeful, Ruthless, Pitiless, Unchained, Unleashed, Rampant, Infernal, Malevolent, Remorseless, Bloodthirsty, Barbarous</Words>
+		<Words Name="martial">Ravager, Marauder, Reaver, Carnage, Mayhem, Ruin, Wrath, Fury, Rampage, Onslaught, Scourge, Bane, Dread, Terror, Desolation, Devastator, Annihilator, Warmonger, Butcher, Berserker, Pillager, Despoiler, Brigand, Harrower</Words>
+		<Words Name="desc">Crimson, Scarlet, Burning, Savage, Black, Howling, Raging, Feral, Blazing, Furious, Grim, Dire, Iron, Ashen, Bloodied</Words>
+	</Team>
+	<Team Indicator="SCR">
+		<Words Name="quality">Molten, Volcanic, Smouldering, Igneous, Basaltic, Sulfurous, Scorched, Ashen, Seething, Blazing, Glowing, Tectonic, Crystalline, Adamantine, Tempered, Forged, Unquenched, Incandescent, Fiery, Cindered</Words>
+		<Words Name="martial">Caldera, Magma, Basalt, Obsidian, Pumice, Cinder, Tephra, Lahar, Pyroclast, Fumarole, Crucible, Anvil, Forge, Furnace, Kiln, Bedrock, Monolith, Lodestone, Ember, Eruption, Geyser, Solfatara, Ignimbrite, Andesite, Rhyolite</Words>
+		<Words Name="desc">Molten, Basalt, Obsidian, Ashen, Cinder, Scorched, Burning, Smouldering, Sulfur, Granite, Iron, Magma, Onyx, Glowing, Slag</Words>
+	</Team>
+	<Team Indicator="CPL">
+		<Words Name="quality">Quantum, Axial, Orbital, Kinetic, Coherent, Luminous, Harmonic, Binary, Radiant, Prismatic, Ionic, Photonic, Spectral, Recursive, Synthetic, Absolute, Parallel, Resonant, Polar, Precise</Words>
+		<Words Name="martial">Axiom, Theorem, Vector, Tensor, Quanta, Paradigm, Algorithm, Cipher, Lattice, Helix, Vertex, Nexus, Parallax, Meridian, Catalyst, Isotope, Photon, Neutrino, Singularity, Entropy, Momentum, Inertia, Fulcrum, Prism, Spectrum, Aperture, Protocol, Integral, Derivative, Eigen</Words>
+		<Words Name="desc">Quantum, Binary, Polar, Kinetic, Ionic, Spectral, Coherent, Prime, Radiant, Orbital, Axial, Harmonic, Chromatic</Words>
+	</Team>
+	<Category Name="Destroyer">
+		<Template Weight="4">{quality}</Template>
+		<Template Weight="2">{weather}</Template>
+		<Template Weight="2">{predator}</Template>
+		<Template Weight="3">{desc} {predator}</Template>
+		<Template Weight="2">{desc} {weather}</Template>
+		<Template Weight="2">{Kenning}</Template>
+		<Template Weight="1">{quality} {martial}</Template>
+		<Template Weight="1">{martial} of {Place}</Template>
+	</Category>
+	<Category Name="Cruiser">
+		<Template Weight="5">{Place}</Template>
+		<Template Weight="1">New {Place}</Template>
+		<Template Weight="2">{martial}</Template>
+		<Template Weight="2">{quality} {martial}</Template>
+		<Template Weight="2">{martial} of {Place}</Template>
+		<Template Weight="1">{abstract}</Template>
+	</Category>
+	<Category Name="Carrier">
+		<Template Weight="3">{grand}</Template>
+		<Template Weight="3">{grand} of {Place}</Template>
+		<Template Weight="3">{celestialAdj} {grand}</Template>
+		<Template Weight="2">{celestial}</Template>
+		<Template Weight="1">Pride of {Place}</Template>
+		<Template Weight="1">{celestialAdj} {celestial}</Template>
+	</Category>
+	<Category Name="Freighter">
+		<Template Weight="4">{merchantAdj} {merchantNoun}</Template>
+		<Template Weight="2">{material} &amp; {material}</Template>
+		<Template Weight="2">{Place} {merchantTitle}</Template>
+		<Template Weight="1">Pride of {Place}</Template>
+		<Template Weight="1">Star of {Place}</Template>
+		<Template Weight="1">{merchantNoun}</Template>
+	</Category>
+</ShipNames>

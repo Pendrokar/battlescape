@@ -63,8 +63,9 @@
             <Offset X="0" Y="0" Z="0" />
             <Mass>1.0</Mass>
             <Collisions>true</Collisions>
-            <Bounce>0.0</Bounce>
-            <Friction>0.2</Friction>
+            <Bounce>0.1</Bounce>
+            <Friction>0.8</Friction>
+            <BounceVel>0.0005</BounceVel>
         </PhysicsBody>
 	</CBodyComponent>
     <CPropulsionComponent>

@@ -1,6 +1,7 @@
 <ActorConfig>
 	<Meta>
 		<ActorType>Prop</ActorType>
+		<SmogSolid>true</SmogSolid>
 	</Meta>
 	<CClientNodeComponent>
         <Object Mesh="Ships/Debris/SM_GenericDebris8" >
@@ -13,14 +14,18 @@
 		<TransformNode />
 	</CServerNodeComponent>
 	<CClientHullComponent>
-        <EmissiveIntensity>50000.0</EmissiveIntensity>
-		<DyingExplosions>0</DyingExplosions>
-		<DeathExplosions>1</DeathExplosions>
+        <EmissiveIntensity>0.0</EmissiveIntensity>
+		<DyingExplosions>25</DyingExplosions>
+		<DeathExplosions>4</DeathExplosions>
 		<DyingEffect>DyingExplosion</DyingEffect>
-		<DeathEffect>SmallShipExplosion</DeathEffect>
-		<DyingEffectScale>0.10</DyingEffectScale>
-		<DeathEffectScale>3.0</DeathEffectScale>
+		<DeathExplosionsScale>0.66</DeathExplosionsScale>
+		<DeathExplosionsDelay>1.0</DeathExplosionsDelay>
+		<DeathExplosionsDuration>2</DeathExplosionsDuration>
+		<DeathEffect>CapShipExplosionCore</DeathEffect>
+		<DyingEffectScale>0.216</DyingEffectScale>
+		<DeathEffectScale>0.788</DeathEffectScale>
 		<ShrapnelEffect>ShrapnelBig</ShrapnelEffect>
+		<ShrapnelSpeedScale>0.25</ShrapnelSpeedScale>
 		<ShrapnelEffectScale>2.0</ShrapnelEffectScale>
 		<ContrailEffectSize>0.04</ContrailEffectSize>
 		<DamageEffectSize>0.015</DamageEffectSize>
@@ -46,6 +51,8 @@
 			<CollisionFile>$Dev/Ships/Debris/collision/8bf99663.insm</CollisionFile>
 			<Dynamic>true</Dynamic>
             <Mass>5000.0</Mass>
+            <Softness>0.7</Softness>
+            <Bounce>0</Bounce>
             <Collisions>true</Collisions>
 			<CollisionScale>4</CollisionScale>
 			<BodyGroup>4</BodyGroup>
@@ -57,9 +64,11 @@
 		</HitMesh>
 	</CBodyComponent>
 	<CHullComponent>
-		<HitPoints>5000</HitPoints>
+		<HitPoints>10000</HitPoints>
 		<DyingDuration>0.0</DyingDuration>
-		<DeathDuration>0.0</DeathDuration>
+		<DeathDuration>4.0</DeathDuration>
+		<DeathTiming>3.0</DeathTiming>
 		<MaxLifeTime>60.0</MaxLifeTime>
+		<MaxLifeTimeDeath>true</MaxLifeTimeDeath>
 	</CHullComponent>
 </ActorConfig>

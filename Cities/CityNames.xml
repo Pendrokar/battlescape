@@ -1,0 +1,68 @@
+<CityNames>
+	<!-- How PlaceCities.py names a city from the modules it placed there (CityIdentity.py). A name is a root of random
+	     syllables in a form, "{}" standing for the root. The form comes from the first rule, top to bottom, that the
+	     city's modules meet; a rule counts the modules whose type carries a tag (CityModuleTypes.xml's Tags).
+	     Forms       the forms, comma-separated; one is drawn when there are several.
+	     Need        a tag the city must have, one <Need> per tag, all of them needed:
+	                   Tag     the tag counted.
+	                   Count   at least this many modules carrying it, 1 by default.
+	                   Share   and at least this share of the city's modules, 0 by default.
+	                 Tag, Count and Share on the <Rule> itself are the shorthand for a single <Need>.
+	     Without     and no module carrying any of these tags, comma-separated.
+	     MaxModules  and at most this many modules in the city; 0 or absent for no limit.
+	     Two rules may share a form, which is how a form is given to either of two cities (Spaceport). Order decides: the
+	     narrowest rule first, and the last rule must be met by every city. -->
+
+	<!-- Military, over everything else: an orbital canon over a city a quarter of which defends it, then towers alone,
+	     then a canon standing over a city that does not defend itself, which is a battery and nothing else. -->
+	<Rule Forms="Fort {}, {} Battery, {} Rampart">
+		<Need Tag="OrbitalCanon" />
+		<Need Tag="Defense" Share="0.25" />
+	</Rule>
+	<Rule Forms="Fort {}, {} Bastion, {} Keep" Tag="Defense" Count="3" Share="0.5" />
+	<Rule Forms="{} Battery" Tag="OrbitalCanon" />
+
+	<!-- Huge hangars: a spaceport, a yard where they are worked around, a port otherwise. -->
+	<Rule Forms="{} Shipyard">
+		<Need Tag="HugeHangar" Count="2" />
+		<Need Tag="Industry" Share="0.3" />
+	</Rule>
+	<Rule Forms="{} Spaceport" Tag="HugeHangar" Count="2" />
+	<Rule Forms="{} Spaceport">
+		<Need Tag="HugeHangar" />
+		<Need Tag="SmallHangar" Count="3" />
+	</Rule>
+	<Rule Forms="{} Yard">
+		<Need Tag="HugeHangar" />
+		<Need Tag="Industry" Share="0.2" />
+	</Rule>
+	<Rule Forms="Port {}" Tag="HugeHangar" />
+
+	<!-- Hangar towers, none of them huge. -->
+	<Rule Forms="{} Docks" Tag="SmallHangar" Count="3" Without="HugeHangar" />
+	<Rule Forms="{} Bays" Tag="SmallHangar" Count="2" Without="HugeHangar" />
+	<Rule Forms="{} Landing" Without="HugeHangar">
+		<Need Tag="SmallHangar" />
+		<Need Tag="Habitat" Share="0.2" />
+	</Rule>
+	<Rule Forms="{} Gate" Tag="SmallHangar" Without="HugeHangar" />
+
+	<!-- Industry before storage, most of the city first: what a city makes names it before what it keeps. -->
+	<Rule Forms="{} Foundry" Tag="Industry" Share="0.55" />
+	<Rule Forms="{} Forge" Tag="Industry" Share="0.45" />
+	<Rule Forms="{} Works" Tag="Industry" Share="0.35" />
+	<Rule Forms="{} Mill" Tag="Industry" Share="0.25" />
+
+	<!-- Storage, most of the city first. -->
+	<Rule Forms="{} Hold" Tag="Storage" Share="0.5" />
+	<Rule Forms="{} Depot" Tag="Storage" Share="0.35" />
+	<Rule Forms="{} Stores" Tag="Storage" Share="0.25" />
+
+	<!-- People. -->
+	<Rule Forms="{} Haven" Tag="Habitat" Share="0.4" />
+	<Rule Forms="{} Colony" Tag="Habitat" Share="0.25" />
+	<Rule Forms="New {}" Tag="Habitat" />
+
+	<Rule Forms="{} Point, {} Outpost, {} Watch" MaxModules="6" />
+	<Rule Forms="{}, {} Reach, {} Falls, {} Ridge, {} Vale, {} Crossing, {} Hollow" />
+</CityNames>

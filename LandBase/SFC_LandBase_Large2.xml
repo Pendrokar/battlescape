@@ -1455,7 +1455,7 @@
         <Name>Solus Base</Name>
 	    <StratValue>575</StratValue>
 	    <MatchScore>3</MatchScore>
-		<SPDefFactor>0.7</SPDefFactor>
+		<SPDefFactor>0.55</SPDefFactor>
 	</CServerActorComponent>
 	<CServerSensorComponent>
 		<EmissionsRange>1000.0</EmissionsRange>
@@ -1473,16 +1473,17 @@
 	<CBodyComponent>
 		<PhysicsBody Type="Static" >
             <Collisions>true</Collisions>
-            <Bounce>0.0</Bounce>
-            <Friction>0.2</Friction>
+            <Bounce>0.1</Bounce>
+            <Friction>0.8</Friction>
+            <BounceVel>0.0005</BounceVel>
         </PhysicsBody>
 	</CBodyComponent>
 	<CHullComponent>
 		<HitPoints>100000000</HitPoints>
 	</CHullComponent>
 	<CEngineComponent>
-		<EnergyPoints>100000</EnergyPoints>
-		<HeatPoints>100000</HeatPoints>
+		<EnergyPoints>215000</EnergyPoints>
+		<HeatPoints>215000</HeatPoints>
 	</CEngineComponent>
 	<CShieldComponent>
 		<!-- SFC_Military_Reactor -->
@@ -1575,6 +1576,24 @@
 	</CServerDefenseComponent>
 	<CModulesComponent>
 		<MapToPlanet>true</MapToPlanet>
+		<LandBaseCities>
+			<!-- Written by Props/Scripts/WriteLandBaseCities.py: one town per pad, centre X Y in the base frame (km, 3dsMax axes), RangeX RangeY in km. -->
+			<City Mask="$Dev/Client/Textures/LandBase/LB_Large2_P0.png" X="-0.031" Y="0.001" RangeX="24.375" RangeY="25.312">
+				<CityNoise Name="Civilian" />
+			</City>
+			<City Mask="$Dev/Client/Textures/LandBase/LB_Large2_P1.png" X="0.404" Y="-55.766" RangeX="12.188" RangeY="15.000">
+				<CityNoise Name="Civilian" />
+			</City>
+			<City Mask="$Dev/Client/Textures/LandBase/LB_Large2_P2.png" X="26.758" Y="0.377" RangeX="15.000" RangeY="11.250">
+				<CityNoise Name="Civilian" />
+			</City>
+			<City Mask="$Dev/Client/Textures/LandBase/LB_Large2_P3.png" X="-33.520" Y="-0.359" RangeX="13.125" RangeY="12.188">
+				<CityNoise Name="Civilian" />
+			</City>
+			<City Mask="$Dev/Client/Textures/LandBase/LB_Large2_P4.png" X="-0.032" Y="47.267" RangeX="12.188" RangeY="14.062">
+				<CityNoise Name="Civilian" />
+			</City>
+		</LandBaseCities>
 		<SPFactor>1.3</SPFactor>
 		<Weapons>
 			<Target Name="SFC_Military_GunTower1" Socket="s_turret" Weapon="DefenseTurretGunMK6" ProbaRangeMin="0.0" ProbaRangeMax="0.25"/>
@@ -1606,5 +1625,15 @@
 		</Weapons>
 	</CModulesComponent>
 	<CServerModulesComponent>
+		<Traffic>
+			<Scale>1.0</Scale>
+			<Class Name="Interceptor" Weight="4" />
+			<Class Name="Bomber" Weight="3" />
+			<Class Name="Corvette" Weight="2" />
+			<Class Name="Hauler" Weight="1" />
+			<Class Name="Hades" Weight="4" />
+			<Class Name="Armormite" Weight="3" />
+			<Class Name="Skybear" Weight="2" />
+		</Traffic>
 	</CServerModulesComponent>
 </ActorConfig>

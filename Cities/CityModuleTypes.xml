@@ -1,0 +1,57 @@
+<CityModuleTypes>
+	<!-- The module types PlaceCities.py puts on a city's mask sites (PlanCityGeneration.md steps 5 and 6).
+	     Config    the module's file; its footprint is read from its collision mesh (MeasureCityModuleFootprints.py).
+	     Weight    how often it is drawn, against the other types that still fit somewhere.
+	     Kinds     the site kinds it may stand on (GeneratePropCityMask.py, SITES). A site is clear ground (no building, off
+	               the roads) within 1.5 km of a building. Its kind is the first of these it stands on; sizes in game,
+	               counts per mask in the set:
+	                 Hub        the clearing at a district's hub, where its arterials meet: the main hub at the city's
+	                            centre, 780 m in radius, the others 540 m. 1 to 3 sites.
+	                 Plaza      a clearing where two roads cross, 165-315 m in radius. 0 to 9 sites.
+	                 Pad        a landing pad's clearing among the buildings, 105-165 m in radius. 0 or 1 site.
+	                 Courtyard  the open square inside a megablock, walled by its buildings, 0.2-1.6 km a side. 2 to 9 sites.
+	                 Lot        one empty block between streets, 0.25-1 km a side. 20 to 50 sites.
+	                 Park       a whole superblock left empty inside a district, 0.6-3 km a side. 20 to 60 sites.
+	                 Void       a hole in the city's shape (a lake, a park, rough ground), 1 to 4 a city, several km across:
+	                            the largest sites inside the city. 1 to 45 sites.
+	                 Open       any other clear ground inside the city: between districts, along the roads, where blocks
+	                            dropped out. 120 to 240 sites.
+	                 Outskirt   the city's fading edge and the countryside beside it. A module picks one at a quarter of the
+	                            weight of any other site, so modules stay in the city. 100 to 280 sites.
+	               On a highway mask, besides Park, Lot and Outskirt:
+	                 RestStop   the plaza and landing pad beside the road, a city's Hub, Plaza and Pad. 0 to 2 sites.
+	                 Village    clear ground among the villages along the road, a city's Open. 55 to 260 sites.
+	               A kind is listed only where some of its sites can hold the module (Docs/Claude/Props/Data/CitySiteFits.md):
+	               modules over 1 km in radius fit only Park, Void, Open and Outskirt sites, and a Pad holds only the
+	               smallest ones.
+	     Max       the most of it in one city; 0 or absent for no limit.
+	     Tags      what it makes of a city, for CityNames.xml's rules: HugeHangar, SmallHangar, Defense, OrbitalCanon,
+	               Industry, Storage, Habitat. -->
+
+	<Type Config="$Dev/Config/Factories/SFC_Factory_2DiscsSmall.xml" Weight="1.0" Kinds="Courtyard,Lot,Open,Outskirt,RestStop,Village" Tags="Storage" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_6CylindersSmall.xml" Weight="0.5" Kinds="Courtyard,Lot,Open,Outskirt,Village" Tags="Industry" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_Center.xml" Weight="0.2" Kinds="Hub,Park,Void,Open" Max="2" Tags="Habitat" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_CenterHangarWing.xml" Weight="0.4" Kinds="Park,Void,Open,Outskirt" Max="1" Tags="Industry" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_CommsMast.xml" Weight="0.5" Kinds="Plaza,Lot,Park,Open,Outskirt,RestStop,Village" Tags="Industry" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_GunTower.xml" Weight="1.0" Kinds="Plaza,Pad,Courtyard,Lot,Park,Void,Open,Outskirt,RestStop,Village" Tags="Defense" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_HangarTower.xml" Weight="1.0" Kinds="Plaza,Lot,Park,Open,Outskirt,Village" Max="3" Tags="SmallHangar" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_Pipes1.xml" Weight="0.8" Kinds="Lot,Open,Outskirt" Tags="Industry" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_Pipes2.xml" Weight="0.8" Kinds="Lot,Open,Outskirt" Tags="Industry" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_Pipes3.xml" Weight="0.8" Kinds="Lot,Open,Outskirt" Tags="Industry" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_Reactor.xml" Weight="0.2" Kinds="Park,Void,Open,Outskirt" Max="2" Tags="Industry" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_RefineryTower1.xml" Weight="0.5" Kinds="Lot,Open,Outskirt" Tags="Industry" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_RefineryTower2.xml" Weight="0.5" Kinds="Lot,Open,Outskirt" Tags="Industry" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_Smelter.xml" Weight="0.5" Kinds="Lot,Open,Outskirt" Tags="Industry" />
+	<Type Config="$Dev/Config/Factories/SFC_Factory_SphericalTank.xml" Weight="0.5" Kinds="Courtyard,Lot,Open,Outskirt,RestStop,Village" Tags="Storage" />
+
+	<Type Config="$Dev/Config/Military/SFC_Military_Center.xml" Weight="0.3" Kinds="Park,Void,Open,Outskirt" Max="1" Tags="Habitat" />
+	<Type Config="$Dev/Config/Military/SFC_Military_Dish.xml" Weight="0.3" Kinds="Park,Void,Outskirt" Max="2" Tags="Defense" />
+	<Type Config="$Dev/Config/Military/SFC_Military_GunTower1.xml" Weight="1.0" Kinds="Plaza,Pad,Courtyard,Lot,Park,Void,Open,Outskirt,RestStop,Village" Tags="Defense" />
+	<Type Config="$Dev/Config/Military/SFC_Military_GunTower2.xml" Weight="1.0" Kinds="Plaza,Courtyard,Lot,Park,Void,Open,Outskirt,RestStop,Village" Tags="Defense" />
+	<Type Config="$Dev/Config/Military/SFC_Military_Hangar.xml" Weight="0.4" Kinds="Park,Void,Open,Outskirt" Max="2" Tags="HugeHangar" />
+	<Type Config="$Dev/Config/Military/SFC_Military_LifeSupport.xml" Weight="0.3" Kinds="Park,Void,Open,Outskirt" Max="2" Tags="Habitat" />
+	<Type Config="$Dev/Config/Military/SFC_Military_OrbitalDefense.xml" Weight="0.1" Kinds="Park,Void,Open,Outskirt" Max="1" Tags="OrbitalCanon, Defense" />
+	<Type Config="$Dev/Config/Military/SFC_Military_Personnel.xml" Weight="0.3" Kinds="Park,Void,Open,Outskirt" Max="2" Tags="Habitat" />
+	<Type Config="$Dev/Config/Military/SFC_Military_Pipe_sphere.xml" Weight="1.0" Kinds="Courtyard,Lot,Open,Outskirt,RestStop,Village" Tags="Storage" />
+	<Type Config="$Dev/Config/Military/SFC_Military_ServiceTower.xml" Weight="0.3" Kinds="Hub,Park,Void,Open,Outskirt" Max="2" Tags="Habitat" />
+</CityModuleTypes>

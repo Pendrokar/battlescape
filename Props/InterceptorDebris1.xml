@@ -1,6 +1,8 @@
 <ActorConfig>
 	<Meta>
 		<ActorType>Prop</ActorType>
+		<SmogSolid>true</SmogSolid>
+		<PreloadDebug>true</PreloadDebug>
 	</Meta>
 	<CClientNodeComponent>
         <Object Mesh="Ships/SFC-Fighter/Debris/SM_SFC_Interceptor_Debris_Part1_Lod0" >
@@ -18,7 +20,7 @@
 		<TransformNode />
 	</CServerNodeComponent>
 	<CClientHullComponent>
-        <EmissiveIntensity>250000.0</EmissiveIntensity>
+        <EmissiveIntensity>0.0</EmissiveIntensity>
 		<ThrustersEmissiveScale>5.0</ThrustersEmissiveScale>
 		<Paint>
 			<MeshInstance ID="1" Name="Body_MI_Primary">Primary</MeshInstance>
@@ -31,18 +33,77 @@
 
 		<DeathEffectCount>1</DeathEffectCount>
 		<DeathEffectDuration>0.0</DeathEffectDuration>
+		<DeathExplosionsScale>0.045</DeathExplosionsScale>
+		<DeathExplosions>6</DeathExplosions>
 		<DeathEffect>SmallShipExplosion</DeathEffect>
-		<DeathEffectScale>0.125</DeathEffectScale>
+		<DeathEffectScale>0.098</DeathEffectScale>
 		<DeathEffectRange>12.5</DeathEffectRange>
 
-		<ShrapnelEffect>ShrapnelSmall</ShrapnelEffect>
-		<ShrapnelEffectScale>0.125</ShrapnelEffectScale>
+		<ShrapnelEffectType>0</ShrapnelEffectType>
+		<ShrapnelSpeedScale>0.6</ShrapnelSpeedScale>
+		<ShrapnelEffectScale>0.35</ShrapnelEffectScale>
 
 		<ShowDamageTrail>true</ShowDamageTrail>
 		<ContrailEffectSize>0.002</ContrailEffectSize>
 		<DamageEffectSize>0.01</DamageEffectSize>
 
+		<ReentryMesh>FX/ReEntry/Debris/SM_Interceptor_Debris_Part1-re-entry</ReentryMesh>
+		<ReentryFrictionScale>0.48</ReentryFrictionScale>
+		<ReentryTailSize>0.02</ReentryTailSize>
+
 		<!-- Note: due to cockpit not being split, the mesh instance ID is #2 instead of #1 in the original interceptor hull  -->
+	</CClientHullComponent>
+	<CClientInterpolationComponent />
+    <CClientCameraViewComponent>
+        <Camera Type="External">
+            <ViewPosition X="0" Y="0.002" Z="-0.008" />
+			<ViewAngle X="0" Y="0" />
+        </Camera>
+    </CClientCameraViewComponent>
+	<CServerActorComponent>
+		<Name>Wreckage</Name>
+	</CServerActorComponent>
+	<CActorComponent>
+    	<Indicator>Structure</Indicator>
+		<SurfaceType>Metal</SurfaceType>
+	</CActorComponent>
+	<CClientActorComponent>
+	</CClientActorComponent>
+	<CBodyComponent>
+    	<PhysicsBody Type="Box" >
+        	<SidesSize X="0.009156163316" Y="0.003732369049" Z="0.01221501268" />
+            <Offset X="0.0001888608094" Y="-0.0002559995046" Z="-0.001832440495" />
+            <Mass>10.0</Mass>
+            <Softness>0.7</Softness>
+            <Collisions>true</Collisions>
+            <Bounce>0</Bounce>
+            <Friction>0.8</Friction>
+            <BounceVel>0.0005</BounceVel>
+			<BodyGroup>4</BodyGroup>
+        </PhysicsBody>
+		<HitMesh>
+			<CollisionFile>$Dev/Ships/SFC-Fighter/Debris/c2cd913f.insm</CollisionFile>
+			<CollisionScale>1</CollisionScale>
+			<SplitCost>0.001</SplitCost>
+		</HitMesh>
+	</CBodyComponent>
+	<CHullComponent>
+		<HitPoints>50</HitPoints>
+		<!-- Drag defaults to zero, which would leave atmospheric friction (and so the re-entry
+		     effect that reads it) at zero. Coefficients match the parent ship's; the areas are
+		     uniform because a tumbling fragment has no preferred face to the airflow. -->
+		<DragCoeffs X="0.12" Y="0.013" />
+		<!-- Friction the re-entry effect needs before it shows, subtracted from sqrt(drag force). At this
+		     class's mass and drag it holds the flames off below ~50 m/s and reaches full flame by 150;
+		     derived in Gameplay/Scripts/ReentryThresholds.py. Damage keeps its own 1.0. -->
+		<FrictionThreshold>0.1</FrictionThreshold>
+		<DragAreas X="0.8" Y="0.8" Z="0.8" />
+		<DyingDuration>1.0</DyingDuration>
+		<DeathTiming>0.0</DeathTiming>
+		<DeathDuration>1.0</DeathDuration>
+		<MaxLifeTime>90.0</MaxLifeTime>
+		<MaxLifeTimeDeath>true</MaxLifeTimeDeath>
+
 		<Skin>
 			<Name>InterceptorScoria</Name>
 			<MeshInstance ID="2">Ships/SFC-Fighter/MI_Skin-Scoria</MeshInstance>
@@ -71,46 +132,5 @@
 			<Name>InterceptorMilitary</Name>
 			<MeshInstance ID="2">Ships/SFC-Fighter/MI_Skin-Military</MeshInstance>
 		</Skin>
-
-	</CClientHullComponent>
-	<CClientInterpolationComponent />
-    <CClientCameraViewComponent>
-        <Camera Type="External">
-            <ViewPosition X="0" Y="0.002" Z="-0.008" />
-			<ViewAngle X="0" Y="0" />
-        </Camera>
-    </CClientCameraViewComponent>
-	<CServerActorComponent>
-		<Name>Wreckage</Name>
-	</CServerActorComponent>
-	<CActorComponent>
-    	<Indicator>Structure</Indicator>
-		<SurfaceType>Metal</SurfaceType>
-	</CActorComponent>
-	<CClientActorComponent>
-	</CClientActorComponent>
-	<CBodyComponent>
-    	<PhysicsBody Type="Box" >
-        	<SidesSize X="0.0121250944" Y="0.00453546643" Z="0.0152096823" />
-            <Offset X="0" Y="0" Z="0" />
-            <Mass>10.0</Mass>
-            <Collisions>true</Collisions>
-            <Bounce>0.0</Bounce>
-            <Friction>0.2</Friction>
-			<BodyGroup>4</BodyGroup>
-        </PhysicsBody>
-		<HitMesh>
-			<CollisionFile>$Dev/Ships/SFC-Fighter/Debris/c2cd913f.insm</CollisionFile>
-			<CollisionScale>1</CollisionScale>
-			<SplitCost>0.001</SplitCost>
-		</HitMesh>
-	</CBodyComponent>
-	<CHullComponent>
-		<HitPoints>25</HitPoints>
-		<DyingDuration>1.0</DyingDuration>
-		<DeathTiming>0.0</DeathTiming>
-		<DeathDuration>1.0</DeathDuration>
-		<MaxLifeTime>30.0</MaxLifeTime>
-		<MaxLifeTimeDeath>true</MaxLifeTimeDeath>
 	</CHullComponent>
 </ActorConfig>

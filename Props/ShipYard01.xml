@@ -2011,7 +2011,7 @@
   	</CServerActorComponent>
 	<CActorComponent>
     	<Indicator>None</Indicator>
-		<SurfaceType>Surface</SurfaceType>
+		<SurfaceType>Metal</SurfaceType>
 		<ClassAbbrev>S-YRD</ClassAbbrev>
 	</CActorComponent>
 	<CClientActorComponent>
@@ -2022,8 +2022,9 @@
 	<CBodyComponent>
 		<PhysicsBody Type="Static" >
             <Collisions>true</Collisions>
-            <Bounce>0.0</Bounce>
-            <Friction>0.2</Friction>
+            <Bounce>0.1</Bounce>
+            <Friction>0.8</Friction>
+            <BounceVel>0.0005</BounceVel>
         </PhysicsBody>
 	</CBodyComponent>
 	<CServerSensorComponent>

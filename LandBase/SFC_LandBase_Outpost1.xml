@@ -532,16 +532,17 @@
 	<CBodyComponent>
 		<PhysicsBody Type="Static" >
             <Collisions>true</Collisions>
-            <Bounce>0.0</Bounce>
-            <Friction>0.2</Friction>
+            <Bounce>0.1</Bounce>
+            <Friction>0.8</Friction>
+            <BounceVel>0.0005</BounceVel>
         </PhysicsBody>
 	</CBodyComponent>
 	<CHullComponent>
 		<HitPoints>100000000</HitPoints>
 	</CHullComponent>
 	<CEngineComponent>
-		<EnergyPoints>100000</EnergyPoints>
-		<HeatPoints>100000</HeatPoints>
+		<EnergyPoints>80000</EnergyPoints>
+		<HeatPoints>80000</HeatPoints>
 	</CEngineComponent>
     <CHardpointComponent>
 		<Group ID="0" />
@@ -600,5 +601,15 @@
 		</Weapons>
 	</CModulesComponent>
 	<CServerModulesComponent>
+		<Traffic>
+			<Scale>1.0</Scale>
+			<Class Name="Interceptor" Weight="4" />
+			<Class Name="Bomber" Weight="3" />
+			<Class Name="Corvette" Weight="2" />
+			<Class Name="Hauler" Weight="1" />
+			<Class Name="Hades" Weight="4" />
+			<Class Name="Armormite" Weight="3" />
+			<Class Name="Skybear" Weight="2" />
+		</Traffic>
 	</CServerModulesComponent>
 </ActorConfig>

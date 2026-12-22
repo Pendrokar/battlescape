@@ -9,8 +9,9 @@
 		<Scale>0.20</Scale>
 		<LightColor X="1.0" Y="0.4" Z="0.0" />
 		<LightIntensity>100000000.0</LightIntensity>
+		<LightSourceRadius>0.15</LightSourceRadius>
 		<LightCutoff>60.0</LightCutoff> <!-- want to affect interceptor cockpit interior a bit -->
-		<LightDuration>0.5</LightDuration>
+		<LightDuration>1.0</LightDuration>
 		<LightOffset X="0" Y="0.0" Z="0" />
 		<Sound>
 			<Name>ImpactGunMetal</Name>
@@ -20,6 +21,7 @@
 		<Vibrations>
 			<Amplitude>0.02</Amplitude>
 		</Vibrations>
+		<Smog Radius="0.1" Density="0.5" Delay="2.5" Release="2" />
 	</Effect>
 
 	<Effect>
@@ -30,8 +32,9 @@
 		<Scale>0.20</Scale>
 		<LightColor X="1.0" Y="0.4" Z="0.0" />
 		<LightIntensity>1000000000.0</LightIntensity>
+		<LightSourceRadius>0.4</LightSourceRadius>
 		<!-- <LightCutoff>120.0</LightCutoff> -->
-		<LightDuration>1.0</LightDuration>
+		<LightDuration>2.0</LightDuration>
 		<Sound>
 			<Name>HitEnemy</Name>
 			<DuplicateRange>0.05</DuplicateRange>
@@ -40,7 +43,7 @@
 		<Vibrations>
 			<Amplitude>0.03</Amplitude>
 		</Vibrations>
-		<Smog>2</Smog>
+		<Smog Radius="0.2" Density="0.7" Delay="2.5" Release="3" />
 	</Effect>
 
 	<Effect>
@@ -51,8 +54,9 @@
 		<LightColor X="1.0" Y="0.4" Z="0.0" />
 		<LightOffset X="0" Y="0.03" Z="0" />
 		<LightIntensity>10000000000.0</LightIntensity>
+		<LightSourceRadius>1.0</LightSourceRadius>
 		<!-- <LightCutoff>250.0</LightCutoff> -->
-		<LightDuration>1.5</LightDuration>
+		<LightDuration>3.0</LightDuration>
 		<Sound>
 			<Name>HitEnemy</Name>
 			<DuplicateRange>0.1</DuplicateRange>
@@ -61,7 +65,7 @@
 		<Vibrations>
 			<Amplitude>0.05</Amplitude>
 		</Vibrations>
-		<Smog>4</Smog>
+		<Smog Radius="0.3" Density="0.9" Delay="2.5" Release="4" />
 	</Effect>
 
 	<Effect>
@@ -71,8 +75,9 @@
 		<Scale>0.20</Scale>
 		<LightColor X="0.2" Y="0.3" Z="1.0" />
 		<LightIntensity>100000000.0</LightIntensity>
+		<LightSourceRadius>0.15</LightSourceRadius>
 		<LightCutoff>60.0</LightCutoff> <!-- want to affect interceptor cockpit interior a bit -->
-		<LightDuration>0.5</LightDuration>
+		<LightDuration>0.75</LightDuration>
 		<Sound>
 			<Name>ImpactGunShield</Name>
 			<DuplicateRange>0.02</DuplicateRange>
@@ -81,6 +86,7 @@
 		<Vibrations>
 			<Amplitude>0.02</Amplitude>
 		</Vibrations>
+		<Smog Radius="0.1" Density="0.5" Delay="2.5" Release="2" />
 	</Effect>
 
 	<Effect>
@@ -90,6 +96,7 @@
 		<LightColor X="0.2" Y="0.3" Z="1.0" />
 <!-- 		<LightIntensity>1000000000.0</LightIntensity> -->
 		<LightIntensity>10000000000.0</LightIntensity>
+		<LightSourceRadius>1.0</LightSourceRadius>
 		<!-- <LightCutoff>250.0</LightCutoff> -->
 		<!-- <LightDuration>0.5</LightDuration> -->
 		<LightDuration>0.75</LightDuration>
@@ -101,7 +108,7 @@
 		<Vibrations>
 			<Amplitude>0.05</Amplitude>
 		</Vibrations>
-		<Smog>4</Smog>
+		<Smog Radius="0.3" Density="0.9" Delay="2.5" Release="4" />
 	</Effect>
 
 	<Effect>
@@ -110,8 +117,9 @@
 		<Scale>0.20</Scale>
 		<LightColor X="1.0" Y="0.7" Z="0.5" />
 		<LightIntensity>100000000.0</LightIntensity>
+		<LightSourceRadius>0.15</LightSourceRadius>
 		<LightCutoff>60.0</LightCutoff> <!-- want to affect interceptor cockpit interior a bit -->
-		<LightDuration>0.5</LightDuration>
+		<LightDuration>1.0</LightDuration>
 		<Sound>
 			<Name>ImpactGunGround</Name>
 			<DuplicateRange>0.02</DuplicateRange>
@@ -120,6 +128,7 @@
 		<Vibrations>
 			<Amplitude>0.02</Amplitude>
 		</Vibrations>
+		<Smog Radius="0.15" Density="0.5" Delay="0" Release="2" ScaleRef="2" />
 	</Effect>
 
 	<Effect>
@@ -128,8 +137,9 @@
 		<Scale>0.20</Scale>
 		<LightColor X="0.2" Y="0.4" Z="1.0" />
 		<LightIntensity>1000000000.0</LightIntensity>
+		<LightSourceRadius>0.4</LightSourceRadius>
 		<LightCutoff>150.0</LightCutoff> <!-- want to affect interceptor cockpit interior a bit -->
-		<LightDuration>0.5</LightDuration>
+		<LightDuration>0.75</LightDuration>
 		<Sound>
 			<Name>ImpactGunMetal</Name>
 			<DuplicateRange>0.02</DuplicateRange>
@@ -138,6 +148,7 @@
 		<Vibrations>
 			<Amplitude>0.02</Amplitude>
 		</Vibrations>
+		<Smog Radius="0.1" Density="0.5" Delay="2.5" Release="2" />
 	</Effect>
 
 	<Effect>
@@ -145,9 +156,10 @@
 		<ParticleSystem>ParticleEffects/Impacts/P_Impact-large-shield-hit</ParticleSystem>
 		<Scale>1.0</Scale>
 		<LightColor X="0.1" Y="0.2" Z="1.0" />
-		<LightIntensity>100000000000.0</LightIntensity>
+		<LightIntensity>400000000000.0</LightIntensity>
+		<LightSourceRadius>5.0</LightSourceRadius>
 		<LightCutoff>5000.0</LightCutoff>
-		<LightDuration>5.0</LightDuration>
+		<LightDuration>8.0</LightDuration>
 		<Sound>
 			<Name>ImpactSpinalCanonBase</Name>
 			<DuplicateRange>0.1</DuplicateRange>
@@ -156,7 +168,7 @@
 		<Vibrations>
 			<Amplitude>0.5</Amplitude>
 		</Vibrations>
-		<Smog>10</Smog>
+		<Smog Radius="0.6" Density="12.0" Delay="1" Release="0.25" Tail="4" TailShare="0.35" Shock="5" ShockStrength="1.5" />
 	</Effect>
 
 	<Effect>
@@ -164,9 +176,10 @@
 		<ParticleSystem>ParticleEffects/Impacts/P_Impact-large-vs-ground</ParticleSystem>
 		<Scale>1.0</Scale>
 		<LightColor X="1.0" Y="0.2" Z="0.01" />
-		<LightIntensity>100000000000.0</LightIntensity>
+		<LightIntensity>400000000000.0</LightIntensity>
+		<LightSourceRadius>5.0</LightSourceRadius>
 		<LightCutoff>5000.0</LightCutoff>
-		<LightDuration>5.0</LightDuration>
+		<LightDuration>8.0</LightDuration>
 		<Sound>
 			<Name>ImpactSpinalCanonGround</Name>
 			<DuplicateRange>0.1</DuplicateRange>
@@ -175,7 +188,7 @@
 		<Vibrations>
 			<Amplitude>0.5</Amplitude>
 		</Vibrations>
-		<Smog>10</Smog>
+		<Smog Radius="0.6" Density="12.0" Delay="1" Release="0.25" Tail="4" TailShare="0.35" Shock="5" ShockStrength="1.5" />
 	</Effect>
 
 	<Effect>
@@ -183,9 +196,10 @@
 		<ParticleSystem>ParticleEffects/Impacts/P_Impact-large-vs-metal</ParticleSystem>
 		<Scale>1.0</Scale>
 		<LightColor X="1.0" Y="0.2" Z="0.01" />
-		<LightIntensity>100000000000.0</LightIntensity>
+		<LightIntensity>400000000000.0</LightIntensity>
+		<LightSourceRadius>5.0</LightSourceRadius>
 		<LightCutoff>5000.0</LightCutoff>
-		<LightDuration>5.0</LightDuration>
+		<LightDuration>7.0</LightDuration>
 		<Sound>
 			<Name>ImpactSpinalCanonSpace</Name>
 			<DuplicateRange>0.1</DuplicateRange>
@@ -194,7 +208,25 @@
 		<Vibrations>
 			<Amplitude>0.5</Amplitude>
 		</Vibrations>
-		<Smog>10</Smog>
+		<Smog Radius="0.6" Density="12.0" Delay="1" Release="0.25" Tail="4" TailShare="0.35" Shock="5" ShockStrength="1.5" />
+	</Effect>
+
+	<!-- A ring asteroid destroyed (CServerPhysics::damageAsteroid): scaled by C_ASTEROID_DESTROY_EFFECT_SCALE x its radius in km -->
+	<Effect>
+		<Name>AsteroidDestruction</Name>
+		<ParticleSystem>ParticleEffects/Impacts/P_Impact-large-vs-ground</ParticleSystem>
+		<Scale>0.75</Scale>
+		<LightColor X="1.0" Y="0.35" Z="0.05" />
+		<LightIntensity>40000000000.0</LightIntensity>
+		<LightSourceRadius>2.0</LightSourceRadius>
+		<LightCutoff>1000.0</LightCutoff>
+		<LightDuration>4.0</LightDuration>
+		<Sound>
+			<Name>ImpactSpinalCanonGround</Name>
+			<DuplicateRange>0.1</DuplicateRange>
+			<DuplicateLength>1.0</DuplicateLength>
+		</Sound>
+		<Smog Radius="0.15" Density="0.5" Delay="0.0" Release="6" />
 	</Effect>
 
 	<!-- Energy impacts -->
@@ -206,8 +238,9 @@
 		<Scale>0.20</Scale>
 		<LightColor X="1.0" Y="0.3" Z="0.2" />
 		<LightIntensity>100000000.0</LightIntensity>
+		<LightSourceRadius>0.15</LightSourceRadius>
 		<LightCutoff>60.0</LightCutoff> <!-- want to affect interceptor cockpit interior a bit -->
-		<LightDuration>0.5</LightDuration>
+		<LightDuration>0.75</LightDuration>
 		<Sound>
 			<Name>ImpactBlasterMetal</Name>
 			<DuplicateRange>0.02</DuplicateRange>
@@ -216,6 +249,7 @@
 		<Vibrations>
 			<Amplitude>0.02</Amplitude>
 		</Vibrations>
+		<Smog Radius="0.1" Density="0.5" Delay="2.5" Release="2" />
 	</Effect>
 
 	<Effect>
@@ -225,8 +259,9 @@
 		<Scale>1.0</Scale>
 		<LightColor X="1.0" Y="0.3" Z="0.2" />
 		<LightIntensity>1000000000.0</LightIntensity>
+		<LightSourceRadius>1.0</LightSourceRadius>
 		<LightCutoff>120.0</LightCutoff>
-		<LightDuration>0.5</LightDuration>
+		<LightDuration>0.75</LightDuration>
 		<Sound>
 			<Name>HitEnemy</Name>
 			<DuplicateRange>0.1</DuplicateRange>
@@ -235,7 +270,7 @@
 		<Vibrations>
 			<Amplitude>0.05</Amplitude>
 		</Vibrations>
-		<Smog>4</Smog>
+		<Smog Radius="0.3" Density="0.9" Delay="2.5" Release="4" />
 	</Effect>
 
 	<Effect>
@@ -245,8 +280,9 @@
 		<Scale>0.20</Scale>
 		<LightColor X="0.0" Y="0.4" Z="1.0" />
 		<LightIntensity>100000000.0</LightIntensity>
+		<LightSourceRadius>0.15</LightSourceRadius>
 		<LightCutoff>60.0</LightCutoff> <!-- want to affect interceptor cockpit interior a bit -->
-		<LightDuration>0.5</LightDuration>
+		<LightDuration>0.75</LightDuration>
 		<Sound>
 			<Name>ImpactBlasterShield</Name>
 			<DuplicateRange>0.02</DuplicateRange>
@@ -255,6 +291,7 @@
 		<Vibrations>
 			<Amplitude>0.02</Amplitude>
 		</Vibrations>
+		<Smog Radius="0.1" Density="0.5" Delay="2.5" Release="2" />
 	</Effect>
 
 	<Effect>
@@ -264,8 +301,9 @@
 		<Scale>1.0</Scale>
 		<LightColor X="0.0" Y="0.4" Z="1.0" />
 		<LightIntensity>1000000000.0</LightIntensity>
+		<LightSourceRadius>1.0</LightSourceRadius>
 		<LightCutoff>120.0</LightCutoff>
-		<LightDuration>0.5</LightDuration>
+		<LightDuration>0.75</LightDuration>
 		<Sound>
 			<Name>ImpactShieldBig</Name>
 			<DuplicateRange>0.1</DuplicateRange>
@@ -274,7 +312,7 @@
 		<Vibrations>
 			<Amplitude>0.05</Amplitude>
 		</Vibrations>
-		<Smog>4</Smog>
+		<Smog Radius="0.3" Density="0.9" Delay="2.5" Release="4" />
 	</Effect>
 
 	<Effect>
@@ -284,8 +322,9 @@
 		<Scale>0.20</Scale>
 		<LightColor X="0.2" Y="0.3" Z="1.0" />
 		<LightIntensity>100000000.0</LightIntensity>
+		<LightSourceRadius>0.15</LightSourceRadius>
 		<LightCutoff>60.0</LightCutoff> <!-- want to affect interceptor cockpit interior a bit -->
-		<LightDuration>0.5</LightDuration>
+		<LightDuration>1.0</LightDuration>
 		<Sound>
 			<Name>ImpactBlasterGround</Name>
 			<DuplicateRange>0.02</DuplicateRange>
@@ -294,6 +333,7 @@
 		<Vibrations>
 			<Amplitude>0.02</Amplitude>
 		</Vibrations>
+		<Smog Radius="0.15" Density="0.5" Delay="0" Release="2" ScaleRef="2" />
 	</Effect>
 
 	<Effect>
@@ -302,6 +342,7 @@
 		<Scale>0.20</Scale>
 		<LightColor X="0.1" Y="1.0" Z="0.4" />
 		<LightIntensity>400000000.0</LightIntensity>
+		<LightSourceRadius>0.3</LightSourceRadius>
 		<LightCutoff>100.0</LightCutoff> <!-- want to affect interceptor cockpit interior a bit -->
 		<LightDuration>1.5</LightDuration>
 		<Sound>
@@ -320,6 +361,7 @@
 		<Scale>0.30</Scale>
 		<LightColor X="1.0" Y="0.1" Z="0.02" />
 		<LightIntensity>600000000.0</LightIntensity>
+		<LightSourceRadius>0.3</LightSourceRadius>
 		<LightCutoff>150.0</LightCutoff> <!-- want to affect interceptor cockpit interior a bit -->
 		<LightDuration>0.75</LightDuration>
 		<Sound>
@@ -338,8 +380,9 @@
 		<Scale>1.0</Scale>
 		<LightColor X="1.0" Y="0.4" Z="0.1" />
 		<LightIntensity>6000000000.0</LightIntensity>
+		<LightSourceRadius>8.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>2.50</LightDuration>
+		<LightDuration>3.5</LightDuration>
 		<Sound>
 			<Name>ExplosionSmallTest</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -352,7 +395,6 @@
 			<Size>0.25</Size>
 			<Duration>0.6</Duration>
 		</Vibrations>
-		<Smog>3</Smog>
 	</Effect>
 
 	<Effect>
@@ -362,8 +404,9 @@
 		<Scale>0.75</Scale>
 		<LightColor X="1.0" Y="0.4" Z="0.1" />
 		<LightIntensity>160000000000.0</LightIntensity>
+		<LightSourceRadius>15.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>4.0</LightDuration>
+		<LightDuration>5.0</LightDuration>
 		<Sound>
 			<Name>SmallShipExplosion</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -376,7 +419,7 @@
 			<Size>0.2</Size>
 			<Duration>0.5</Duration>
 		</Vibrations>
-		<Smog>5</Smog>
+		<Smog Radius="0.2" Density="1.0" Delay="0" Release="1.0" Tail="6" TailShare="0.35" Shock="0.4" />
 	</Effect>
 
 	<Effect>
@@ -385,9 +428,10 @@
 		<ParticleSystem>ParticleEffects/Explosions/P_Explosion-capship-blue-streaky-core</ParticleSystem>
 		<Scale>0.20</Scale>
 		<LightColor X="0.1" Y="0.5" Z="1.0" />
-		<LightIntensity>2000000000.0</LightIntensity>
+		<LightIntensity>4000000000.0</LightIntensity>
+		<LightSourceRadius>30.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>4.0</LightDuration>
+		<LightDuration>5.0</LightDuration>
 		<Sound>
 			<Name>ExplosionCapship</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -399,7 +443,7 @@
 			<Size>0.2</Size>
 			<Duration>1.0</Duration>
 		</Vibrations>
-		<Smog>6</Smog>
+		<Smog Heat="1.5" Radius="0.25" Density="1.0" Delay="0.2" Release="1.5" Tail="6" TailShare="0.35" Shock="2" ScaleRef="1" />
 	</Effect>
 
 	<Effect>
@@ -409,8 +453,299 @@
 		<Scale>1.0</Scale>
 		<LightColor X="1.0" Y="0.4" Z="0.1" />
 		<LightIntensity>150000000000.0</LightIntensity>
+		<LightSourceRadius>40.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>4.0</LightDuration>
+		<LightDuration>5.0</LightDuration>
+		<Sound>
+			<Name>ExplosionCapship</Name>
+			<PostFixRandomCount>-1</PostFixRandomCount>
+			<DuplicateRange>0.05</DuplicateRange>
+			<DuplicateLength>0.5</DuplicateLength>
+			<DistRangeScale>2.0</DistRangeScale>
+		</Sound>
+		<Vibrations>
+			<Amplitude>0.25</Amplitude>
+			<Size>0.2</Size>
+			<Duration>0.5</Duration>
+		</Vibrations>
+		<Smog Heat="1.6" Radius="0.7" Density="0.9" Delay="0.2" Release="1.5" Tail="8" TailShare="0.35" Shock="3" ScaleRef="10" />
+	</Effect>
+
+	<Effect>
+		<!-- A destroyed orbital canon's (<ServerModule><DeathEffectName>; the military orbital defense and defense station B, 0.97 km).
+		     The module deaths' blasts in the smog follow the module's size L (the cube root of its collision box's volume, km):
+		     Radius 0.45 L (at least 0.1, a finest cell: Density lowered to keep the smoke's mass, 12 x (0.45 L)^3),
+		     Shock 3.5 L, Density 12; Heat 1.8 for the power plants, 1.2 for the others.
+		     No Seed: a seed replaces the shockwave, its reach its speed's alone (0.82 km in the air at 0.2, whatever the blast).
+		     Their shockwave, in the air, is sized by their smoke (6 x Radius at most). -->
+		<Name>ModuleDeathOrbitalCanon</Name>
+		<ParticleSystem>ParticleEffects/Explosions/P_Explosion-medium-1</ParticleSystem>
+		<Scale>2.0</Scale>
+		<LightColor X="1.0" Y="0.4" Z="0.1" />
+		<LightIntensity>150000000000.0</LightIntensity>
+		<LightSourceRadius>40.0</LightSourceRadius>
+		<LightMLQ>8192.0</LightMLQ>
+		<LightDuration>6.0</LightDuration>
+		<Sound>
+			<Name>ExplosionCapship</Name>
+			<PostFixRandomCount>-1</PostFixRandomCount>
+			<DuplicateRange>0.05</DuplicateRange>
+			<DuplicateLength>0.5</DuplicateLength>
+			<DistRangeScale>3.0</DistRangeScale>
+		</Sound>
+		<Vibrations>
+			<Amplitude>0.35</Amplitude>
+			<Size>0.3</Size>
+			<Duration>0.7</Duration>
+		</Vibrations>
+		<Smog Heat="1.2" Radius="0.44" Density="12.0" Delay="0" Release="0.25" Tail="4" TailShare="0.35" Shock="3.4" ShockStrength="1.5" />
+	</Effect>
+
+	<Effect>
+		<!-- A destroyed satellite power plant's (<ServerModule><DeathEffectName>; the factory's reactor, 0.80 km): sized as ModuleDeathOrbitalCanon says. The full nuke's flash is 1.6 km at heat 3.5. -->
+		<Name>ModuleDeathPowerPlant</Name>
+		<ParticleSystem>ParticleEffects/Explosions/P_Explosion-medium-1</ParticleSystem>
+		<Scale>2.0</Scale>
+		<LightColor X="1.0" Y="0.4" Z="0.1" />
+		<LightIntensity>150000000000.0</LightIntensity>
+		<LightSourceRadius>40.0</LightSourceRadius>
+		<LightMLQ>8192.0</LightMLQ>
+		<LightDuration>6.0</LightDuration>
+		<Sound>
+			<Name>ExplosionCapship</Name>
+			<PostFixRandomCount>-1</PostFixRandomCount>
+			<DuplicateRange>0.05</DuplicateRange>
+			<DuplicateLength>0.5</DuplicateLength>
+			<DistRangeScale>3.0</DistRangeScale>
+		</Sound>
+		<Vibrations>
+			<Amplitude>0.35</Amplitude>
+			<Size>0.3</Size>
+			<Duration>0.7</Duration>
+		</Vibrations>
+		<Smog Heat="1.8" Radius="0.36" Density="12.0" Delay="0" Release="0.25" Tail="4" TailShare="0.35" Shock="2.8" ShockStrength="1.5" />
+	</Effect>
+
+	<Effect>
+		<!-- A destroyed factory shield generator's (<ServerModule><DeathEffectName>; 0.33 km): EMPMissileExplosion, the small ones', with a blast in the smog sized as ModuleDeathOrbitalCanon says -->
+		<Name>ModuleDeathShieldGenerator</Name>
+		<!-- <ParticleSystem>ParticleEffects/Abilities/Emp/P_Explosion_Emp</ParticleSystem> -->
+		<ParticleSystem>ParticleEffects/Abilities/Emp/P_Explosion_Emp_Big_Lightning</ParticleSystem>
+		<Scale>3.0</Scale>
+		<LightColor X="0.2" Y="0.6" Z="1.0" />
+		<LightIntensity>2500000000000.0</LightIntensity>
+		<LightSourceRadius>12.0</LightSourceRadius>
+		<LightMLQ>8192.0</LightMLQ>
+		<LightDuration>1.0</LightDuration>
+		<Sound>
+			<Name>EMPExplosion</Name>
+			<PostFixRandomCount>-1</PostFixRandomCount>
+		</Sound>
+		<Vibrations>
+			<Amplitude>0.25</Amplitude>
+			<Size>0.15</Size>
+			<Duration>0.75</Duration>
+		</Vibrations>
+		<Smog Heat="1.2" Radius="0.15" Density="12.0" Delay="0" Release="0.25" Tail="4" TailShare="0.35" Shock="1.2" ShockStrength="1.5" />
+	</Effect>
+
+	<Effect>
+		<!-- A destroyed LARGE (station B) shield generator's (<ServerModule><DeathEffectName>; 0.73 km): ModuleDeathShieldGenerator's, its blast in the smog sized as ModuleDeathOrbitalCanon says -->
+		<Name>ModuleDeathShieldGeneratorLarge</Name>
+		<!-- <ParticleSystem>ParticleEffects/Abilities/Emp/P_Explosion_Emp</ParticleSystem> -->
+		<ParticleSystem>ParticleEffects/Abilities/Emp/P_Explosion_Emp_Big_Lightning</ParticleSystem>
+		<Scale>3.0</Scale>
+		<LightColor X="0.2" Y="0.6" Z="1.0" />
+		<LightIntensity>2500000000000.0</LightIntensity>
+		<LightSourceRadius>12.0</LightSourceRadius>
+		<LightMLQ>8192.0</LightMLQ>
+		<LightDuration>1.0</LightDuration>
+		<Sound>
+			<Name>EMPExplosion</Name>
+			<PostFixRandomCount>-1</PostFixRandomCount>
+		</Sound>
+		<Vibrations>
+			<Amplitude>0.25</Amplitude>
+			<Size>0.15</Size>
+			<Duration>0.75</Duration>
+		</Vibrations>
+		<Smog Heat="1.2" Radius="0.33" Density="12.0" Delay="0" Release="0.25" Tail="4" TailShare="0.35" Shock="2.6" ShockStrength="1.5" />
+	</Effect>
+
+	<!-- The nuclear burst in the smog (an effect's <Nuke Recipe="Nuke">; the client's debug key, Alt + keypad 8, and the server's /SpawnNuke use it too).
+	     On the ground under air: every <Source>, the vortex <Ring> and the <Shock>wave. In space: its first SpaceSources sources.
+	     With no air in reach (in space, or on an airless body): <NoAirFireball> alone, thrown by the blast seed.
+	     <Source>: s after the blast (Delay, Release, Tail, TailShare), km (Up over the ground, Radius, SegUp a vertical segment's half, East and North off the axis),
+	     Density (x the recipe's Density where Scaled="1"), Heat, Push and Swirl (x the ones the smog derives from the radius), Smooth (no lumps).
+	     The first is the flash: not Scaled, so its skin stays thin enough to show its heat. Then its core, the fireball's smoke, the stem, the column and the dust.
+	     The sources are the smog bench's recipe Client/Scripts/SmogSimBench/recipes/nuke_n8.txt (NukeRecipeToXml.py there prints them).
+	     <Ring>: from Delay s and Up km, radius and flatness from Radius0/Flat0 to Radius1/Flat1, Rate 1/s for Life s; it climbs Rise km over Tau s with no ceiling,
+	     else to OverCeiling km over the air's ceiling, MinRise km at least. <Shock>: Reach km, its own Strength, the Return share of its hollow refilled.
+	     <Light>: a thermal pulse of a Yield kt burst (its peak at 0.0417 s x Yield^0.44; 4,400 kt: the 2 km flash's fireball), a first flash of Flash s, its colour R G B;
+	     Suns its illuminance 12 km away at the pulse's peak (0: no light, at most 16). Density: the smoke of the Scaled sources x this. -->
+	<NukeRecipe Name="Nuke" SpaceSources="1" Density="4">
+		<Shock Reach="12" Strength="0.6" Return="1" />
+		<Ring Delay="0.5" Up="1.6" Radius0="2.2" Radius1="5" Rise="11" Tau="10" Flat0="0.95" Flat1="0.55" Rate="0.8" Life="45" OverCeiling="0.6" MinRise="4" />
+		<Light Suns="15" Yield="4400" Flash="0.1" R="1.0" G="0.85" B="0.6" />
+		<NoAirFireball Delay="0" Release="1" Tail="0" TailShare="0" Up="0" Radius="2" Density="2" Heat="3.5" Push="0" Swirl="0" Smooth="1" Scaled="0" SegUp="0" East="0" North="0" />
+		<Source Delay="0" Release="1" Tail="0" TailShare="0" Up="1.6" Radius="2" Density="0.5" Heat="3.5" Push="0.36" Swirl="0" Smooth="1" Scaled="0" SegUp="0" East="0" North="0" />
+		<Source Delay="0.5" Release="8" Tail="0" TailShare="0" Up="3.5" Radius="1.8" Density="0" Heat="3.5" Push="0" Swirl="0" Smooth="0" Scaled="0" SegUp="2" East="0" North="0" />
+		<Source Delay="1.3" Release="2" Tail="0" TailShare="0" Up="1.9" Radius="0.7" Density="3" Heat="0" Push="0" Swirl="0" Smooth="0" Scaled="1" SegUp="0" East="0.5" North="0.2" />
+		<Source Delay="1.6" Release="2" Tail="0" TailShare="0" Up="1.3" Radius="0.7" Density="3" Heat="0" Push="0" Swirl="0" Smooth="0" Scaled="1" SegUp="0" East="-0.4" North="0.4" />
+		<Source Delay="1.9" Release="2" Tail="0" TailShare="0" Up="1.7" Radius="0.7" Density="3" Heat="0" Push="0" Swirl="0" Smooth="0" Scaled="1" SegUp="0" East="0.1" North="-0.6" />
+		<Source Delay="2.2" Release="2" Tail="0" TailShare="0" Up="2.2" Radius="0.6" Density="3" Heat="0" Push="0" Swirl="0" Smooth="0" Scaled="1" SegUp="0" East="-0.3" North="-0.2" />
+		<Source Delay="4.5" Release="2.5" Tail="0" TailShare="0" Up="5.2" Radius="1.1" Density="2" Heat="1.2" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="0.7" North="-0.4" />
+		<Source Delay="7" Release="3" Tail="0" TailShare="0" Up="7" Radius="1.3" Density="2" Heat="1" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="-0.8" North="0.5" />
+		<Source Delay="1" Release="6" Tail="0" TailShare="0" Up="0.5" Radius="0.8" Density="1.8" Heat="0.04" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="0" North="0" />
+		<Source Delay="2.5" Release="6" Tail="0" TailShare="0" Up="1.3" Radius="0.6" Density="1.5" Heat="0.1" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="0.3" North="-0.2" />
+		<Source Delay="4" Release="6" Tail="0" TailShare="0" Up="2.2" Radius="0.7" Density="1.5" Heat="0.1" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="-0.3" North="0.2" />
+		<Source Delay="6" Release="2.5" Tail="0" TailShare="0" Up="1.5" Radius="1" Density="1.2" Heat="0.4" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="0.4" North="0.2" />
+		<Source Delay="9.5" Release="2.5" Tail="0" TailShare="0" Up="3.5" Radius="1" Density="1.2" Heat="0.4" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="-0.5" North="0.2" />
+		<Source Delay="13" Release="2.5" Tail="0" TailShare="0" Up="1.2" Radius="1.1" Density="1.2" Heat="0.4" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="0.2" North="-0.5" />
+		<Source Delay="16.5" Release="2.5" Tail="0" TailShare="0" Up="5" Radius="1" Density="1.2" Heat="0.35" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="-0.3" North="-0.4" />
+		<Source Delay="20" Release="2.5" Tail="0" TailShare="0" Up="2.5" Radius="1.1" Density="1.2" Heat="0.35" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="0.5" North="-0.1" />
+		<Source Delay="24" Release="3" Tail="0" TailShare="0" Up="4" Radius="1" Density="1.2" Heat="0.3" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="-0.4" North="0.4" />
+		<Source Delay="14" Release="4" Tail="0" TailShare="0" Up="2" Radius="1.4" Density="0.7" Heat="0.25" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="0.6" North="0.5" />
+		<Source Delay="19" Release="4" Tail="0" TailShare="0" Up="5.5" Radius="1.4" Density="0.7" Heat="0.25" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="-0.7" North="-0.3" />
+		<Source Delay="24" Release="4" Tail="0" TailShare="0" Up="3" Radius="1.4" Density="0.7" Heat="0.25" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="0.3" North="-0.8" />
+		<Source Delay="29" Release="4" Tail="0" TailShare="0" Up="7" Radius="1.4" Density="0.7" Heat="0.2" Push="0" Swirl="0.55" Smooth="0" Scaled="1" SegUp="0" East="-0.5" North="0.6" />
+	</NukeRecipe>
+
+	<Effect>
+		<!-- A destroyed station core reactor's (<ServerModule><DeathEffectName>, once): MineExplosion's copy, its blast the nuke (<NukeRecipe Name="Nuke">) in space where it plays, wherever the station orbits. -->
+		<Name>ModuleDeathCoreReactor</Name>
+		<!-- <ParticleSystem>Particles/Explosions/Effects/P_Explosion_Mine3</ParticleSystem> -->
+		<ParticleSystem>ParticleEffects/Explosions/P_Explosion-mine</ParticleSystem>
+		<Scale>1.0</Scale>
+		<LightColor X="1.0" Y="0.3" Z="0.05" />
+		<LightIntensity>400000000000.0</LightIntensity>
+		<LightSourceRadius>15.0</LightSourceRadius>
+		<LightMLQ>8192.0</LightMLQ>
+		<LightDuration>7.0</LightDuration>
+<!-- 		<LightShadows>512</LightShadows>
+		<LightShadowsCullSize>2.0</LightShadowsCullSize> -->
+		<Sound>
+			<Name>ExplosionMine</Name>
+			<PostFixRandomCount>-1</PostFixRandomCount>
+			<DuplicateRange>0.5</DuplicateRange>
+			<DuplicateLength>1.0</DuplicateLength>
+		</Sound>
+		<Vibrations>
+			<Amplitude>1.0</Amplitude>
+			<Size>0.03</Size>
+			<Rough>0.7</Rough>
+			<Duration>0.7</Duration>
+		</Vibrations>
+		<Nuke Recipe="Nuke" Place="Space" />
+	</Effect>
+
+	<Effect>
+		<!-- A destroyed land base's core power plant's (<ServerModule><DeathEffectName>, once; the military reactor): ModuleDeathCoreReactor's, its nuke a ground burst on the terrain under it. -->
+		<Name>ModuleDeathCorePowerPlant</Name>
+		<ParticleSystem>ParticleEffects/Explosions/P_Explosion-mine</ParticleSystem>
+		<Scale>1.0</Scale>
+		<LightColor X="1.0" Y="0.3" Z="0.05" />
+		<LightIntensity>400000000000.0</LightIntensity>
+		<LightSourceRadius>15.0</LightSourceRadius>
+		<LightMLQ>8192.0</LightMLQ>
+		<LightDuration>7.0</LightDuration>
+		<Sound>
+			<Name>ExplosionMine</Name>
+			<PostFixRandomCount>-1</PostFixRandomCount>
+			<DuplicateRange>0.5</DuplicateRange>
+			<DuplicateLength>1.0</DuplicateLength>
+		</Sound>
+		<Vibrations>
+			<Amplitude>1.0</Amplitude>
+			<Size>0.03</Size>
+			<Rough>0.7</Rough>
+			<Duration>0.7</Duration>
+		</Vibrations>
+		<Nuke Recipe="Nuke" Place="Ground" />
+	</Effect>
+
+	<Effect>
+		<!-- A destroyed SMALL shield generator's (<ServerModule><DeathEffectName>; the factory's centre one and station A, 0.17-0.24 km): EMPMissileExplosion with a blast in the smog sized as ModuleDeathOrbitalCanon says, for 0.21 km (Radius 0.095: a finest cell's 0.1 at Density 10) -->
+		<Name>ModuleDeathShieldGeneratorSmall</Name>
+		<!-- <ParticleSystem>ParticleEffects/Abilities/Emp/P_Explosion_Emp</ParticleSystem> -->
+		<ParticleSystem>ParticleEffects/Abilities/Emp/P_Explosion_Emp_Big_Lightning</ParticleSystem>
+		<Scale>3.0</Scale>
+		<LightColor X="0.2" Y="0.6" Z="1.0" />
+		<LightIntensity>2500000000000.0</LightIntensity>
+		<LightSourceRadius>12.0</LightSourceRadius>
+		<LightMLQ>8192.0</LightMLQ>
+		<LightDuration>1.0</LightDuration>
+		<Sound>
+			<Name>EMPExplosion</Name>
+			<PostFixRandomCount>-1</PostFixRandomCount>
+		</Sound>
+		<Vibrations>
+			<Amplitude>0.25</Amplitude>
+			<Size>0.15</Size>
+			<Duration>0.75</Duration>
+		</Vibrations>
+		<Smog Heat="1.2" Radius="0.1" Density="10.0" Delay="0" Release="0.25" Tail="4" TailShare="0.35" Shock="0.73" ShockStrength="1.5" />
+	</Effect>
+
+	<Effect>
+		<!-- A destroyed gun tower's (<ServerModule><DeathEffectName>; the factory's, the military's and the pipe gun, 0.19-0.28 km): ModuleExplosion, the modules' own explosions, with a blast in the smog sized as ModuleDeathOrbitalCanon says, for 0.19 km (Radius 0.086: a finest cell's 0.1 at Density 7.6) -->
+		<Name>ModuleDeathDefenseTower</Name>
+		<!-- <ParticleSystem>Particles/Explosions/Effects/P_Explosion_Fiery4_long</ParticleSystem> -->
+		<ParticleSystem>ParticleEffects/Explosions/P_Explosion-fiery-long</ParticleSystem>
+		<Scale>1.0</Scale>
+		<LightColor X="1.0" Y="0.4" Z="0.1" />
+		<LightIntensity>20000000000.0</LightIntensity>
+		<LightSourceRadius>4.0</LightSourceRadius>
+		<LightCutoff>200.0</LightCutoff> <!-- want to affect interceptor cockpit interior a bit -->
+		<LightDuration>8.0</LightDuration>
+		<LightOffset X="0" Y="0.03" Z="0" />
+		<Sound>
+			<Name>FarExplosion</Name>
+			<PostFixRandomCount>-1</PostFixRandomCount>
+			<DuplicateRange>0.05</DuplicateRange>
+			<DuplicateLength>0.25</DuplicateLength>
+		</Sound>
+		<Vibrations>
+			<Amplitude>0.2</Amplitude>
+			<Size>0.25</Size>
+		</Vibrations>
+		<Smog Heat="1.2" Radius="0.1" Density="7.6" Delay="0" Release="0.25" Tail="4" TailShare="0.35" Shock="0.67" ShockStrength="1.5" />
+	</Effect>
+
+	<Effect>
+		<!-- A destroyed SMALL defense tower's (<ServerModule><DeathEffectName>; the stations' defense station A and towers A and B, 0.06-0.13 km): ModuleDeathDefenseTower's, its blast in the smog sized as ModuleDeathOrbitalCanon says, for 0.125 km (Radius 0.056: a finest cell's 0.1 at Density 2.1) -->
+		<Name>ModuleDeathDefenseTowerSmall</Name>
+		<!-- <ParticleSystem>Particles/Explosions/Effects/P_Explosion_Fiery4_long</ParticleSystem> -->
+		<ParticleSystem>ParticleEffects/Explosions/P_Explosion-fiery-long</ParticleSystem>
+		<Scale>1.0</Scale>
+		<LightColor X="1.0" Y="0.4" Z="0.1" />
+		<LightIntensity>20000000000.0</LightIntensity>
+		<LightSourceRadius>4.0</LightSourceRadius>
+		<LightCutoff>200.0</LightCutoff> <!-- want to affect interceptor cockpit interior a bit -->
+		<LightDuration>8.0</LightDuration>
+		<LightOffset X="0" Y="0.03" Z="0" />
+		<Sound>
+			<Name>FarExplosion</Name>
+			<PostFixRandomCount>-1</PostFixRandomCount>
+			<DuplicateRange>0.05</DuplicateRange>
+			<DuplicateLength>0.25</DuplicateLength>
+		</Sound>
+		<Vibrations>
+			<Amplitude>0.2</Amplitude>
+			<Size>0.25</Size>
+		</Vibrations>
+		<Smog Heat="1.2" Radius="0.1" Density="2.1" Delay="0" Release="0.25" Tail="4" TailShare="0.35" Shock="0.44" ShockStrength="1.5" />
+	</Effect>
+
+	<Effect>
+		<Name>CruiserExplosion1</Name>
+		<ParticleSystem>ParticleEffects/Explosions/CapshipDeath/Cruiser1</ParticleSystem>
+		<Scale>1.0</Scale>
+		<LightColor X="1.0" Y="0.4" Z="0.1" />
+		<LightIntensity>5000000000000.0</LightIntensity>
+		<LightSourceRadius>60.0</LightSourceRadius>
+		<LightMLQ>8192.0</LightMLQ>
+		<LightDuration>9.0</LightDuration>
 		<Sound>
 			<Name>ExplosionSmallTest</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -423,15 +758,64 @@
 			<Size>0.2</Size>
 			<Duration>0.5</Duration>
 		</Vibrations>
-		<Smog>8</Smog>
+		<Smog Heat="1.8" Radius="0.275" Density="1.2" Delay="4.8" Attached="1" Release="2.5" Tail="8" TailShare="0.35" ScaleRef="1" />
 	</Effect>
 
 	<Effect>
-		<Name>CruiserExplosion1</Name>
-		<ParticleSystem>ParticleEffects/Explosions/CapshipDeath/Cruiser1</ParticleSystem>
+		<Name>DestroyerExplosion1</Name>
+		<ParticleSystem>ParticleEffects/Explosions/CapshipDeath/Destroyer1</ParticleSystem>
 		<Scale>1.0</Scale>
 		<LightColor X="1.0" Y="0.4" Z="0.1" />
-		<LightIntensity>5000000000000.0</LightIntensity>
+		<LightIntensity>2000000000000.0</LightIntensity>
+		<LightSourceRadius>50.0</LightSourceRadius>
+		<LightMLQ>8192.0</LightMLQ>
+		<LightDuration>9.0</LightDuration>
+		<Sound>
+			<Name>ExplosionSmallTest</Name>
+			<PostFixRandomCount>-1</PostFixRandomCount>
+			<DuplicateRange>0.05</DuplicateRange>
+			<DuplicateLength>0.5</DuplicateLength>
+			<DistRangeScale>2.0</DistRangeScale>
+		</Sound>
+		<Vibrations>
+			<Amplitude>0.25</Amplitude>
+			<Size>0.2</Size>
+			<Duration>0.5</Duration>
+		</Vibrations>
+		<Smog Heat="1.6" Radius="0.175" Density="1.0" Delay="3.8" Attached="1" Release="2.0" Tail="8" TailShare="0.35" ScaleRef="1" />
+	</Effect>
+
+	<Effect>
+		<Name>CarrierExplosion1</Name>
+		<ParticleSystem>ParticleEffects/Explosions/CapshipDeath/Carrier1</ParticleSystem>
+		<Scale>1.0</Scale>
+		<LightColor X="1.0" Y="0.4" Z="0.1" />
+		<LightIntensity>20000000000000.0</LightIntensity>
+		<LightSourceRadius>80.0</LightSourceRadius>
+		<LightMLQ>8192.0</LightMLQ>
+		<LightDuration>12.0</LightDuration>
+		<Sound>
+			<Name>ExplosionSmallTest</Name>
+			<PostFixRandomCount>-1</PostFixRandomCount>
+			<DuplicateRange>0.05</DuplicateRange>
+			<DuplicateLength>0.5</DuplicateLength>
+			<DistRangeScale>2.0</DistRangeScale>
+		</Sound>
+		<Vibrations>
+			<Amplitude>0.25</Amplitude>
+			<Size>0.2</Size>
+			<Duration>0.5</Duration>
+		</Vibrations>
+		<Smog Heat="2.0" Radius="0.525" Density="1.3" Delay="4.8" Attached="1" Release="3.0" Tail="10" TailShare="0.35" ScaleRef="1" />
+	</Effect>
+
+	<Effect>
+		<Name>HaulerExplosion1</Name>
+		<ParticleSystem>ParticleEffects/Explosions/CapshipDeath/Hauler1</ParticleSystem>
+		<Scale>1.0</Scale>
+		<LightColor X="1.0" Y="0.4" Z="0.1" />
+		<LightIntensity>500000000000.0</LightIntensity>
+		<LightSourceRadius>40.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
 		<LightDuration>7.0</LightDuration>
 		<Sound>
@@ -446,76 +830,7 @@
 			<Size>0.2</Size>
 			<Duration>0.5</Duration>
 		</Vibrations>
-		<Smog>8</Smog>
-	</Effect>
-
-	<Effect>
-		<Name>DestroyerExplosion1</Name>
-		<ParticleSystem>ParticleEffects/Explosions/CapshipDeath/Destroyer1</ParticleSystem>
-		<Scale>1.0</Scale>
-		<LightColor X="1.0" Y="0.4" Z="0.1" />
-		<LightIntensity>2000000000000.0</LightIntensity>
-		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>6.0</LightDuration>
-		<Sound>
-			<Name>ExplosionSmallTest</Name>
-			<PostFixRandomCount>-1</PostFixRandomCount>
-			<DuplicateRange>0.05</DuplicateRange>
-			<DuplicateLength>0.5</DuplicateLength>
-			<DistRangeScale>2.0</DistRangeScale>
-		</Sound>
-		<Vibrations>
-			<Amplitude>0.25</Amplitude>
-			<Size>0.2</Size>
-			<Duration>0.5</Duration>
-		</Vibrations>
-		<Smog>7</Smog>
-	</Effect>
-
-	<Effect>
-		<Name>CarrierExplosion1</Name>
-		<ParticleSystem>ParticleEffects/Explosions/CapshipDeath/Carrier1</ParticleSystem>
-		<Scale>1.0</Scale>
-		<LightColor X="1.0" Y="0.4" Z="0.1" />
-		<LightIntensity>20000000000000.0</LightIntensity>
-		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>8.0</LightDuration>
-		<Sound>
-			<Name>ExplosionSmallTest</Name>
-			<PostFixRandomCount>-1</PostFixRandomCount>
-			<DuplicateRange>0.05</DuplicateRange>
-			<DuplicateLength>0.5</DuplicateLength>
-			<DistRangeScale>2.0</DistRangeScale>
-		</Sound>
-		<Vibrations>
-			<Amplitude>0.25</Amplitude>
-			<Size>0.2</Size>
-			<Duration>0.5</Duration>
-		</Vibrations>
-		<Smog>10</Smog>
-	</Effect>
-
-	<Effect>
-		<Name>HaulerExplosion1</Name>
-		<ParticleSystem>ParticleEffects/Explosions/CapshipDeath/Hauler1</ParticleSystem>
-		<Scale>1.0</Scale>
-		<LightColor X="1.0" Y="0.4" Z="0.1" />
-		<LightIntensity>500000000000.0</LightIntensity>
-		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>5.0</LightDuration>
-		<Sound>
-			<Name>ExplosionSmallTest</Name>
-			<PostFixRandomCount>-1</PostFixRandomCount>
-			<DuplicateRange>0.05</DuplicateRange>
-			<DuplicateLength>0.5</DuplicateLength>
-			<DistRangeScale>2.0</DistRangeScale>
-		</Sound>
-		<Vibrations>
-			<Amplitude>0.25</Amplitude>
-			<Size>0.2</Size>
-			<Duration>0.5</Duration>
-		</Vibrations>
-		<Smog>5</Smog>
+		<Smog Heat="1.5" Radius="0.125" Density="0.9" Delay="2.8" Attached="1" Release="1.5" Tail="6" TailShare="0.35" ScaleRef="1" />
 	</Effect>
 
 	<Effect>
@@ -525,9 +840,12 @@
 		<Scale>1.0</Scale>
 		<LightColor X="0.05" Y="0.3" Z="1.0" />
 		<LightIntensity>50000000000.0</LightIntensity>
+		<LightSourceRadius>40.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
 		<LightDuration>8.0</LightDuration>
-		<LightShadows>512</LightShadows>
+		<LightFadeStops>8</LightFadeStops>
+<!-- 		<LightShadows>512</LightShadows>
+		<LightShadowsCullSize>2.0</LightShadowsCullSize> -->
 		<Sound>
 			<Name>ExplosionCapship</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -540,7 +858,8 @@
 			<Rough>0.7</Rough>
 			<Duration>0.7</Duration>
 		</Vibrations>
-		<Smog>9</Smog>
+		<Smog Radius="1.2" Density="1.5" Delay="1.0" Release="1" Tail="8" TailShare="0.5" Shock="10" ScaleRef="60" />
+		<DistOffsetSort>500</DistOffsetSort>
 	</Effect>
 
 	<Effect>
@@ -549,8 +868,9 @@
 		<Scale>1.0</Scale>
 		<LightColor X="1.0" Y="0.6" Z="0.2" />
 		<LightIntensity>2500000000000.0</LightIntensity>
+		<LightSourceRadius>10.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>2.0</LightDuration>
+		<LightDuration>2.5</LightDuration>
 		<Sound>
 			<Name>MissileExplosion</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -560,7 +880,7 @@
 			<Size>0.15</Size>
 			<Duration>0.75</Duration>
 		</Vibrations>
-		<Smog>3</Smog>
+		<Smog Radius="0.25" Density="0.9" Delay="0.5" Release="0.6" Tail="4" TailShare="0.3" Shock="0.4" />
 	</Effect>
 
 	<Effect>
@@ -569,8 +889,9 @@
 		<Scale>1.0</Scale>
 		<LightColor X="1.0" Y="0.6" Z="0.2" />
 		<LightIntensity>2500000000000.0</LightIntensity>
+		<LightSourceRadius>15.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>2.0</LightDuration>
+		<LightDuration>2.5</LightDuration>
 		<Sound>
 			<Name>MissileExplosion</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -580,7 +901,7 @@
 			<Size>0.15</Size>
 			<Duration>0.75</Duration>
 		</Vibrations>
-		<Smog>4</Smog>
+		<Smog Radius="0.4" Density="0.9" Delay="0.5" Release="1.0" Tail="4" TailShare="0.3" Shock="1.2" ScaleRef="1" />
 	</Effect>
 
 	<Effect>
@@ -590,8 +911,9 @@
 		<Scale>3.0</Scale>
 		<LightColor X="0.2" Y="0.6" Z="1.0" />
 		<LightIntensity>2500000000000.0</LightIntensity>
+		<LightSourceRadius>12.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>2.0</LightDuration>
+		<LightDuration>1.0</LightDuration>
 		<Sound>
 			<Name>EMPExplosion</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -601,6 +923,7 @@
 			<Size>0.15</Size>
 			<Duration>0.75</Duration>
 		</Vibrations>
+		<Smog Radius="0.1" Density="0.45" Delay="0.5" Release="0.6" Tail="4" TailShare="0.3" Shock="0.4" />
 	</Effect>
 
 	<Effect>
@@ -610,8 +933,9 @@
 		<Scale>1.0</Scale>
 		<LightColor X="0.3" Y="0.05" Z="1.0" />
 		<LightIntensity>400000000000.0</LightIntensity>
+		<LightSourceRadius>12.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>2.5</LightDuration>
+		<LightDuration>2.0</LightDuration>
 		<Sound>
 			<Name>ExplosionCapship</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -623,7 +947,7 @@
 			<Size>0.03</Size>
 			<Duration>0.7</Duration>
 		</Vibrations>
-		<Smog>6</Smog>
+		<Smog Radius="0.35" Density="1.2" Delay="1.0" Release="1.5" Tail="6" TailShare="0.3" Shock="5" ScaleRef="2" />
 	</Effect>
 
 	<Effect>
@@ -633,6 +957,7 @@
 		<Scale>1.0</Scale>
 		<LightColor X="0.3" Y="0.05" Z="1.0" />
 		<LightIntensity>400000000000.0</LightIntensity>
+		<LightSourceRadius>12.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
 		<LightDuration>2.5</LightDuration>
 		<Sound>
@@ -646,7 +971,7 @@
 			<Size>0.03</Size>
 			<Duration>0.7</Duration>
 		</Vibrations>
-		<Smog>6</Smog>
+		<Smog Radius="0.35" Density="1.2" Delay="1.0" Release="1.5" Tail="6" TailShare="0.3" Shock="5" ScaleRef="2" />
 	</Effect>
 
 	<Effect>
@@ -656,9 +981,11 @@
 		<Scale>1.0</Scale>
 		<LightColor X="1.0" Y="0.3" Z="0.05" />
 		<LightIntensity>400000000000.0</LightIntensity>
+		<LightSourceRadius>15.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>6.0</LightDuration>
-		<LightShadows>512</LightShadows>
+		<LightDuration>7.0</LightDuration>
+<!-- 		<LightShadows>512</LightShadows>
+		<LightShadowsCullSize>2.0</LightShadowsCullSize> -->
 		<Sound>
 			<Name>ExplosionMine</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -671,7 +998,7 @@
 			<Rough>0.7</Rough>
 			<Duration>0.7</Duration>
 		</Vibrations>
-		<Smog>8</Smog>
+		<Smog Radius="0.4" Density="1.4" Delay="1.0" Release="2" Tail="6" TailShare="0.3" Shock="7" ScaleRef="10" />
 	</Effect>
 
 	<Effect>
@@ -681,8 +1008,9 @@
 		<Scale>0.4</Scale>
 		<LightColor X="1.0" Y="0.5" Z="0.1" />
 		<LightIntensity>1000000000.0</LightIntensity>
+		<LightSourceRadius>3.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>0.50</LightDuration>
+		<LightDuration>1.25</LightDuration>
 		<Sound>
 			<Name>ExplosionSmallTest</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -703,8 +1031,9 @@
 		<Scale>0.75</Scale>
 		<LightColor X="1.0" Y="0.3" Z="0.05" />
 		<LightIntensity>160000000000.0</LightIntensity>
+		<LightSourceRadius>8.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>2.0</LightDuration>
+		<LightDuration>5.0</LightDuration>
 		<Sound>
 			<Name>SmallShipExplosion</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -717,7 +1046,6 @@
 			<Size>0.2</Size>
 			<Duration>0.5</Duration>
 		</Vibrations>
-		<Smog>0</Smog>
 	</Effect>
 
 	<Effect>
@@ -726,8 +1054,9 @@
 		<Scale>0.35</Scale>
 		<LightColor X="0.2" Y="0.6" Z="1.0" />
 		<LightIntensity>3000000000000.0</LightIntensity>
+		<LightSourceRadius>15.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>2.5</LightDuration>
+		<LightDuration>1.5</LightDuration>
 		<Sound>
 			<Name>EMPExplosion</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -737,6 +1066,7 @@
 			<Size>0.03</Size>
 			<Duration>0.7</Duration>
 		</Vibrations>
+		<Smog Radius="0.35" Density="1.2" Delay="0.2" Release="1.5" Tail="6" TailShare="0.3" Shock="5" ScaleRef="2" />
 	</Effect>
 
 	<Effect>
@@ -745,8 +1075,9 @@
 		<Scale>1.0</Scale>
 		<LightColor X="0.2" Y="0.4" Z="1.0" />
 		<LightIntensity>2000000000000.0</LightIntensity>
+		<LightSourceRadius>25.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>1.25</LightDuration>
+		<LightDuration>1.5</LightDuration>
 		<Sound>
 			<Name>EMPExplosion</Name>
 			<PostFixRandomCount>-1</PostFixRandomCount>
@@ -766,8 +1097,10 @@
 		<Scale>1.0</Scale>
 		<LightColor X="1.0" Y="0.4" Z="0.1" />
 		<LightIntensity>10000000000.0</LightIntensity>
+		<LightSourceRadius>1.5</LightSourceRadius>
 		<LightCutoff>150.0</LightCutoff>
-		<LightDuration>4.5</LightDuration>
+		<LightDuration>5.0</LightDuration>
+		<LightFadeStops>6</LightFadeStops>
 		<LightOffset X="0" Y="0.03" Z="0" />
 		<Sound>
 			<Name>FarExplosion</Name>
@@ -788,8 +1121,10 @@
 		<Scale>1.0</Scale>
 		<LightColor X="1.0" Y="0.4" Z="0.1" />
 		<LightIntensity>10000000000.0</LightIntensity>
+		<LightSourceRadius>3.0</LightSourceRadius>
 		<LightCutoff>150.0</LightCutoff> <!-- want to affect interceptor cockpit interior a bit -->
-		<LightDuration>7.0</LightDuration>
+		<LightFadeStops>6</LightFadeStops>
+		<LightDuration>11.0</LightDuration>
 		<LightOffset X="0" Y="0.03" Z="0" />
 		<Sound>
 			<Name>FarExplosion</Name>
@@ -811,6 +1146,7 @@
 		<Scale>1.0</Scale>
 		<LightColor X="1.0" Y="0.4" Z="0.1" />
 		<LightIntensity>20000000000.0</LightIntensity>
+		<LightSourceRadius>4.0</LightSourceRadius>
 		<LightCutoff>200.0</LightCutoff> <!-- want to affect interceptor cockpit interior a bit -->
 		<LightDuration>8.0</LightDuration>
 		<LightOffset X="0" Y="0.03" Z="0" />
@@ -834,8 +1170,10 @@
 		<Scale>1.0</Scale>
 		<LightColor X="1.0" Y="0.2" Z="0.0" />
 		<LightIntensity>800000000000.0</LightIntensity>
+		<LightSourceRadius>12.0</LightSourceRadius>
 		<LightMLQ>8192.0</LightMLQ>
-		<LightDuration>25.0</LightDuration>
+		<LightDuration>10.0</LightDuration>
+		<LightFadeStops>6</LightFadeStops>
 		<LightOffset X="0" Y="0" Z="0.25" />
 		<Vibrations>
 			<Amplitude>0.015</Amplitude>
@@ -855,6 +1193,43 @@
 		<Vibrations>
 			<Amplitude>0.1</Amplitude>
 		</Vibrations>
+	</Effect>
+	<Effect>
+		<Name>CollisionOcean</Name>
+		<Scale>5.0</Scale>
+		<ParticleSystem>ParticleEffects/Ocean/P_OceanSplash</ParticleSystem>
+		<Vibrations>
+			<Amplitude>0.05</Amplitude>
+		</Vibrations>
+	</Effect>
+	<Effect>
+		<Name>ImpactOceanSmall</Name>
+		<Scale>12.0</Scale>
+		<ParticleSystem>ParticleEffects/Ocean/P_OceanSplash-small</ParticleSystem>
+	</Effect>
+	<Effect>
+		<Name>ImpactOceanLarge</Name>
+		<Scale>1.0</Scale>
+		<ParticleSystem>ParticleEffects/Ocean/P_OceanSplash_v2</ParticleSystem>
+		<Vibrations>
+			<Amplitude>0.02</Amplitude>
+		</Vibrations>
+	</Effect>
+
+	<Effect>
+		<!-- Bubbles off a hull moving through the sea, spawned one particle at a time into ONE locked
+		     instance (Instance=true) rather than a system per bubble. See C_OCEAN_BUBBLE_* in CGameTypes.h. -->
+		<Name>UnderwaterBubblesFriction</Name>
+		<Scale>1.0</Scale>
+		<ParticleSystem>ParticleEffects/Ocean/P_OceanBubbles</ParticleSystem>
+		<Instance>true</Instance>
+	</Effect>
+	<Effect>
+		<!-- Bubbles spawning underwater around the camera as an 'ambience' effect -->
+		<Name>UnderwaterBubblesAmbient</Name>
+		<Scale>1.0</Scale>
+		<ParticleSystem>ParticleEffects/Ocean/P_UnderwaterBubbles</ParticleSystem>
+		<Instance>true</Instance>
 	</Effect>
 
 	<Effect>
@@ -879,14 +1254,12 @@
 
 	<Effect>
 		<Name>WindDust</Name>
-		<!-- <ParticleSystem>Particles/Atmospheres/Effects/101_Wind-Dust</ParticleSystem> -->
 		<ParticleSystem>ParticleEffects/Atmospherics/101_Wind-Dust</ParticleSystem>
 		<Instance>true</Instance>
 	</Effect>
 
 	<Effect>
 		<Name>WeaponDamageSmoke</Name>
-		<!-- <ParticleSystem>Particles/Smoke/Effects/P_Weapon_Damaged</ParticleSystem> -->
 		<ParticleSystem>ParticleEffects/Smokes/P_Weapon_Damaged</ParticleSystem>
 		<Instance>true</Instance>
 	</Effect>
@@ -897,6 +1270,7 @@
 		<Scale>1.5</Scale>
 		<LightColor X="0.4" Y="0.3" Z="1.0" />
 		<LightIntensity>200000000000.0</LightIntensity>
+		<LightSourceRadius>25.0</LightSourceRadius>
 		<LightCutoff>1000.0</LightCutoff>
 		<LightDuration>0.75</LightDuration>
 		<Vibrations>
@@ -910,6 +1284,7 @@
 		<Scale>1.5</Scale>
 		<LightColor X="0.4" Y="0.3" Z="1.0" />
 		<LightIntensity>200000000000.0</LightIntensity>
+		<LightSourceRadius>25.0</LightSourceRadius>
 		<LightCutoff>1000.0</LightCutoff>
 		<LightDuration>0.75</LightDuration>
 		<Vibrations>
@@ -964,8 +1339,10 @@
 		<Scale>0.25</Scale>
 		<LightColor X="1.0" Y="0.9" Z="0.8" />
 		<LightIntensity>100000000.0</LightIntensity>
+		<LightSourceRadius>0.5</LightSourceRadius>
 		<LightCutoff>50.0</LightCutoff>
-		<LightDuration>1.0</LightDuration>
+		<LightDuration>10.0</LightDuration>
+		<LightFadeStops>4</LightFadeStops>
 		<Sound>
 			<Name>ChaffTravel</Name>
 			<DuplicateRange>0.01</DuplicateRange>
@@ -990,6 +1367,7 @@
 		<Name>CratePickup</Name>
 		<LightColor X="1.0" Y="0.9" Z="0.8" />
 		<LightIntensity>100000000.0</LightIntensity>
+		<LightSourceRadius>0.3</LightSourceRadius>
 		<LightCutoff>50.0</LightCutoff>
 		<LightDuration>0.25</LightDuration>
 		<Sound>
@@ -1008,8 +1386,9 @@
 		<Scale>1.1</Scale>
 		<LightColor X="0.0" Y="0.9" Z="1.0" />
 		<LightIntensity>1000000000000.0</LightIntensity>
+		<LightSourceRadius>30.0</LightSourceRadius>
 		<LightCutoff>1000.0</LightCutoff>
-		<LightDuration>5.0</LightDuration>
+		<LightDuration>2.0</LightDuration>
 		<Sound>
 			<Name>WarpJam</Name>
 			<DuplicateRange>0.25</DuplicateRange>
@@ -1027,6 +1406,7 @@
 		<Scale>0.20</Scale>
 		<LightColor X="1.0" Y="0.4" Z="0.0" />
 		<LightIntensity>100000000.0</LightIntensity>
+		<LightSourceRadius>0.15</LightSourceRadius>
 		<LightCutoff>60.0</LightCutoff>
 		<LightDuration>0.5</LightDuration>
 		<Sound>
@@ -1046,6 +1426,7 @@
 		<Scale>0.20</Scale>
 		<LightColor X="1.0" Y="0.4" Z="0.0" />
 		<LightIntensity>1000000000.0</LightIntensity>
+		<LightSourceRadius>0.05</LightSourceRadius>
 		<LightCutoff>20.0</LightCutoff>
 		<LightDuration>0.5</LightDuration>
 		<Sound>
@@ -1081,14 +1462,6 @@
 		<Instance>true</Instance>
 		<Scale>1.0</Scale>
 		<DistOffsetSort>500.0</DistOffsetSort>
-	</Effect>
-
-	<Effect>
-		<Name>BattleSmog</Name>
-		<!-- <ParticleSystem>Particles/Smoke/Effects/P_LitSmoke</ParticleSystem> -->
-		<ParticleSystem>ParticleEffects/Smokes/P_Battle-smoke</ParticleSystem>
-		<Instance>true</Instance>
-		<DistOffsetSort>1000.0</DistOffsetSort>
 	</Effect>
 
 	<!-- CACHED EFFECTS, not used for gameplay, just to optimize spawning actors -->

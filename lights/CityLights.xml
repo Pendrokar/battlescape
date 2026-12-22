@@ -1,0 +1,84 @@
+<CityLights ScreenSize="0.02" MaxLights="1024" RadiusFraction="0.01" HeightFraction="0.5" Candela="1024">
+	<!--
+		The lights every city mask places, for every planet: a mask's ALPHA channel picks the type, its BLUE the reach.
+		Because the table is global, a mask is enough to bake a city's far-field lightmap (Docs/Claude/Props/Audit/
+		PlanCityFarLightsAndRoads.md part A). A city that wants another look asks for another type index here.
+		The lightmaps are baked from this table: re-run Props/Scripts/ProduceCityLightmaps.py after changing
+		Candela, RadiusFraction, HeightFraction, the ambient's radii, or a type's colour, Intensity, ScreenScale or blink.
+
+		ScreenSize     size on screen a light appears at, before the lighting quality scales it
+		DespawnSize    and is removed below; defaults to 80% of ScreenSize
+		MaxLights      the most lights the scene keeps, within the lighting quality's own budget
+		RadiusFraction of a city's mask size, sqrt(RangeX x RangeY), which a BLUE of 255 reaches
+		HeightFraction how far over the ground a light stands, as a fraction of its own reach
+		Candela        intensity at the edge of a light's reach: its brightness, not its reach
+
+		Per type: R G B the colour, Intensity on top of what its reach asks for, ScreenScale multiplying its size on
+		screen, and BlinkPeriod / BlinkOn / BlinkGroup (seconds, duty, km per group) for a blinking one.
+
+		Ambient: the light of the whole city, blurred and added under it, so no district is pitch black
+		(Docs/Claude/Props/Audit/AuditCityAmbientLightmap.md).
+		Strength       its flux, as a fraction of the city's light; applied at run time, no re-bake
+		DistrictKm     the radius of its district-scale blur, and GlowKm of its city-scale glow (sigmas, on a mask of
+		               the generated set, 30 km per 512 pixels)
+		GlowWeight     the glow's share of the two
+
+		FarBoost: a gain on the lightmaps' light seen from far away, where the streets average into the dark blocks and
+		most of a city falls under the night exposure's black (Docs/Claude/Props/Scripts/StudyCityOrbitBoost.py). Applied
+		at run time, no re-bake; StartKm must stay past the live lights (~37 km) and the lamps (~58 km).
+		Gain           at FullKm and beyond; 1 or 0 turns it off
+		StartKm        camera distance the ramp starts at; it climbs the same stops per doubling of the distance
+		FullKm         and reaches Gain at
+	-->
+	<Ambient Strength="0.6" DistrictKm="0.41" GlowKm="0.82" GlowWeight="0.64" />
+	<FarBoost Gain="8" StartKm="100" FullKm="400" />
+	<!-- AltitudeFade: the lightmaps' light up the towers (CClientCityLightmaps): whole to StartKm over a city's highest
+	     ground, then halving every HalfLifeKm, rescaled to nothing at TopKm: also how high the lightmaps' boxes reach. -->
+	<AltitudeFade StartKm="0.5" HalfLifeKm="0.75" TopKm="5" />
+	<!-- 1 small street, 9 medium street, 2 boulevard and highway, 3 pad, 4 plaza, 5 megablock roof, 6 crossing,
+	     7 pad beacon, 8 junction (GeneratePropCityMask.py). 10-16 are rarer colours drawn per district: 10 and 11 white
+	     streets, 12-14 magenta, blue and amber roofs, 15 cyan plazas, 16 red crossings. -->
+	<Type Index="1" R="1.0" G="0.4" B="0.15" Intensity="2.0" />
+	<Type Index="2" R="0.75" G="0.85" B="1.0" Intensity="4.0" />
+	<Type Index="3" R="1.0" G="0.15" B="0.1" Intensity="24.0" ScreenScale="3.0" />
+	<Type Index="4" R="1.0" G="0.95" B="0.85" Intensity="32.0" ScreenScale="4.0" />
+	<Type Index="5" R="0.55" G="1.0" B="0.9" Intensity="32.0" ScreenScale="4.0" />
+	<Type Index="6" R="0.85" G="0.5" B="1.0" Intensity="32.0" ScreenScale="4.0" />
+	<Type Index="7" R="1.0" G="0.1" B="0.05" Intensity="64.0" ScreenScale="4.0" BlinkPeriod="1.2" BlinkOn="0.25" BlinkGroup="0.5" />
+	<Type Index="8" R="1.0" G="0.6" B="0.1" Intensity="64.0" ScreenScale="4.0" BlinkPeriod="2.0" BlinkOn="0.5" BlinkGroup="1.5" />
+	<Type Index="9" R="1.0" G="0.72" B="0.42" Intensity="4.0" />
+	<Type Index="10" R="0.82" G="0.9" B="1.0" Intensity="2.0" />
+	<Type Index="11" R="0.82" G="0.9" B="1.0" Intensity="4.0" />
+	<Type Index="12" R="1.0" G="0.3" B="0.8" Intensity="32.0" ScreenScale="4.0" />
+	<Type Index="13" R="0.3" G="0.55" B="1.0" Intensity="32.0" ScreenScale="4.0" />
+	<Type Index="14" R="1.0" G="0.75" B="0.2" Intensity="32.0" ScreenScale="4.0" />
+	<Type Index="15" R="0.4" G="0.95" B="1.0" Intensity="32.0" ScreenScale="4.0" />
+	<Type Index="16" R="1.0" G="0.25" B="0.2" Intensity="32.0" ScreenScale="4.0" />
+	<!-- 17-34: the types of a mask's LIGHT LIST, <Mask>.lights.png (Docs/Claude/Props/Scripts/ProduceCityLights.py), which
+	     replaces the image's street and crossing lights (1, 2, 6, 9-11, 16) on every mask that has one.
+	     17 a road crossing's four corner lights.
+	     18-21 a road's side lights by its class: highway (white), arterial / spine / ring (pale yellow), the other
+	     through roads (yellow), avenue (orange). Each class is dimmer than the one above; the brighter ones show by
+	     day as the crossings' do.
+	     22-31 a district's streets, five colour families of two types each, the alleys' then the through streets':
+	     red, amber, white, teal, magenta.
+	     32-34 the accents on the through streets' corners: cyan, pink, amber. -->
+	<Type Index="17" R="0.85" G="0.5" B="1.0" Intensity="24.0" ScreenScale="2.0" />
+	<Type Index="18" R="0.75" G="0.85" B="1.0" Intensity="28.0" />
+	<Type Index="19" R="1.0" G="0.92" B="0.65" Intensity="24.0" />
+	<Type Index="20" R="1.0" G="0.78" B="0.3" Intensity="20.0" />
+	<Type Index="21" R="1.0" G="0.5" B="0.15" Intensity="16.0" />
+	<Type Index="22" R="1.0" G="0.25" B="0.1" Intensity="8.0" />
+	<Type Index="23" R="1.0" G="0.5" B="0.25" Intensity="12.0" />
+	<Type Index="24" R="1.0" G="0.5" B="0.15" Intensity="8.0" />
+	<Type Index="25" R="1.0" G="0.75" B="0.4" Intensity="12.0" />
+	<Type Index="26" R="0.8" G="0.88" B="1.0" Intensity="8.0" />
+	<Type Index="27" R="0.95" G="0.97" B="1.0" Intensity="12.0" />
+	<Type Index="28" R="0.25" G="0.9" B="0.75" Intensity="8.0" />
+	<Type Index="29" R="0.6" G="1.0" B="0.9" Intensity="12.0" />
+	<Type Index="30" R="1.0" G="0.3" B="0.7" Intensity="8.0" />
+	<Type Index="31" R="1.0" G="0.6" B="0.85" Intensity="12.0" />
+	<Type Index="32" R="0.6" G="0.95" B="1.0" Intensity="24.0" ScreenScale="3.0" />
+	<Type Index="33" R="1.0" G="0.3" B="0.6" Intensity="24.0" ScreenScale="3.0" />
+	<Type Index="34" R="1.0" G="0.8" B="0.3" Intensity="24.0" ScreenScale="3.0" />
+</CityLights>

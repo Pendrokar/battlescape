@@ -1,0 +1,2858 @@
+<ActorConfig>
+	<Meta>
+		<ActorType>Planet</ActorType>
+		<MapIconName>Moon</MapIconName>
+		<MapIconColor X="0.34" Y="0.25" Z="0.14" W="1" />
+		<MapIconSize>1000</MapIconSize>
+	</Meta>
+	<CNodeComponent>
+		<TransformNode>
+		</TransformNode>
+	</CNodeComponent>
+	<CServerActorComponent>
+		<Name>Cynira</Name>
+		<NetworkRange>0.0005</NetworkRange>
+	</CServerActorComponent>
+	<CServerSensorComponent>
+		<EmissionsRange>600000000.0</EmissionsRange>
+		<SensorPower>0.0</SensorPower>
+	</CServerSensorComponent>
+	<CServerPlanetComponent>
+		<Theme>dune</Theme>
+		<StationOrbit AltMin="189.2" AltMax="939.2" />
+		<LandBaseSites>
+			<!-- Written by PlanetGen/Scripts/PlaceLandBaseSites.py: a site's Fit lists every landbase validated there, at its heading (degrees clockwise from north of the base's +Y). -->
+			<Site Name="Site 01" Feature="Plateau">
+				<Position X="0.367263" Y="0.850855" Z="0.375717" />
+				<Fit Class="SFC_LandBase_Large1" Heading="195.0" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="255.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="120.0" />
+				<Fit Class="SFC_LandBase_Medium2" Heading="210.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="270.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="225.0" />
+			</Site>
+			<Site Name="Site 02" Feature="Plateau">
+				<Position X="0.898466" Y="-0.346047" Z="-0.270203" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="75.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="60.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="45.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="240.0" />
+			</Site>
+			<Site Name="Site 03" Feature="Plateau">
+				<Position X="-0.770474" Y="-0.000579" Z="0.637471" />
+				<Fit Class="SFC_LandBase_Large1" Heading="90.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="165.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="135.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="135.0" />
+			</Site>
+			<Site Name="Site 04" Feature="Plateau">
+				<Position X="-0.714946" Y="-0.689183" Z="-0.117809" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="255.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="210.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="345.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="300.0" />
+			</Site>
+			<Site Name="Site 05" Feature="Plateau">
+				<Position X="0.028445" Y="0.753079" Z="-0.657315" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="285.0" />
+			</Site>
+			<Site Name="Site 06" Feature="Plateau">
+				<Position X="-0.204197" Y="0.950274" Z="0.235125" />
+				<Fit Class="SFC_LandBase_Small2" Heading="30.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="330.0" />
+			</Site>
+			<Site Name="Site 07" Feature="Plateau">
+				<Position X="-0.953176" Y="-0.048766" Z="0.298459" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="45.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="60.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="30.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="0.0" />
+			</Site>
+			<Site Name="Site 08" Feature="Plateau">
+				<Position X="-0.749110" Y="0.152298" Z="-0.644701" />
+				<Fit Class="SFC_LandBase_Large2" Heading="150.0" />
+				<Fit Class="SFC_LandBase_Large1" Heading="75.0" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="285.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="330.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="120.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="120.0" />
+			</Site>
+			<Site Name="Site 09" Feature="Plateau">
+				<Position X="-0.757871" Y="0.637227" Z="0.139906" />
+				<Fit Class="SFC_LandBase_Small2" Heading="240.0" />
+			</Site>
+			<Site Name="Site 10" Feature="Plateau">
+				<Position X="0.493216" Y="0.423172" Z="0.760042" />
+				<Fit Class="SFC_LandBase_Large2" Heading="60.0" />
+				<Fit Class="SFC_LandBase_Large1" Heading="60.0" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="315.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="135.0" />
+				<Fit Class="SFC_LandBase_Medium2" Heading="135.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="45.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="45.0" />
+			</Site>
+			<Site Name="Site 11" Feature="Enclosed">
+				<Position X="0.402704" Y="-0.824916" Z="-0.396666" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="30.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="30.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="345.0" />
+			</Site>
+			<Site Name="Site 12" Feature="Enclosed">
+				<Position X="0.452013" Y="-0.786664" Z="0.420528" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="60.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="75.0" />
+			</Site>
+			<Site Name="Site 13" Feature="Enclosed">
+				<Position X="0.724899" Y="0.662699" Z="-0.188019" />
+				<Fit Class="SFC_LandBase_Small2" Heading="210.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="165.0" />
+			</Site>
+			<Site Name="Site 14" Feature="Enclosed">
+				<Position X="-0.454699" Y="-0.858563" Z="0.236894" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="330.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="135.0" />
+			</Site>
+			<Site Name="Site 15" Feature="Enclosed">
+				<Position X="0.032999" Y="-0.995909" Z="-0.084117" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="315.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="195.0" />
+			</Site>
+			<Site Name="Site 16" Feature="Enclosed">
+				<Position X="-0.364545" Y="-0.885173" Z="-0.289095" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="300.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="30.0" />
+			</Site>
+			<Site Name="Site 17" Feature="Enclosed">
+				<Position X="0.675903" Y="-0.040065" Z="0.735901" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="135.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="255.0" />
+			</Site>
+			<Site Name="Site 18" Feature="Mountain">
+				<Position X="-0.399952" Y="-0.692892" Z="0.599949" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="165.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="345.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="300.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="90.0" />
+			</Site>
+			<Site Name="Site 19" Feature="Plateau">
+				<Position X="-0.179611" Y="0.689740" Z="0.701426" />
+				<Fit Class="SFC_LandBase_Small2" Heading="165.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="60.0" />
+			</Site>
+			<Site Name="Site 20" Feature="Plateau">
+				<Position X="0.101994" Y="-0.130416" Z="-0.986199" />
+				<Fit Class="SFC_LandBase_Small2" Heading="90.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="225.0" />
+			</Site>
+			<Site Name="Site 21" Feature="Plateau">
+				<Position X="0.891617" Y="-0.348535" Z="0.289038" />
+				<Fit Class="SFC_LandBase_Large2" Heading="180.0" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="300.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="60.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="15.0" />
+			</Site>
+			<Site Name="Site 22" Feature="Plateau">
+				<Position X="-0.402140" Y="0.526221" Z="-0.749250" />
+				<Fit Class="SFC_LandBase_Small2" Heading="225.0" />
+			</Site>
+			<Site Name="Site 23" Feature="Plateau">
+				<Position X="-0.157225" Y="-0.467117" Z="-0.870104" />
+				<Fit Class="SFC_LandBase_Large2" Heading="255.0" />
+				<Fit Class="SFC_LandBase_Large1" Heading="270.0" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="345.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="60.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="150.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="165.0" />
+			</Site>
+			<Site Name="Site 24" Feature="Plateau">
+				<Position X="0.153173" Y="-0.031576" Z="0.987695" />
+				<Fit Class="SFC_LandBase_Large2" Heading="330.0" />
+				<Fit Class="SFC_LandBase_Large1" Heading="120.0" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="75.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="165.0" />
+				<Fit Class="SFC_LandBase_Medium2" Heading="45.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="300.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="60.0" />
+			</Site>
+			<Site Name="Site 25" Feature="Plateau">
+				<Position X="0.902867" Y="0.426689" Z="0.052610" />
+				<Fit Class="SFC_LandBase_Large2" Heading="150.0" />
+				<Fit Class="SFC_LandBase_Large1" Heading="300.0" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="105.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="345.0" />
+				<Fit Class="SFC_LandBase_Medium2" Heading="45.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="135.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="0.0" />
+			</Site>
+		</LandBaseSites>
+	</CServerPlanetComponent>
+	<CActorComponent>
+		<Indicator>Planet</Indicator>
+		<SurfaceType>Surface</SurfaceType>
+	</CActorComponent>
+	<CClientActorComponent>
+	</CClientActorComponent>
+	<CBodyComponent>
+	</CBodyComponent>
+
+	<!-- Generated by PlanetGen/Scripts/GeneratePlanet.py
+	     Regenerate: GeneratePlanet.py with seed 61016 and theme dune
+	     (a double dash cannot appear in an XML comment, so the switches are spelled out)
+	     Elevation: continents: warped multifractal; coasts: no sea, hills grow over the lowest third of the ground; provinces; mountains: gullied (6 base + 8 gully octaves, 26 km), erosion index 0.27 (x0.88 of the type's), ranges on the continents' highlands, provinces; craters: 8 tiers; calm ground: lowlands keep 25% of the mid band, calm regions 45%; detail: cell / smooth across ~1994 km regions, relief and roughness modulated at ~446 km; themes: dune 62% x volcanic 38%; atmosphere: fluorine 62% x fluorine 38%; atmosphere: HR 7.1 -> 7.4 km and HM 8.7 -> 8.9 km at 9.52 m/s2; clouds: none; ring: none; ocean: none; cities: none drawn, chance 0.10; props placed on their own ground: 13 prop(s) over 13 layer(s)
+	     185 octave points of 200, 15 layers, 21 rules, contrast 0.36, rule coverage 100% -->
+
+	<CPlanetComponent>
+		<Type>Terrestrial</Type>
+		<Radius>5369</Radius>
+		<RotationSpeed Value="0.0" />
+		<GravityMass>4.11e21</GravityMass>
+		<Ground State="true">
+			<Patch TexRes="512" />
+			<SeaLevel Value="0.0" />
+			<Slope Power="1.0" />
+			<Fractal Altitude="0.075" Slope="0.15" />
+			<Elevation Min="0.0" Max="14.3" Output="Result" Seed="61016" aridity="0.919679" erosion="0.737951" glaciation="0.00453112" hydrology="0.13247" impactAge="0.548214" roughness="0.428488" tectonics="0.254123" volcanism="0.0727987">
+				<Node ID="planetPos" Type="VarParamVector" Name="planetPosWorld" />
+				<Node ID="contWarpPos" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="13.711081, 13.8795904, 14.2651217, 13.2380744" />
+				</Node>
+				<Node ID="contWarp" Type="RidgedMultifractal" FreqScale="0.56" Gain="1.58413372" Lacunarity="2.03172837" Octaves="9" Power="2" SOffset="0.928985406">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="contWarpPos" />
+				</Node>
+				<Node ID="contSampBase" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="1.77421677, 2.16888947, 1.87700821, 1.99464529" />
+				</Node>
+				<Node ID="contSampWarp" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="contWarp" />
+				    <Input Slot="B" LinkType="Vec3" Value="0.0477445685, 0.0477445685, 0.0477445685, 0.0477445685" />
+				</Node>
+				<Node ID="contSamp" Type="Add">
+				    <Input Slot="A" LinkType="Vec3" Ref="contSampBase" />
+				    <Input Slot="B" LinkType="Vec3" Ref="contSampWarp" />
+				</Node>
+				<Node ID="continents" Type="MultifractalDeriv" Erosion="0.481228154" HFactor="0.18198156" Lacunarity="2.03626407" Octaves="10" SOffset="0.765248407">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="contSamp" />
+				</Node>
+				<Node ID="contAmp" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="continents" />
+				    <Input Slot="B" LinkType="Float" Value="0.263199783" />
+				</Node>
+				<Node ID="contMaskScale" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="continents" />
+				    <Input Slot="B" LinkType="Float" Value="1.96074997" />
+				</Node>
+				<Node ID="contMaskBias" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="contMaskScale" />
+				    <Input Slot="B" LinkType="Float" Value="-1.1113212" />
+				</Node>
+				<Node ID="contMask" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="contMaskBias" />
+				</Node>
+				<Node ID="lowGroundScale" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="continents" />
+				    <Input Slot="B" LinkType="Float" Value="1.88346187" />
+				</Node>
+				<Node ID="lowGroundBias" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="lowGroundScale" />
+				    <Input Slot="B" LinkType="Float" Value="-0.279241862" />
+				</Node>
+				<Node ID="lowGround" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="lowGroundBias" />
+				</Node>
+				<Node ID="provinceWarpPos" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="3.26080664, 3.25391359, 3.14399826, 3.24632383" />
+				</Node>
+				<Node ID="provinceWarp" Type="RidgedMultifractal" FreqScale="0.56" Gain="1.78605463" Lacunarity="2.05726324" Octaves="4" Power="2" SOffset="0.937283558">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="provinceWarpPos" />
+				</Node>
+				<Node ID="provinceSampBase" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="1.62644049, 2.02013049, 1.84225551, 1.83383029" />
+				</Node>
+				<Node ID="provinceSampWarp" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="provinceWarp" />
+				    <Input Slot="B" LinkType="Vec3" Value="0.855108451, 0.855108451, 0.855108451, 0.855108451" />
+				</Node>
+				<Node ID="provinceSamp" Type="Add">
+				    <Input Slot="A" LinkType="Vec3" Ref="provinceSampBase" />
+				    <Input Slot="B" LinkType="Vec3" Ref="provinceSampWarp" />
+				</Node>
+				<Node ID="provinceNoise" Type="Multifractal" HFactor="0.238525337" Lacunarity="2.05" Octaves="7" SOffset="0.711895156">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="provinceSamp" />
+				</Node>
+				<Node ID="provinceScale" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="provinceNoise" />
+				    <Input Slot="B" LinkType="Float" Value="1.32483245" />
+				</Node>
+				<Node ID="provinceBias" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="provinceScale" />
+				    <Input Slot="B" LinkType="Float" Value="-1.36858205" />
+				</Node>
+				<Node ID="province" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="provinceBias" />
+				</Node>
+				<Node ID="provinceSharp" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="province" />
+				    <Input Slot="B" LinkType="Float" Value="1.62720409" />
+				</Node>
+				<Node ID="rangeStructurePos" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="15.5969801, 15.5969801, 15.5969801, 15.5969801" />
+				</Node>
+				<Node ID="rangeStructure" Type="ErodedNoise" Detail="2.5" Frequency="2" GullyOctaves="5" HFactor="0" Octaves="3" Params="0.3, 0.8, 0.272650996, 1.09988865" Rounding="0.1, 0.1, 1" Weight="0.5">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="rangeStructurePos" />
+				    <Input Slot="Direction" LinkType="Vec3" Ref="planetPos" />
+				</Node>
+				<Node ID="rangeCentred" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="rangeStructure" />
+				    <Input Slot="B" LinkType="Float" Value="0.244401839" />
+				</Node>
+				<Node ID="rangeUnit" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="rangeCentred" />
+				    <Input Slot="B" LinkType="Float" Value="2.64328393" />
+				</Node>
+				<Node ID="mtnContUnitScale" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="continents" />
+				    <Input Slot="B" LinkType="Float" Value="2.09449084" />
+				</Node>
+				<Node ID="mtnContUnit" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="mtnContUnitScale" />
+				    <Input Slot="B" LinkType="Float" Value="-1.98294877" />
+				</Node>
+				<Node ID="mtnStructureCut" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="rangeUnit" />
+				    <Input Slot="B" LinkType="Float" Value="0.4" />
+				</Node>
+				<Node ID="mtnHighField" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="mtnContUnit" />
+				    <Input Slot="B" LinkType="Float" Ref="mtnStructureCut" />
+				</Node>
+				<Node ID="mtnHighScale" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="mtnHighField" />
+				    <Input Slot="B" LinkType="Float" Value="1.36842346" />
+				</Node>
+				<Node ID="mtnHighBias" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="mtnHighScale" />
+				    <Input Slot="B" LinkType="Float" Value="-2.83031247" />
+				</Node>
+				<Node ID="mtnHigh" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="mtnHighBias" />
+				</Node>
+				<Node ID="mtnProvinces" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="mtnHigh" />
+				    <Input Slot="B" LinkType="Float" Ref="provinceSharp" />
+				</Node>
+				<Node ID="mtnReliefSpan" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="rangeUnit" />
+				    <Input Slot="B" LinkType="Float" Value="0.5" />
+				</Node>
+				<Node ID="mtnReliefBias" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="mtnReliefSpan" />
+				    <Input Slot="B" LinkType="Float" Value="0.5" />
+				</Node>
+				<Node ID="mtnReliefUnit" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="mtnReliefBias" />
+				</Node>
+				<Node ID="mtnRelief" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="mtnReliefUnit" />
+				    <Input Slot="B" LinkType="Float" Value="0.12" />
+				</Node>
+				<Node ID="mtnHillFade" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="lowGround" />
+				    <Input Slot="B" LinkType="Float" Value="0.06" />
+				</Node>
+				<Node ID="mtnHills" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="mtnProvinces" />
+				    <Input Slot="B" LinkType="Float" Ref="mtnHillFade" />
+				</Node>
+				<Node ID="mtnReachInland" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="mtnHills" />
+				    <Input Slot="B" LinkType="Float" Ref="mtnRelief" />
+				</Node>
+				<Node ID="mountainsPos" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="206.5, 206.5, 206.5, 206.5" />
+				</Node>
+				<Node ID="mountains" Type="ErodedNoise" BaseStats="0.530314487, 0.25565119, 0.811505501" Detail="1.5" FoldOctaves="2" FoldRound="0.15" Frequency="2" GullyOctaves="8" HFactor="0" HeightWeight="0.6" Octaves="6" Params="0.2, 0.221, 0.12813284, 1.53364058" RidgeOctaves="1" Rounding="0.15, 0.25, 1.5" Weight="0.48">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="mountainsPos" />
+				    <Input Slot="Direction" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="Reach" LinkType="Float" Ref="mtnReachInland" />
+				</Node>
+				<Node ID="mtnLift" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="mountains" />
+				    <Input Slot="B" LinkType="Float" Value="0.285626395" />
+				</Node>
+				<Node ID="mtnUplift" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="mtnProvinces" />
+				    <Input Slot="B" LinkType="Float" Value="0.0509849645" />
+				</Node>
+				<Node ID="mtnMasked" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="mtnLift" />
+				    <Input Slot="B" LinkType="Float" Ref="mtnReachInland" />
+				</Node>
+				<Node ID="mtnAmp" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="mtnMasked" />
+				    <Input Slot="B" LinkType="Float" Value="0.11369328" />
+				</Node>
+				<Node ID="cratWarpPos" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="40.1710455, 41.9702806, 43.1873123, 42.6430391" />
+				</Node>
+				<Node ID="cratWarp" Type="Multifractal" HFactor="0.230740833" Lacunarity="2.04380145" Octaves="2" SOffset="0.717328943">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratWarpPos" />
+				</Node>
+				<Node ID="cratWarpPos2" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="209.965052, 172.199862, 189.16424, 189.244555" />
+				</Node>
+				<Node ID="cratWarp2" Type="Multifractal" HFactor="0.239648558" Lacunarity="2.009625" Octaves="2" SOffset="0.751025741">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratWarpPos2" />
+				</Node>
+				<Node ID="cratWarpPos3" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="711.35996, 705.85434, 805.646371, 763.95052" />
+				</Node>
+				<Node ID="cratWarp3" Type="Multifractal" HFactor="0.276882097" Lacunarity="2.05787427" Octaves="2" SOffset="0.743248699">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratWarpPos3" />
+				</Node>
+				<Node ID="cratWarpPos4" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="3504.25824, 3102.82546, 3176.07874, 3423.01155" />
+				</Node>
+				<Node ID="cratWarp4" Type="Multifractal" HFactor="0.200689608" Lacunarity="2.03365526" Octaves="2" SOffset="0.679205593">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratWarpPos4" />
+				</Node>
+				<Node ID="cratFieldPos" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="13.5310405, 13.5310405, 13.5310405, 13.5310405" />
+				</Node>
+				<Node ID="cratField" Type="VolcanoField" Density="0.898050169" Params="0.33, 0.5, 3, 0.1">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratFieldPos" />
+				</Node>
+				<Node ID="cratT" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatW" Ref="cratField" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratWobS" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratWarp" />
+				    <Input Slot="B" LinkType="Float" Value="0.125253596" />
+				</Node>
+				<Node ID="cratWob" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratWobS" />
+				    <Input Slot="B" LinkType="Float" Value="0.88" />
+				</Node>
+				<Node ID="cratS" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT" />
+				    <Input Slot="B" LinkType="Float" Ref="cratWob" />
+				</Node>
+				<Node ID="cratSafe" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratS" />
+				    <Input Slot="B" LinkType="Float" Value="0.1" />
+				</Node>
+				<Node ID="cratBowlP" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe" />
+				    <Input Slot="B" LinkType="Float" Value="3" />
+				</Node>
+				<Node ID="cratBowlS" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlP" />
+				    <Input Slot="B" LinkType="Float" Value="3" />
+				</Node>
+				<Node ID="cratBowl" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlS" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronP" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronS" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronP" />
+				    <Input Slot="B" LinkType="Float" Value="1.19047619" />
+				</Node>
+				<Node ID="cratApronB" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronS" />
+				    <Input Slot="B" LinkType="Float" Value="-0.19047619" />
+				</Node>
+				<Node ID="cratApronPos" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronB" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratFadeS" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratFadeB" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeS" />
+				    <Input Slot="B" LinkType="Float" Value="6" />
+				</Node>
+				<Node ID="cratFade" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeB" />
+				</Node>
+				<Node ID="cratApron" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronPos" />
+				    <Input Slot="B" LinkType="Float" Ref="cratFade" />
+				</Node>
+				<Node ID="cratProfileD" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron" />
+				</Node>
+				<Node ID="cratProfileND" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD" />
+				    <Input Slot="B" LinkType="Float" Value="-1" />
+				</Node>
+				<Node ID="cratProfileAD" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileND" />
+				</Node>
+				<Node ID="cratProfileHS" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileAD" />
+				    <Input Slot="B" LinkType="Float" Value="-1.66666667" />
+				</Node>
+				<Node ID="cratProfileHR" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHS" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratProfileH" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHR" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratProfileSq" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileH" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileH" />
+				</Node>
+				<Node ID="cratProfileCorr" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileSq" />
+				    <Input Slot="B" LinkType="Float" Value="0.15" />
+				</Node>
+				<Node ID="cratProfileMin" Type="Min">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron" />
+				</Node>
+				<Node ID="cratProfile" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileMin" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileCorr" />
+				</Node>
+				<Node ID="cratEdgeX" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatX" Ref="cratField" />
+				    <Input Slot="B" LinkType="FloatX" Ref="cratField" />
+				</Node>
+				<Node ID="cratEdgeY" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatY" Ref="cratField" />
+				    <Input Slot="B" LinkType="FloatY" Ref="cratField" />
+				</Node>
+				<Node ID="cratEdgeZ" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatZ" Ref="cratField" />
+				    <Input Slot="B" LinkType="FloatZ" Ref="cratField" />
+				</Node>
+				<Node ID="cratEdgeXY" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratEdgeX" />
+				    <Input Slot="B" LinkType="Float" Ref="cratEdgeY" />
+				</Node>
+				<Node ID="cratEdgeSq" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratEdgeXY" />
+				    <Input Slot="B" LinkType="Float" Ref="cratEdgeZ" />
+				</Node>
+				<Node ID="cratEdgeSafe" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratEdgeSq" />
+				    <Input Slot="B" LinkType="Float" Value="0.0001" />
+				</Node>
+				<Node ID="cratEdgeLen" Type="Sqrt">
+				    <Input Slot="A" LinkType="Float" Ref="cratEdgeSafe" />
+				</Node>
+				<Node ID="cratBearing" Type="Divide">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratField" />
+				    <Input Slot="B" LinkType="Vec3" Ref="cratEdgeLen" />
+				</Node>
+				<Node ID="cratRayAng" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratBearing" />
+				    <Input Slot="B" LinkType="Vec3" Value="4, 4, 4, 4" />
+				</Node>
+				<Node ID="cratRayRad" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratFieldPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="1.5, 1.5, 1.5, 1.5" />
+				</Node>
+				<Node ID="cratRayMeanderPos" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratFieldPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="1.5, 1.5, 1.5, 1.5" />
+				</Node>
+				<Node ID="cratRayMeander" Type="Fbm" Frequency="2" Octaves="2" Weight="0.5">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratRayMeanderPos" />
+				</Node>
+				<Node ID="cratRayMeanderN" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayMeander" />
+				    <Input Slot="B" LinkType="Float" Value="1.09051261" />
+				</Node>
+				<Node ID="cratRayMeanderZ" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayMeanderN" />
+				    <Input Slot="B" LinkType="Float" Value="-0.5" />
+				</Node>
+				<Node ID="cratRayFmS" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayMeanderZ" />
+				    <Input Slot="B" LinkType="Float" Value="0.4" />
+				</Node>
+				<Node ID="cratRayFm" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayFmS" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratRayAngMod" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratRayAng" />
+				    <Input Slot="B" LinkType="Vec3" Ref="cratRayFm" />
+				</Node>
+				<Node ID="cratRayShift" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayMeanderZ" />
+				    <Input Slot="B" LinkType="Float" Value="0.5" />
+				</Node>
+				<Node ID="cratRayAngShift" Type="Add">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratRayAngMod" />
+				    <Input Slot="B" LinkType="Vec3" Ref="cratRayShift" />
+				</Node>
+				<Node ID="cratRaySamp" Type="Add">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratRayAngShift" />
+				    <Input Slot="B" LinkType="Vec3" Ref="cratRayRad" />
+				</Node>
+				<Node ID="cratRays" Type="RidgedFbm" Frequency="2" Octaves="3" Power="1" Weight="0.5">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratRaySamp" />
+				</Node>
+				<Node ID="cratRayN" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRays" />
+				    <Input Slot="B" LinkType="Float" Value="0.877124622" />
+				</Node>
+				<Node ID="cratRayInS" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe" />
+				    <Input Slot="B" LinkType="Float" Value="5" />
+				</Node>
+				<Node ID="cratRayInB" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayInS" />
+				    <Input Slot="B" LinkType="Float" Value="-4.75" />
+				</Node>
+				<Node ID="cratRayIn" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayInB" />
+				</Node>
+				<Node ID="cratRayOutS" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe" />
+				    <Input Slot="B" LinkType="Float" Value="-0.740740741" />
+				</Node>
+				<Node ID="cratRayOutB" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayOutS" />
+				    <Input Slot="B" LinkType="Float" Value="1.85185185" />
+				</Node>
+				<Node ID="cratRayOut" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayOutB" />
+				</Node>
+				<Node ID="cratRayM" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayIn" />
+				    <Input Slot="B" LinkType="Float" Ref="cratRayOut" />
+				</Node>
+				<Node ID="cratRaySecS" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratWarp" />
+				    <Input Slot="B" LinkType="Float" Value="0.626267982" />
+				</Node>
+				<Node ID="cratRaySecB" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratRaySecS" />
+				    <Input Slot="B" LinkType="Float" Value="-0.1" />
+				</Node>
+				<Node ID="cratRaySec" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratRaySecB" />
+				</Node>
+				<Node ID="cratRayMasked" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayN" />
+				    <Input Slot="B" LinkType="Float" Ref="cratRayM" />
+				</Node>
+				<Node ID="cratRaySectored" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayMasked" />
+				    <Input Slot="B" LinkType="Float" Ref="cratRaySec" />
+				</Node>
+				<Node ID="cratRayFaded" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRaySectored" />
+				    <Input Slot="B" LinkType="Float" Ref="cratFade" />
+				</Node>
+				<Node ID="cratRayEdged" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayFaded" />
+				    <Input Slot="B" LinkType="Float" Ref="cratEdgeSq" />
+				</Node>
+				<Node ID="cratRayAmp" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayEdged" />
+				    <Input Slot="B" LinkType="Float" Value="1.8" />
+				</Node>
+				<Node ID="cratWithRays" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfile" />
+				    <Input Slot="B" LinkType="Float" Ref="cratRayAmp" />
+				</Node>
+				<Node ID="cratAmp" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratWithRays" />
+				    <Input Slot="B" LinkType="Float" Value="0.0825" />
+				</Node>
+				<Node ID="cratFieldPos2" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="28.415185, 28.415185, 28.415185, 28.415185" />
+				</Node>
+				<Node ID="cratField2" Type="VolcanoField" Density="0.867033709" Params="0.33, 0.5, 3, 0.1">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratFieldPos2" />
+				</Node>
+				<Node ID="cratT2" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatW" Ref="cratField2" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratWobS2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratWarp" />
+				    <Input Slot="B" LinkType="Float" Value="0.125253596" />
+				</Node>
+				<Node ID="cratWob2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratWobS2" />
+				    <Input Slot="B" LinkType="Float" Value="0.88" />
+				</Node>
+				<Node ID="cratS2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratWob2" />
+				</Node>
+				<Node ID="cratSafe2" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratS2" />
+				    <Input Slot="B" LinkType="Float" Value="0.1" />
+				</Node>
+				<Node ID="cratBowlP2" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe2" />
+				    <Input Slot="B" LinkType="Float" Value="3" />
+				</Node>
+				<Node ID="cratBowlS2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlP2" />
+				    <Input Slot="B" LinkType="Float" Value="3" />
+				</Node>
+				<Node ID="cratBowl2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlS2" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronP2" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe2" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronS2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronP2" />
+				    <Input Slot="B" LinkType="Float" Value="1.19047619" />
+				</Node>
+				<Node ID="cratApronB2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronS2" />
+				    <Input Slot="B" LinkType="Float" Value="-0.19047619" />
+				</Node>
+				<Node ID="cratApronPos2" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronB2" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratFadeS2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT2" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratFadeB2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeS2" />
+				    <Input Slot="B" LinkType="Float" Value="6" />
+				</Node>
+				<Node ID="cratFade2" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeB2" />
+				</Node>
+				<Node ID="cratApron2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronPos2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratFade2" />
+				</Node>
+				<Node ID="cratProfileD2" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron2" />
+				</Node>
+				<Node ID="cratProfileND2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD2" />
+				    <Input Slot="B" LinkType="Float" Value="-1" />
+				</Node>
+				<Node ID="cratProfileAD2" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileND2" />
+				</Node>
+				<Node ID="cratProfileHS2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileAD2" />
+				    <Input Slot="B" LinkType="Float" Value="-1.66666667" />
+				</Node>
+				<Node ID="cratProfileHR2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHS2" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratProfileH2" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHR2" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratProfileSq2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileH2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileH2" />
+				</Node>
+				<Node ID="cratProfileCorr2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileSq2" />
+				    <Input Slot="B" LinkType="Float" Value="0.15" />
+				</Node>
+				<Node ID="cratProfileMin2" Type="Min">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron2" />
+				</Node>
+				<Node ID="cratProfile2" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileMin2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileCorr2" />
+				</Node>
+				<Node ID="cratEdgeX2" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatX" Ref="cratField2" />
+				    <Input Slot="B" LinkType="FloatX" Ref="cratField2" />
+				</Node>
+				<Node ID="cratEdgeY2" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatY" Ref="cratField2" />
+				    <Input Slot="B" LinkType="FloatY" Ref="cratField2" />
+				</Node>
+				<Node ID="cratEdgeZ2" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatZ" Ref="cratField2" />
+				    <Input Slot="B" LinkType="FloatZ" Ref="cratField2" />
+				</Node>
+				<Node ID="cratEdgeXY2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratEdgeX2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratEdgeY2" />
+				</Node>
+				<Node ID="cratEdgeSq2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratEdgeXY2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratEdgeZ2" />
+				</Node>
+				<Node ID="cratEdgeSafe2" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratEdgeSq2" />
+				    <Input Slot="B" LinkType="Float" Value="0.0001" />
+				</Node>
+				<Node ID="cratEdgeLen2" Type="Sqrt">
+				    <Input Slot="A" LinkType="Float" Ref="cratEdgeSafe2" />
+				</Node>
+				<Node ID="cratBearing2" Type="Divide">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratField2" />
+				    <Input Slot="B" LinkType="Vec3" Ref="cratEdgeLen2" />
+				</Node>
+				<Node ID="cratRayAng2" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratBearing2" />
+				    <Input Slot="B" LinkType="Vec3" Value="4, 4, 4, 4" />
+				</Node>
+				<Node ID="cratRayRad2" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratFieldPos2" />
+				    <Input Slot="B" LinkType="Vec3" Value="1.5, 1.5, 1.5, 1.5" />
+				</Node>
+				<Node ID="cratRayMeanderPos2" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratFieldPos2" />
+				    <Input Slot="B" LinkType="Vec3" Value="1.5, 1.5, 1.5, 1.5" />
+				</Node>
+				<Node ID="cratRayMeander2" Type="Fbm" Frequency="2" Octaves="2" Weight="0.5">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratRayMeanderPos2" />
+				</Node>
+				<Node ID="cratRayMeanderN2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayMeander2" />
+				    <Input Slot="B" LinkType="Float" Value="1.09051261" />
+				</Node>
+				<Node ID="cratRayMeanderZ2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayMeanderN2" />
+				    <Input Slot="B" LinkType="Float" Value="-0.5" />
+				</Node>
+				<Node ID="cratRayFmS2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayMeanderZ2" />
+				    <Input Slot="B" LinkType="Float" Value="0.4" />
+				</Node>
+				<Node ID="cratRayFm2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayFmS2" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratRayAngMod2" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratRayAng2" />
+				    <Input Slot="B" LinkType="Vec3" Ref="cratRayFm2" />
+				</Node>
+				<Node ID="cratRayShift2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayMeanderZ2" />
+				    <Input Slot="B" LinkType="Float" Value="0.5" />
+				</Node>
+				<Node ID="cratRayAngShift2" Type="Add">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratRayAngMod2" />
+				    <Input Slot="B" LinkType="Vec3" Ref="cratRayShift2" />
+				</Node>
+				<Node ID="cratRaySamp2" Type="Add">
+				    <Input Slot="A" LinkType="Vec3" Ref="cratRayAngShift2" />
+				    <Input Slot="B" LinkType="Vec3" Ref="cratRayRad2" />
+				</Node>
+				<Node ID="cratRays2" Type="RidgedFbm" Frequency="2" Octaves="3" Power="1" Weight="0.5">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratRaySamp2" />
+				</Node>
+				<Node ID="cratRayN2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRays2" />
+				    <Input Slot="B" LinkType="Float" Value="0.877124622" />
+				</Node>
+				<Node ID="cratRayInS2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe2" />
+				    <Input Slot="B" LinkType="Float" Value="5" />
+				</Node>
+				<Node ID="cratRayInB2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayInS2" />
+				    <Input Slot="B" LinkType="Float" Value="-4.75" />
+				</Node>
+				<Node ID="cratRayIn2" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayInB2" />
+				</Node>
+				<Node ID="cratRayOutS2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe2" />
+				    <Input Slot="B" LinkType="Float" Value="-0.740740741" />
+				</Node>
+				<Node ID="cratRayOutB2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayOutS2" />
+				    <Input Slot="B" LinkType="Float" Value="1.85185185" />
+				</Node>
+				<Node ID="cratRayOut2" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayOutB2" />
+				</Node>
+				<Node ID="cratRayM2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayIn2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratRayOut2" />
+				</Node>
+				<Node ID="cratRaySecS2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratWarp" />
+				    <Input Slot="B" LinkType="Float" Value="0.626267982" />
+				</Node>
+				<Node ID="cratRaySecB2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratRaySecS2" />
+				    <Input Slot="B" LinkType="Float" Value="-0.1" />
+				</Node>
+				<Node ID="cratRaySec2" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratRaySecB2" />
+				</Node>
+				<Node ID="cratRayMasked2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayN2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratRayM2" />
+				</Node>
+				<Node ID="cratRaySectored2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayMasked2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratRaySec2" />
+				</Node>
+				<Node ID="cratRayFaded2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRaySectored2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratFade2" />
+				</Node>
+				<Node ID="cratRayEdged2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayFaded2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratEdgeSq2" />
+				</Node>
+				<Node ID="cratRayAmp2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratRayEdged2" />
+				    <Input Slot="B" LinkType="Float" Value="1.8" />
+				</Node>
+				<Node ID="cratWithRays2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfile2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratRayAmp2" />
+				</Node>
+				<Node ID="cratAmp2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratWithRays2" />
+				    <Input Slot="B" LinkType="Float" Value="0.045375" />
+				</Node>
+				<Node ID="cratSum" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratAmp" />
+				    <Input Slot="B" LinkType="Float" Ref="cratAmp2" />
+				</Node>
+				<Node ID="cratFieldPos3" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="59.6718885, 59.6718885, 59.6718885, 59.6718885" />
+				</Node>
+				<Node ID="cratField3" Type="VolcanoField" Density="0.849513074" Params="0.33, 0.5, 3, 0">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratFieldPos3" />
+				</Node>
+				<Node ID="cratT3" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatW" Ref="cratField3" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratWobS3" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratWarp2" />
+				    <Input Slot="B" LinkType="Float" Value="0.122206028" />
+				</Node>
+				<Node ID="cratWob3" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratWobS3" />
+				    <Input Slot="B" LinkType="Float" Value="0.88" />
+				</Node>
+				<Node ID="cratS3" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT3" />
+				    <Input Slot="B" LinkType="Float" Ref="cratWob3" />
+				</Node>
+				<Node ID="cratSafe3" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratS3" />
+				    <Input Slot="B" LinkType="Float" Value="0.1" />
+				</Node>
+				<Node ID="cratBowlP3" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe3" />
+				    <Input Slot="B" LinkType="Float" Value="3" />
+				</Node>
+				<Node ID="cratBowlS3" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlP3" />
+				    <Input Slot="B" LinkType="Float" Value="3" />
+				</Node>
+				<Node ID="cratBowl3" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlS3" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronP3" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe3" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronS3" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronP3" />
+				    <Input Slot="B" LinkType="Float" Value="1.19047619" />
+				</Node>
+				<Node ID="cratApronB3" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronS3" />
+				    <Input Slot="B" LinkType="Float" Value="-0.19047619" />
+				</Node>
+				<Node ID="cratApronPos3" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronB3" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratFadeS3" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT3" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratFadeB3" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeS3" />
+				    <Input Slot="B" LinkType="Float" Value="6" />
+				</Node>
+				<Node ID="cratFade3" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeB3" />
+				</Node>
+				<Node ID="cratApron3" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronPos3" />
+				    <Input Slot="B" LinkType="Float" Ref="cratFade3" />
+				</Node>
+				<Node ID="cratProfileD3" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl3" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron3" />
+				</Node>
+				<Node ID="cratProfileND3" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD3" />
+				    <Input Slot="B" LinkType="Float" Value="-1" />
+				</Node>
+				<Node ID="cratProfileAD3" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD3" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileND3" />
+				</Node>
+				<Node ID="cratProfileHS3" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileAD3" />
+				    <Input Slot="B" LinkType="Float" Value="-1.66666667" />
+				</Node>
+				<Node ID="cratProfileHR3" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHS3" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratProfileH3" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHR3" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratProfileSq3" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileH3" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileH3" />
+				</Node>
+				<Node ID="cratProfileCorr3" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileSq3" />
+				    <Input Slot="B" LinkType="Float" Value="0.15" />
+				</Node>
+				<Node ID="cratProfileMin3" Type="Min">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl3" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron3" />
+				</Node>
+				<Node ID="cratProfile3" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileMin3" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileCorr3" />
+				</Node>
+				<Node ID="cratAmp3" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfile3" />
+				    <Input Slot="B" LinkType="Float" Value="0.02495625" />
+				</Node>
+				<Node ID="cratSum2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratSum" />
+				    <Input Slot="B" LinkType="Float" Ref="cratAmp3" />
+				</Node>
+				<Node ID="cratFieldPos4" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="125.310966, 125.310966, 125.310966, 125.310966" />
+				</Node>
+				<Node ID="cratField4" Type="VolcanoField" Density="0.615919073" Params="0.33, 0.5, 3, 0">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratFieldPos4" />
+				</Node>
+				<Node ID="cratT4" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatW" Ref="cratField4" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratWobS4" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratWarp2" />
+				    <Input Slot="B" LinkType="Float" Value="0.122206028" />
+				</Node>
+				<Node ID="cratWob4" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratWobS4" />
+				    <Input Slot="B" LinkType="Float" Value="0.88" />
+				</Node>
+				<Node ID="cratS4" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT4" />
+				    <Input Slot="B" LinkType="Float" Ref="cratWob4" />
+				</Node>
+				<Node ID="cratSafe4" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratS4" />
+				    <Input Slot="B" LinkType="Float" Value="0.1" />
+				</Node>
+				<Node ID="cratBowlP4" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe4" />
+				    <Input Slot="B" LinkType="Float" Value="2" />
+				</Node>
+				<Node ID="cratBowlS4" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlP4" />
+				    <Input Slot="B" LinkType="Float" Value="3" />
+				</Node>
+				<Node ID="cratBowl4" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlS4" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronP4" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe4" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronS4" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronP4" />
+				    <Input Slot="B" LinkType="Float" Value="1.19047619" />
+				</Node>
+				<Node ID="cratApronB4" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronS4" />
+				    <Input Slot="B" LinkType="Float" Value="-0.19047619" />
+				</Node>
+				<Node ID="cratApronPos4" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronB4" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratFadeS4" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT4" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratFadeB4" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeS4" />
+				    <Input Slot="B" LinkType="Float" Value="6" />
+				</Node>
+				<Node ID="cratFade4" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeB4" />
+				</Node>
+				<Node ID="cratApron4" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronPos4" />
+				    <Input Slot="B" LinkType="Float" Ref="cratFade4" />
+				</Node>
+				<Node ID="cratProfileD4" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl4" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron4" />
+				</Node>
+				<Node ID="cratProfileND4" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD4" />
+				    <Input Slot="B" LinkType="Float" Value="-1" />
+				</Node>
+				<Node ID="cratProfileAD4" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD4" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileND4" />
+				</Node>
+				<Node ID="cratProfileHS4" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileAD4" />
+				    <Input Slot="B" LinkType="Float" Value="-1.66666667" />
+				</Node>
+				<Node ID="cratProfileHR4" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHS4" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratProfileH4" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHR4" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratProfileSq4" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileH4" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileH4" />
+				</Node>
+				<Node ID="cratProfileCorr4" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileSq4" />
+				    <Input Slot="B" LinkType="Float" Value="0.15" />
+				</Node>
+				<Node ID="cratProfileMin4" Type="Min">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl4" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron4" />
+				</Node>
+				<Node ID="cratProfile4" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileMin4" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileCorr4" />
+				</Node>
+				<Node ID="cratAmp4" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfile4" />
+				    <Input Slot="B" LinkType="Float" Value="0.00686296875" />
+				</Node>
+				<Node ID="cratSum3" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratSum2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratAmp4" />
+				</Node>
+				<Node ID="cratFieldPos5" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="263.153028, 263.153028, 263.153028, 263.153028" />
+				</Node>
+				<Node ID="cratField5" Type="VolcanoField" Density="0.664881287" Params="0.33, 0.5, 3, 0">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratFieldPos5" />
+				</Node>
+				<Node ID="cratT5" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatW" Ref="cratField5" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratWobS5" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratWarp3" />
+				    <Input Slot="B" LinkType="Float" Value="0.124751233" />
+				</Node>
+				<Node ID="cratWob5" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratWobS5" />
+				    <Input Slot="B" LinkType="Float" Value="0.88" />
+				</Node>
+				<Node ID="cratS5" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT5" />
+				    <Input Slot="B" LinkType="Float" Ref="cratWob5" />
+				</Node>
+				<Node ID="cratSafe5" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratS5" />
+				    <Input Slot="B" LinkType="Float" Value="0.1" />
+				</Node>
+				<Node ID="cratBowlP5" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe5" />
+				    <Input Slot="B" LinkType="Float" Value="2" />
+				</Node>
+				<Node ID="cratBowlS5" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlP5" />
+				    <Input Slot="B" LinkType="Float" Value="3" />
+				</Node>
+				<Node ID="cratBowl5" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlS5" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronP5" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe5" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronS5" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronP5" />
+				    <Input Slot="B" LinkType="Float" Value="1.19047619" />
+				</Node>
+				<Node ID="cratApronB5" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronS5" />
+				    <Input Slot="B" LinkType="Float" Value="-0.19047619" />
+				</Node>
+				<Node ID="cratApronPos5" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronB5" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratFadeS5" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT5" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratFadeB5" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeS5" />
+				    <Input Slot="B" LinkType="Float" Value="6" />
+				</Node>
+				<Node ID="cratFade5" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeB5" />
+				</Node>
+				<Node ID="cratApron5" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronPos5" />
+				    <Input Slot="B" LinkType="Float" Ref="cratFade5" />
+				</Node>
+				<Node ID="cratProfileD5" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl5" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron5" />
+				</Node>
+				<Node ID="cratProfileND5" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD5" />
+				    <Input Slot="B" LinkType="Float" Value="-1" />
+				</Node>
+				<Node ID="cratProfileAD5" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD5" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileND5" />
+				</Node>
+				<Node ID="cratProfileHS5" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileAD5" />
+				    <Input Slot="B" LinkType="Float" Value="-1.66666667" />
+				</Node>
+				<Node ID="cratProfileHR5" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHS5" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratProfileH5" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHR5" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratProfileSq5" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileH5" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileH5" />
+				</Node>
+				<Node ID="cratProfileCorr5" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileSq5" />
+				    <Input Slot="B" LinkType="Float" Value="0.15" />
+				</Node>
+				<Node ID="cratProfileMin5" Type="Min">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl5" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron5" />
+				</Node>
+				<Node ID="cratProfile5" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileMin5" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileCorr5" />
+				</Node>
+				<Node ID="cratAmp5" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfile5" />
+				    <Input Slot="B" LinkType="Float" Value="0.00377463281" />
+				</Node>
+				<Node ID="cratSum4" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratSum3" />
+				    <Input Slot="B" LinkType="Float" Ref="cratAmp5" />
+				</Node>
+				<Node ID="cratFieldPos6" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="552.621359, 552.621359, 552.621359, 552.621359" />
+				</Node>
+				<Node ID="cratField6" Type="VolcanoField" Density="0.60086015" Params="0.33, 0.5, 3, 0">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratFieldPos6" />
+				</Node>
+				<Node ID="cratT6" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatW" Ref="cratField6" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratWobS6" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratWarp3" />
+				    <Input Slot="B" LinkType="Float" Value="0.124751233" />
+				</Node>
+				<Node ID="cratWob6" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratWobS6" />
+				    <Input Slot="B" LinkType="Float" Value="0.88" />
+				</Node>
+				<Node ID="cratS6" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT6" />
+				    <Input Slot="B" LinkType="Float" Ref="cratWob6" />
+				</Node>
+				<Node ID="cratSafe6" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratS6" />
+				    <Input Slot="B" LinkType="Float" Value="0.1" />
+				</Node>
+				<Node ID="cratBowlP6" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe6" />
+				    <Input Slot="B" LinkType="Float" Value="2" />
+				</Node>
+				<Node ID="cratBowlS6" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlP6" />
+				    <Input Slot="B" LinkType="Float" Value="3" />
+				</Node>
+				<Node ID="cratBowl6" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlS6" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronP6" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe6" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronS6" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronP6" />
+				    <Input Slot="B" LinkType="Float" Value="1.19047619" />
+				</Node>
+				<Node ID="cratApronB6" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronS6" />
+				    <Input Slot="B" LinkType="Float" Value="-0.19047619" />
+				</Node>
+				<Node ID="cratApronPos6" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronB6" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratFadeS6" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT6" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratFadeB6" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeS6" />
+				    <Input Slot="B" LinkType="Float" Value="6" />
+				</Node>
+				<Node ID="cratFade6" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeB6" />
+				</Node>
+				<Node ID="cratApron6" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronPos6" />
+				    <Input Slot="B" LinkType="Float" Ref="cratFade6" />
+				</Node>
+				<Node ID="cratProfileD6" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl6" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron6" />
+				</Node>
+				<Node ID="cratProfileND6" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD6" />
+				    <Input Slot="B" LinkType="Float" Value="-1" />
+				</Node>
+				<Node ID="cratProfileAD6" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD6" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileND6" />
+				</Node>
+				<Node ID="cratProfileHS6" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileAD6" />
+				    <Input Slot="B" LinkType="Float" Value="-1.66666667" />
+				</Node>
+				<Node ID="cratProfileHR6" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHS6" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratProfileH6" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHR6" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratProfileSq6" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileH6" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileH6" />
+				</Node>
+				<Node ID="cratProfileCorr6" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileSq6" />
+				    <Input Slot="B" LinkType="Float" Value="0.15" />
+				</Node>
+				<Node ID="cratProfileMin6" Type="Min">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl6" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron6" />
+				</Node>
+				<Node ID="cratProfile6" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileMin6" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileCorr6" />
+				</Node>
+				<Node ID="cratAmp6" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfile6" />
+				    <Input Slot="B" LinkType="Float" Value="0.00207604805" />
+				</Node>
+				<Node ID="cratSum5" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratSum4" />
+				    <Input Slot="B" LinkType="Float" Ref="cratAmp6" />
+				</Node>
+				<Node ID="cratFieldPos7" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="1160.50485, 1160.50485, 1160.50485, 1160.50485" />
+				</Node>
+				<Node ID="cratField7" Type="VolcanoField" Density="0.514766901" Params="0.33, 0.5, 3, 0">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratFieldPos7" />
+				</Node>
+				<Node ID="cratT7" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatW" Ref="cratField7" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratWobS7" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratWarp4" />
+				    <Input Slot="B" LinkType="Float" Value="0.127759567" />
+				</Node>
+				<Node ID="cratWob7" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratWobS7" />
+				    <Input Slot="B" LinkType="Float" Value="0.88" />
+				</Node>
+				<Node ID="cratS7" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT7" />
+				    <Input Slot="B" LinkType="Float" Ref="cratWob7" />
+				</Node>
+				<Node ID="cratSafe7" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratS7" />
+				    <Input Slot="B" LinkType="Float" Value="0.1" />
+				</Node>
+				<Node ID="cratBowlP7" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe7" />
+				    <Input Slot="B" LinkType="Float" Value="2" />
+				</Node>
+				<Node ID="cratBowlS7" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlP7" />
+				    <Input Slot="B" LinkType="Float" Value="3" />
+				</Node>
+				<Node ID="cratBowl7" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlS7" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronP7" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe7" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronS7" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronP7" />
+				    <Input Slot="B" LinkType="Float" Value="1.19047619" />
+				</Node>
+				<Node ID="cratApronB7" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronS7" />
+				    <Input Slot="B" LinkType="Float" Value="-0.19047619" />
+				</Node>
+				<Node ID="cratApronPos7" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronB7" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratFadeS7" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT7" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratFadeB7" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeS7" />
+				    <Input Slot="B" LinkType="Float" Value="6" />
+				</Node>
+				<Node ID="cratFade7" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeB7" />
+				</Node>
+				<Node ID="cratApron7" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronPos7" />
+				    <Input Slot="B" LinkType="Float" Ref="cratFade7" />
+				</Node>
+				<Node ID="cratProfileD7" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl7" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron7" />
+				</Node>
+				<Node ID="cratProfileND7" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD7" />
+				    <Input Slot="B" LinkType="Float" Value="-1" />
+				</Node>
+				<Node ID="cratProfileAD7" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD7" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileND7" />
+				</Node>
+				<Node ID="cratProfileHS7" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileAD7" />
+				    <Input Slot="B" LinkType="Float" Value="-1.66666667" />
+				</Node>
+				<Node ID="cratProfileHR7" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHS7" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratProfileH7" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHR7" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratProfileSq7" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileH7" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileH7" />
+				</Node>
+				<Node ID="cratProfileCorr7" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileSq7" />
+				    <Input Slot="B" LinkType="Float" Value="0.15" />
+				</Node>
+				<Node ID="cratProfileMin7" Type="Min">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl7" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron7" />
+				</Node>
+				<Node ID="cratProfile7" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileMin7" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileCorr7" />
+				</Node>
+				<Node ID="cratAmp7" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfile7" />
+				    <Input Slot="B" LinkType="Float" Value="0.00114182643" />
+				</Node>
+				<Node ID="cratSum6" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratSum5" />
+				    <Input Slot="B" LinkType="Float" Ref="cratAmp7" />
+				</Node>
+				<Node ID="cratFieldPos8" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="2437.06019, 2437.06019, 2437.06019, 2437.06019" />
+				</Node>
+				<Node ID="cratField8" Type="VolcanoField" Density="0.439282647" Params="0.33, 0.5, 3, 0">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="cratFieldPos8" />
+				</Node>
+				<Node ID="cratT8" Type="Multiply">
+				    <Input Slot="A" LinkType="FloatW" Ref="cratField8" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratWobS8" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratWarp4" />
+				    <Input Slot="B" LinkType="Float" Value="0.127759567" />
+				</Node>
+				<Node ID="cratWob8" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratWobS8" />
+				    <Input Slot="B" LinkType="Float" Value="0.88" />
+				</Node>
+				<Node ID="cratS8" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT8" />
+				    <Input Slot="B" LinkType="Float" Ref="cratWob8" />
+				</Node>
+				<Node ID="cratSafe8" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratS8" />
+				    <Input Slot="B" LinkType="Float" Value="0.1" />
+				</Node>
+				<Node ID="cratBowlP8" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe8" />
+				    <Input Slot="B" LinkType="Float" Value="2" />
+				</Node>
+				<Node ID="cratBowlS8" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlP8" />
+				    <Input Slot="B" LinkType="Float" Value="3" />
+				</Node>
+				<Node ID="cratBowl8" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowlS8" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronP8" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="cratSafe8" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratApronS8" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronP8" />
+				    <Input Slot="B" LinkType="Float" Value="1.19047619" />
+				</Node>
+				<Node ID="cratApronB8" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronS8" />
+				    <Input Slot="B" LinkType="Float" Value="-0.19047619" />
+				</Node>
+				<Node ID="cratApronPos8" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronB8" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratFadeS8" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratT8" />
+				    <Input Slot="B" LinkType="Float" Value="-2" />
+				</Node>
+				<Node ID="cratFadeB8" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeS8" />
+				    <Input Slot="B" LinkType="Float" Value="6" />
+				</Node>
+				<Node ID="cratFade8" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="cratFadeB8" />
+				</Node>
+				<Node ID="cratApron8" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratApronPos8" />
+				    <Input Slot="B" LinkType="Float" Ref="cratFade8" />
+				</Node>
+				<Node ID="cratProfileD8" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl8" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron8" />
+				</Node>
+				<Node ID="cratProfileND8" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD8" />
+				    <Input Slot="B" LinkType="Float" Value="-1" />
+				</Node>
+				<Node ID="cratProfileAD8" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileD8" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileND8" />
+				</Node>
+				<Node ID="cratProfileHS8" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileAD8" />
+				    <Input Slot="B" LinkType="Float" Value="-1.66666667" />
+				</Node>
+				<Node ID="cratProfileHR8" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHS8" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="cratProfileH8" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileHR8" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="cratProfileSq8" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileH8" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileH8" />
+				</Node>
+				<Node ID="cratProfileCorr8" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileSq8" />
+				    <Input Slot="B" LinkType="Float" Value="0.15" />
+				</Node>
+				<Node ID="cratProfileMin8" Type="Min">
+				    <Input Slot="A" LinkType="Float" Ref="cratBowl8" />
+				    <Input Slot="B" LinkType="Float" Ref="cratApron8" />
+				</Node>
+				<Node ID="cratProfile8" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfileMin8" />
+				    <Input Slot="B" LinkType="Float" Ref="cratProfileCorr8" />
+				</Node>
+				<Node ID="cratAmp8" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="cratProfile8" />
+				    <Input Slot="B" LinkType="Float" Value="0.000628004534" />
+				</Node>
+				<Node ID="cratSum7" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="cratSum6" />
+				    <Input Slot="B" LinkType="Float" Ref="cratAmp8" />
+				</Node>
+				<Node ID="lowlandScale" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="contAmp" />
+				    <Input Slot="B" LinkType="Float" Value="17.0070889" />
+				</Node>
+				<Node ID="lowlandBias" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="lowlandScale" />
+				    <Input Slot="B" LinkType="Float" Value="-2.37719549" />
+				</Node>
+				<Node ID="lowland" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="lowlandBias" />
+				</Node>
+				<Node ID="lowlandSpan" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="lowland" />
+				    <Input Slot="B" LinkType="Float" Value="0.75" />
+				</Node>
+				<Node ID="lowlandKeep" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="lowlandSpan" />
+				    <Input Slot="B" LinkType="Float" Value="0.25" />
+				</Node>
+				<Node ID="ruggedWarpPos" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="6.15740208, 5.6633845, 5.52941581, 5.93944092" />
+				</Node>
+				<Node ID="ruggedWarp" Type="RidgedMultifractal" FreqScale="0.56" Gain="1.44149183" Lacunarity="2.04646495" Octaves="4" Power="2" SOffset="0.96797058">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="ruggedWarpPos" />
+				</Node>
+				<Node ID="ruggedSampBase" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="33.0623894, 34.8411183, 35.3454456, 31.5618248" />
+				</Node>
+				<Node ID="ruggedSampWarp" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="ruggedWarp" />
+				    <Input Slot="B" LinkType="Vec3" Value="1.05493237, 1.05493237, 1.05493237, 1.05493237" />
+				</Node>
+				<Node ID="ruggedSamp" Type="Add">
+				    <Input Slot="A" LinkType="Vec3" Ref="ruggedSampBase" />
+				    <Input Slot="B" LinkType="Vec3" Ref="ruggedSampWarp" />
+				</Node>
+				<Node ID="ruggedNoise" Type="Multifractal" HFactor="0.422922129" Lacunarity="2.09679176" Octaves="5" SOffset="0.76116873">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="ruggedSamp" />
+				</Node>
+				<Node ID="ruggedScale" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="ruggedNoise" />
+				    <Input Slot="B" LinkType="Float" Value="1.36093217" />
+				</Node>
+				<Node ID="ruggedBias" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="ruggedScale" />
+				    <Input Slot="B" LinkType="Float" Value="-1.28914739" />
+				</Node>
+				<Node ID="rugged" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="ruggedBias" />
+				</Node>
+				<Node ID="ruggedSpan" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="rugged" />
+				    <Input Slot="B" LinkType="Float" Value="0.55" />
+				</Node>
+				<Node ID="ruggedKeep" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="ruggedSpan" />
+				    <Input Slot="B" LinkType="Float" Value="0.45" />
+				</Node>
+				<Node ID="calm" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="lowlandKeep" />
+				    <Input Slot="B" LinkType="Float" Ref="ruggedKeep" />
+				</Node>
+				<Node ID="detailReliefWarpPos" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="6.95374755, 5.80411001, 6.68930491, 6.54448608" />
+				</Node>
+				<Node ID="detailReliefWarp" Type="RidgedMultifractal" FreqScale="0.56" Gain="1.88733641" Lacunarity="2.02016497" Octaves="3" Power="2" SOffset="0.962357218">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="detailReliefWarpPos" />
+				</Node>
+				<Node ID="detailReliefSampBase" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="70.273413, 76.4521698, 70.7042038, 75.7028322" />
+				</Node>
+				<Node ID="detailReliefSampWarp" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="detailReliefWarp" />
+				    <Input Slot="B" LinkType="Vec3" Value="0.991576624, 0.991576624, 0.991576624, 0.991576624" />
+				</Node>
+				<Node ID="detailReliefSamp" Type="Add">
+				    <Input Slot="A" LinkType="Vec3" Ref="detailReliefSampBase" />
+				    <Input Slot="B" LinkType="Vec3" Ref="detailReliefSampWarp" />
+				</Node>
+				<Node ID="detailReliefNoise" Type="Multifractal" HFactor="0.342114061" Lacunarity="2.11733461" Octaves="7" SOffset="0.845732107">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="detailReliefSamp" />
+				</Node>
+				<Node ID="detailReliefScale" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="detailReliefNoise" />
+				    <Input Slot="B" LinkType="Float" Value="0.644824777" />
+				</Node>
+				<Node ID="detailReliefBias" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="detailReliefScale" />
+				    <Input Slot="B" LinkType="Float" Value="-0.647814332" />
+				</Node>
+				<Node ID="detailRelief" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="detailReliefBias" />
+				</Node>
+				<Node ID="detailReliefSpan" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="detailRelief" />
+				    <Input Slot="B" LinkType="Float" Value="1.13" />
+				</Node>
+				<Node ID="detailReliefAmp" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="detailReliefSpan" />
+				    <Input Slot="B" LinkType="Float" Value="0.67" />
+				</Node>
+				<Node ID="detailRoughSpan" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="detailRelief" />
+				    <Input Slot="B" LinkType="Float" Value="-0.5" />
+				</Node>
+				<Node ID="detailRough" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="detailRoughSpan" />
+				    <Input Slot="B" LinkType="Float" Value="0.6" />
+				</Node>
+				<Node ID="detailDomainWarpPos" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="5.45305464, 5.74735371, 6.82796451, 6.18033775" />
+				</Node>
+				<Node ID="detailDomainWarp" Type="RidgedMultifractal" FreqScale="0.56" Gain="1.50565789" Lacunarity="2.079436" Octaves="5" Power="2" SOffset="0.904432756">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="detailDomainWarpPos" />
+				</Node>
+				<Node ID="detailDomainSampBase" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="17.6615415, 16.4505645, 15.1012233, 16.9162253" />
+				</Node>
+				<Node ID="detailDomainSampWarp" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="detailDomainWarp" />
+				    <Input Slot="B" LinkType="Vec3" Value="0.726695461, 0.726695461, 0.726695461, 0.726695461" />
+				</Node>
+				<Node ID="detailDomainSamp" Type="Add">
+				    <Input Slot="A" LinkType="Vec3" Ref="detailDomainSampBase" />
+				    <Input Slot="B" LinkType="Vec3" Ref="detailDomainSampWarp" />
+				</Node>
+				<Node ID="detailDomainNoise" Type="Multifractal" HFactor="0.491554466" Lacunarity="2.11072231" Octaves="7" SOffset="0.778802728">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="detailDomainSamp" />
+				</Node>
+				<Node ID="detailDomainScale" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="detailDomainNoise" />
+				    <Input Slot="B" LinkType="Float" Value="2.73384415" />
+				</Node>
+				<Node ID="detailDomainBias" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="detailDomainScale" />
+				    <Input Slot="B" LinkType="Float" Value="-3.00088524" />
+				</Node>
+				<Node ID="detailDomain" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="detailDomainBias" />
+				</Node>
+				<Node ID="detailDomainInv" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Value="1" />
+				    <Input Slot="B" LinkType="Float" Ref="detailDomain" />
+				</Node>
+				<Node ID="rockWarpPos" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="30423.403, 27317.8342, 28671.6276, 27830.5809" />
+				</Node>
+				<Node ID="rockWarp" Type="Multifractal" HFactor="0.273836265" Lacunarity="2.04028078" Octaves="6" SOffset="0.788648666">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="rockWarpPos" />
+				</Node>
+				<Node ID="rockSampBase" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="planetPos" />
+				    <Input Slot="B" LinkType="Vec3" Value="10913.7839, 10448.7999, 10282.4322, 9994.89934" />
+				</Node>
+				<Node ID="rockSampWarp" Type="Multiply">
+				    <Input Slot="A" LinkType="Vec3" Ref="rockWarp" />
+				    <Input Slot="B" LinkType="Vec3" Value="0.176864761, 0.176864761, 0.176864761, 0.176864761" />
+				</Node>
+				<Node ID="rockSamp" Type="Add">
+				    <Input Slot="A" LinkType="Vec3" Ref="rockSampBase" />
+				    <Input Slot="B" LinkType="Vec3" Ref="rockSampWarp" />
+				</Node>
+				<Node ID="rockCells" Type="CellNoise">
+				    <Input Slot="XYZ" LinkType="Vec3" Ref="rockSamp" />
+				</Node>
+				<Node ID="rockAmp" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="rockCells" />
+				    <Input Slot="B" LinkType="Float" Value="0.00649280082" />
+				</Node>
+				<Node ID="detailARelief" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="rockAmp" />
+				    <Input Slot="B" LinkType="Float" Ref="detailReliefAmp" />
+				</Node>
+				<Node ID="detailBCalm" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="detailARelief" />
+				    <Input Slot="B" LinkType="Float" Value="0.765996909" />
+				</Node>
+				<Node ID="detailAMasked" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="detailARelief" />
+				    <Input Slot="B" LinkType="Float" Ref="detailDomain" />
+				</Node>
+				<Node ID="detailBMasked" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="detailBCalm" />
+				    <Input Slot="B" LinkType="Float" Ref="detailDomainInv" />
+				</Node>
+				<Node ID="mtnPlains" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Value="1" />
+				    <Input Slot="B" LinkType="Float" Ref="mtnProvinces" />
+				</Node>
+				<Node ID="composeExempt" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="contAmp" />
+				    <Input Slot="B" LinkType="Float" Ref="mtnUplift" />
+				</Node>
+				<Node ID="composeExempt2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="composeExempt" />
+				    <Input Slot="B" LinkType="Float" Ref="mtnAmp" />
+				</Node>
+				<Node ID="composeExempt3" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="composeExempt2" />
+				    <Input Slot="B" LinkType="Float" Ref="cratSum7" />
+				</Node>
+				<Node ID="detailBeside" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Value="1" />
+				    <Input Slot="B" LinkType="Float" Ref="mtnReachInland" />
+				</Node>
+				<Node ID="detailOnPlains" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="detailAMasked" />
+				    <Input Slot="B" LinkType="Float" Ref="detailBeside" />
+				</Node>
+				<Node ID="detail" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="composeExempt3" />
+				    <Input Slot="B" LinkType="Float" Ref="detailOnPlains" />
+				</Node>
+				<Node ID="detailOnPlains2" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="detailBMasked" />
+				    <Input Slot="B" LinkType="Float" Ref="detailBeside" />
+				</Node>
+				<Node ID="detail2" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="detail" />
+				    <Input Slot="B" LinkType="Float" Ref="detailOnPlains2" />
+				</Node>
+				<Node ID="levelScale" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="detail2" />
+				    <Input Slot="B" LinkType="Float" Value="1.04428079" />
+				</Node>
+				<Node ID="levelBias" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="levelScale" />
+				    <Input Slot="B" LinkType="Float" Value="-0.0433122668" />
+				</Node>
+				<Node ID="levelUnit" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="levelBias" />
+				</Node>
+				<Node ID="levelShape" Type="Pow">
+				    <Input Slot="A" LinkType="Float" Ref="levelUnit" />
+				    <Input Slot="B" LinkType="Float" Value="0.710876049" />
+				</Node>
+				<Node ID="levelPeak" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="levelShape" />
+				    <Input Slot="B" LinkType="Float" Value="1.21326267" />
+				</Node>
+				<Node ID="shoreScale" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="levelPeak" />
+				    <Input Slot="B" LinkType="Float" Value="1" />
+				</Node>
+				<Node ID="shoreBias" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="shoreScale" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="shoreT" Type="Clamp01">
+				    <Input Slot="A" LinkType="Float" Ref="shoreBias" />
+				</Node>
+				<Node ID="shoreU" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Value="1" />
+				    <Input Slot="B" LinkType="Float" Ref="shoreT" />
+				</Node>
+				<Node ID="shoreTU" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="shoreT" />
+				    <Input Slot="B" LinkType="Float" Ref="shoreU" />
+				</Node>
+				<Node ID="shoreBump" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="shoreTU" />
+				    <Input Slot="B" LinkType="Float" Ref="shoreU" />
+				</Node>
+				<Node ID="shoreAmp" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="shoreBump" />
+				    <Input Slot="B" LinkType="Float" Value="0" />
+				</Node>
+				<Node ID="shoreBeaches" Type="Subtract">
+				    <Input Slot="A" LinkType="Float" Value="1" />
+				    <Input Slot="B" LinkType="Float" Ref="rugged" />
+				</Node>
+				<Node ID="shoreMasked" Type="Multiply">
+				    <Input Slot="A" LinkType="Float" Ref="shoreAmp" />
+				    <Input Slot="B" LinkType="Float" Ref="shoreBeaches" />
+				</Node>
+				<Node ID="shore" Type="Add">
+				    <Input Slot="A" LinkType="Float" Ref="levelPeak" />
+				    <Input Slot="B" LinkType="Float" Ref="shoreMasked" />
+				</Node>
+				<Node ID="Result" Type="Max">
+				    <Input Slot="A" LinkType="Float" Ref="shore" />
+				    <Input Slot="B" LinkType="Float" Value="0.001" />
+				</Node>
+			</Elevation>
+		</Ground>
+		<Atmosphere>
+			<Density>30.2502</Density>
+			<Decay>0.407129</Decay>
+		</Atmosphere>
+	</CPlanetComponent>
+
+	<CClientPlanetComponent>
+		<Theme Weight="62%">dune</Theme>
+		<Theme Weight="38%">volcanic</Theme>
+		<Description>
+			A dune world with a 38% volcanic character, 5369 km in radius, pulling 0.97 g at the surface.
+			Its relief reaches 14.3 km, or one part in 375 of the radius. It is heavily eroded and arid. The
+			air is 89 km deep with a 7.4 km scale height, drawn as fluorine 62% x fluorine 38% atmosphere:
+			HR 7.1 -> 7.4 km and HM 8.7 -> 8.9 km at 9.52 m/s2 clouds: none ring: none ocean: none cities:
+			none drawn. Its surface carries 15 texture layers over 21 rules, and 13 prop layers.
+		</Description>
+		<Statistics>
+			<Body>
+				<RadiusKm>5369</RadiusKm>
+				<SurfaceGravity>9.52</SurfaceGravity>
+				<SurfaceGravityG>0.970</SurfaceGravityG>
+				<BulkDensity>6340</BulkDensity>
+				<ReliefKm>14.3</ReliefKm>
+				<RadiusOverRelief>375</RadiusOverRelief>
+			</Body>
+			<Graph>
+				<Octaves>94</Octaves>
+				<OctavePoints>184.8</OctavePoints>
+				<OctaveBudget>200</OctaveBudget>
+				<Layers>15</Layers>
+				<Rules>21</Rules>
+				<PaletteContrast>0.36</PaletteContrast>
+				<RuleCoverage>1.00</RuleCoverage>
+			</Graph>
+			<Drivers>
+				<Aridity>0.920</Aridity>
+				<Erosion>0.738</Erosion>
+				<Glaciation>0.005</Glaciation>
+				<Hydrology>0.132</Hydrology>
+				<ImpactAge>0.548</ImpactAge>
+				<Roughness>0.428</Roughness>
+				<Tectonics>0.254</Tectonics>
+				<Volcanism>0.073</Volcanism>
+			</Drivers>
+			<Atmosphere>
+				<ThicknessKm>89.1795</ThicknessKm>
+				<ScaleHeightKm>7.36867</ScaleHeightKm>
+				<MieScaleHeightKm>8.91795</MieScaleHeightKm>
+				<MieAnisotropy>0.69601</MieAnisotropy>
+				<Rayleigh>0.00388279, 0.00920661, 0.0229765</Rayleigh>
+				<MieScattering>0.00592031, 0.00592031, 0.00592031</MieScattering>
+			</Atmosphere>
+			<Surface>
+				<MeanAlbedo>0.1659, 0.1284, 0.1020</MeanAlbedo>
+				<PropLayers>17</PropLayers>
+			</Surface>
+		</Statistics>
+		<Atmosphere State="true">
+			<Thickness Value="89.1795" />
+			<BetaR Red="0.00388279" Green="0.00920661" Blue="0.0229765" />
+			<HR Value="7.36867" />
+			<BetaMSca Red="0.00592031" Green="0.00592031" Blue="0.00592031" />
+			<BetaMEx K="1.0" Red="0.00610564" Green="0.00610564" Blue="0.0122525" />
+			<HM Value="8.91795" />
+			<G Value="0.69601" />
+		</Atmosphere>
+		<Ground State="true">
+			<Patch TexRes="512" MaxLevel="17" />
+			<SeaLevel Value="0.0" />
+			<Slope Power="1.0" />
+			<Fractal Altitude="0.075" Slope="0.15" />
+			<Elevation Min="0.0" Max="14.3" />
+			<MeanAlbedo Red="0.1659" Green="0.1284" Blue="0.102" />
+		</Ground>
+		<Ocean State="false" />
+		<Cloud State="false" />
+		<Material>
+			<Noise Value="DblEmu" />
+			<Wireframe Value="0" />
+			<Culling Value="Back" />
+			<BlendedNoise Freq1="16" Freq2="32" Freq3="64" Weight1="0.2" Weight2="0.3" Weight3="0.5" />
+		</Material>
+		<Layers>
+			<Layer ID="0" DiffuseTexPack="Celestial/Planets/Textures/Martian/T_Planet_Mars_TexPackD:2" NormalTexPack="Celestial/Planets/Textures/Martian/T_Planet_Mars_TexPackN:2" RoughnessInAlpha="true" Specular="0.48">
+			    <DiffuseColor X="0.892812" Y="0.903536" Z="0.885887" W="0.900252" />
+			</Layer>
+			<Layer ID="1" DiffuseTexPack="Celestial/Planets/Textures/Martian/T_Planet_Mars_TexPackD:6" NormalTexPack="Celestial/Planets/Textures/Martian/T_Planet_Mars_TexPackN:6" RoughnessInAlpha="true" Specular="0.48">
+			    <DiffuseColor X="0.807199" Y="1" Z="0.891984" W="0.875927" />
+			</Layer>
+			<Layer ID="2" DiffuseTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:10" NormalTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackN:10" RoughnessInAlpha="true" Specular="0.48">
+			    <DiffuseColor X="0.760163" Y="0.733263" Z="0.703881" W="1" />
+			</Layer>
+			<Layer ID="3" DiffuseTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:11" NormalTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackN:11" RoughnessInAlpha="true" Specular="0.48">
+			    <DiffuseColor X="0.808587" Y="0.583103" Z="0.668219" W="0.833155" />
+			</Layer>
+			<Layer ID="4" DiffuseTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:0" NormalTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackN:0" RoughnessInAlpha="true" Specular="0.48">
+			    <DiffuseColor X="0.722095" Y="0.799729" Z="0.833837" W="1" />
+			</Layer>
+			<Layer ID="5" DiffuseTexPack="Celestial/Planets/Textures/Martian/T_Planet_Mars_TexPackD:0" NormalTexPack="Celestial/Planets/Textures/Martian/T_Planet_Mars_TexPackN:0" RoughnessInAlpha="true" Specular="0.48">
+			    <DiffuseColor X="0.715341" Y="0.910502" Z="0.727118" W="1" />
+			</Layer>
+			<Layer ID="6" DiffuseTexPack="Celestial/Planets/Textures/Martian/T_Planet_Mars_TexPackD:2" NormalTexPack="Celestial/Planets/Textures/Martian/T_Planet_Mars_TexPackN:2" RoughnessInAlpha="true" Specular="0.48">
+			    <DiffuseColor X="0.614677" Y="0.608802" Z="0.663181" W="0.858712" />
+			</Layer>
+			<Layer ID="7" DiffuseTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:6" NormalTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackN:6" RoughnessInAlpha="true" Specular="0.5">
+			    <DiffuseColor X="0.93553" Y="0.941938" Z="0.93553" W="0.780359" />
+			</Layer>
+			<Layer ID="8" DiffuseTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:5" NormalTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackN:5" RoughnessInAlpha="true" Specular="0.5">
+			    <DiffuseColor X="0.8764" Y="0.894311" Z="0.8764" W="0.512868" />
+			</Layer>
+			<Layer ID="9" DiffuseTexPack="Celestial/Planets/Textures/Martian/T_Planet_Mars_TexPackD:0" NormalTexPack="Celestial/Planets/Textures/Martian/T_Planet_Mars_TexPackN:0" RoughnessInAlpha="true" Specular="0.38">
+			    <DiffuseColor X="0.830337" Y="0.406263" Z="0.74379" W="0.949904" />
+			</Layer>
+			<Layer ID="10" DiffuseTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:11" NormalTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackN:11" RoughnessInAlpha="true" Specular="0.38">
+			    <DiffuseColor X="0.540528" Y="0.448933" Z="0.489553" W="1" />
+			</Layer>
+			<Layer ID="11" DiffuseTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:1" NormalTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackN:1" RoughnessInAlpha="true" Specular="0.38">
+			    <DiffuseColor X="0.884841" Y="0.823064" Z="0.796362" W="0.967022" />
+			</Layer>
+			<Layer ID="12" DiffuseTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:3" NormalTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackN:3" RoughnessInAlpha="true" Specular="0.38">
+			    <DiffuseColor X="0.69163" Y="0.447839" Z="0.493357" W="0.969329" />
+			</Layer>
+			<Layer ID="13" DiffuseTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:6" NormalTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackN:6" RoughnessInAlpha="true" Specular="0.5">
+			    <DiffuseColor X="0.897807" Y="0.892886" Z="0.897807" W="0.957463" />
+			</Layer>
+			<Layer ID="14" DiffuseTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:5" NormalTexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackN:5" RoughnessInAlpha="true" Specular="0.5">
+			    <DiffuseColor X="0.971037" Y="0.920346" Z="0.971037" W="0.937244" />
+			</Layer>
+		</Layers>
+		<Rules>
+			<Biome ID="0">
+				<Rule ID="0" ParentID="-1" Layer1="2" Ground1="sand" Layer2="3" Ground2="sand" AltMin="0" AltMax="1" SlopeMin="0" SlopeMax="1" />
+				<Rule ID="1" ParentID="0" Layer1="5" Ground1="sand" Layer2="9" Ground2="sand" AltMin="0" AltMax="0.121" SlopeMin="0.707" SlopeMax="1" AltMaxDelta="0.027" SlopeMinDelta="0.03" />
+				<Rule ID="2" ParentID="0" Layer1="3" Ground1="sand" Layer2="10" Ground2="sand" AltMin="0.101" AltMax="0.232" SlopeMin="0.707" SlopeMax="1" AltMinDelta="0.028" AltMaxDelta="0.023" SlopeMinDelta="0.03" />
+				<Rule ID="3" ParentID="0" Layer1="4" Ground1="sand" Layer2="5" Ground2="sand" AltMin="0.212" AltMax="0.343" SlopeMin="0.707" SlopeMax="1" AltMinDelta="0.024" AltMaxDelta="0.025" SlopeMinDelta="0.03" />
+				<Rule ID="4" ParentID="0" Layer1="2" Ground1="sand" Layer2="3" Ground2="sand" AltMin="0.212" AltMax="0.343" SlopeMin="0.616" SlopeMax="0.766" AltMinDelta="0.02" AltMaxDelta="0.02" SlopeMinDelta="0.03" SlopeMaxDelta="0.03" />
+				<Rule ID="5" ParentID="0" Layer1="2" Ground1="sand" Layer2="10" Ground2="sand" AltMin="0.323" AltMax="0.454" SlopeMin="0.707" SlopeMax="1" AltMinDelta="0.029" AltMaxDelta="0.027" SlopeMinDelta="0.03" />
+				<Rule ID="6" ParentID="0" Layer1="6" Ground1="sand" Layer2="0" Ground2="sand" AltMin="0.323" AltMax="0.454" SlopeMin="0.616" SlopeMax="0.766" AltMinDelta="0.02" AltMaxDelta="0.02" SlopeMinDelta="0.03" SlopeMaxDelta="0.03" />
+				<Rule ID="7" ParentID="0" Layer1="1" Ground1="sand" Layer2="6" Ground2="sand" AltMin="0.434" AltMax="0.566" SlopeMin="0.707" SlopeMax="1" AltMinDelta="0.024" AltMaxDelta="0.03" SlopeMinDelta="0.03" />
+				<Rule ID="8" ParentID="0" Layer1="3" Ground1="sand" Layer2="2" Ground2="sand" AltMin="0.546" AltMax="0.677" SlopeMin="0.707" SlopeMax="1" AltMinDelta="0.023" AltMaxDelta="0.025" SlopeMinDelta="0.03" />
+				<Rule ID="9" ParentID="0" Layer1="1" Ground1="sand" Layer2="3" Ground2="sand" AltMin="0.546" AltMax="0.677" SlopeMin="0.616" SlopeMax="0.766" AltMinDelta="0.02" AltMaxDelta="0.02" SlopeMinDelta="0.03" SlopeMaxDelta="0.03" />
+				<Rule ID="10" ParentID="0" Layer1="6" Ground1="sand" Layer2="0" Ground2="sand" AltMin="0.657" AltMax="0.788" SlopeMin="0.707" SlopeMax="1" AltMinDelta="0.025" AltMaxDelta="0.024" SlopeMinDelta="0.03" />
+				<Rule ID="11" ParentID="0" Layer1="1" Ground1="sand" Layer2="3" Ground2="sand" AltMin="0.657" AltMax="0.788" SlopeMin="0.616" SlopeMax="0.766" AltMinDelta="0.02" AltMaxDelta="0.02" SlopeMinDelta="0.03" SlopeMaxDelta="0.03" />
+				<Rule ID="12" ParentID="0" Layer1="9" Ground1="sand" Layer2="12" Ground2="grass" AltMin="0.768" AltMax="0.899" SlopeMin="0.707" SlopeMax="1" AltMinDelta="0.02" AltMaxDelta="0.025" SlopeMinDelta="0.03" />
+				<Rule ID="13" ParentID="0" Layer1="7" Ground1="rock" Layer2="13" Ground2="rock" AltMin="0.879" AltMax="1" SlopeMin="0.707" SlopeMax="1" AltMinDelta="0.024" SlopeMinDelta="0.03" />
+				<Rule ID="14" ParentID="0" Layer1="14" Ground1="rock" Layer2="8" Ground2="rock" AltMin="0" AltMax="0.363" SlopeMin="0.391" SlopeMax="0.731" AltMaxDelta="0.072" SlopeMinDelta="0.03" SlopeMaxDelta="0.03" />
+				<Rule ID="15" ParentID="0" Layer1="13" Ground1="rock" Layer2="7" Ground2="rock" AltMin="0.303" AltMax="0.697" SlopeMin="0.391" SlopeMax="0.731" AltMinDelta="0.077" AltMaxDelta="0.075" SlopeMinDelta="0.03" SlopeMaxDelta="0.03" />
+				<Rule ID="16" ParentID="0" Layer1="7" Ground1="rock" Layer2="8" Ground2="rock" AltMin="0.637" AltMax="1" SlopeMin="0.391" SlopeMax="0.731" AltMinDelta="0.077" SlopeMinDelta="0.03" SlopeMaxDelta="0.03" />
+				<Rule ID="17" ParentID="0" Layer1="7" Ground1="rock" Layer2="13" Ground2="rock" AltMin="0" AltMax="0.363" SlopeMin="0" SlopeMax="0.469" AltMaxDelta="0.054" SlopeMaxDelta="0.03" />
+				<Rule ID="18" ParentID="0" Layer1="8" Ground1="rock" Layer2="14" Ground2="rock" AltMin="0.303" AltMax="0.697" SlopeMin="0" SlopeMax="0.469" AltMinDelta="0.079" AltMaxDelta="0.065" SlopeMaxDelta="0.03" />
+				<Rule ID="19" ParentID="0" Layer1="14" Ground1="rock" Layer2="13" Ground2="rock" AltMin="0.637" AltMax="1" SlopeMin="0" SlopeMax="0.469" AltMinDelta="0.078" SlopeMaxDelta="0.03" />
+				<Rule ID="20" ParentID="0" Layer1="7" Ground1="rock" Layer2="13" Ground2="rock" AltMin="0.72" AltMax="1" SlopeMin="0" SlopeMax="0.616" AltMinDelta="0.04" SlopeMaxDelta="0.03" />
+			</Biome>
+		</Rules>
+		<Sounds>
+			<Sound>
+				<Name>AmbientWind</Name>
+				<Volume>0.763855</Volume>
+				<Altitude X="-1000" Y="1000.0" />
+				<Falloff>0.5</Falloff>
+				<Wind>10.0</Wind>
+				<Duck>1.0</Duck>
+			</Sound>
+			<PropSound Soundscape="desert">
+				<Name>AmbientWind</Name>
+				<Volume>1</Volume>
+				<Reference>30</Reference>
+			</PropSound>
+			<PropSound Soundscape="forest">
+				<Name>AmbientForest1</Name>
+				<Volume>1</Volume>
+				<Reference>30</Reference>
+			</PropSound>
+			<PropSound Soundscape="grass">
+				<Name>AmbientPlain1</Name>
+				<Volume>1</Volume>
+				<Reference>4</Reference>
+			</PropSound>
+			<PropSound Soundscape="rock">
+				<Name>AmbientWindCold</Name>
+				<Volume>1</Volume>
+				<Reference>5</Reference>
+			</PropSound>
+			<PropSound Soundscape="city">
+				<Name>AmbientCity1</Name>
+				<Volume>1</Volume>
+				<Reference>5</Reference>
+			</PropSound>
+		</Sounds>
+		<Props>
+			<Layer ID="0">
+				<MeshName>Props/Planets/LowPolyForest/Grass/Grass_01_Plant_A</MeshName>
+				<ScaleBase>5</ScaleBase>
+				<ScalePower>1.25</ScalePower>
+				<MaxScaleLevel>10</MaxScaleLevel>
+				<ScaleLevel>16</ScaleLevel>
+				<FractalNoise>
+					<Freq>7642.69</Freq>
+					<Octaves>4</Octaves>
+					<Lacunarity>2.0</Lacunarity>
+					<HFactor>1.0</HFactor>
+				</FractalNoise>
+				<ShadowCoverage>0.5</ShadowCoverage>
+				<AltRange X="0.775256" Y="0.899" />
+				<SlopeRange X="0.78" Y="1" />
+				<NoiseRange Lo="-1" Hi="-1" Floor="0" Amplitude="1" />
+				<YawRange X="0" Y="6.283" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="0.747817" Y="0.663451" Z="1.04935" W="1.0" />
+				<DiffuseColorVariation X="1.19457" Y="0.82745" Z="0.36869" W="1.0" />
+				<SlopeAlign>1</SlopeAlign>
+				<VerticalOffset>0</VerticalOffset>
+				<GroundRadius>1.2</GroundRadius>
+				<MaxUndercut>0.05</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>grass</Soundscape>
+				<Collision>false</Collision>
+				<Count Level="15" Amount="100" />
+				<Count Level="16" Amount="250" />
+			</Layer>
+			<Layer ID="1">
+				<MeshName>Props/Planets/Cactus/Meshes/SM_Cactus6</MeshName>
+				<MeshName Level="1" LODSize="0.1" CrossQuads="true" TopOffset="0" />
+				<ScaleBase>4</ScaleBase>
+				<ScalePower>1.5</ScalePower>
+				<MaxScaleLevel>10</MaxScaleLevel>
+				<ScaleLevel>14</ScaleLevel>
+				<FractalNoise>
+					<Freq>2012.14</Freq>
+					<Octaves>4</Octaves>
+					<Lacunarity>2.0</Lacunarity>
+					<HFactor>1.0</HFactor>
+				</FractalNoise>
+				<ShadowCoverage>0.5</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.96" Y="1" />
+				<NoiseRange Lo="0.3" Hi="0.9" Floor="0.1" Amplitude="1" />
+				<YawRange X="0" Y="6.283" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="0.826759" Y="0.675045" Z="1.10235" W="1.0" />
+				<DiffuseColorVariation X="1.01048" Y="0.746102" Z="0.734897" W="1.0" />
+				<SlopeAlign>0.5</SlopeAlign>
+				<VerticalOffset>0.1</VerticalOffset>
+				<GroundRadius>0.1</GroundRadius>
+				<MaxUndercut>0.25</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>desert</Soundscape>
+				<Collision>false</Collision>
+				<Count Level="12" Amount="10" />
+				<Count Level="13" Amount="24" />
+				<Count Level="14" Amount="60" />
+			</Layer>
+			<Layer ID="2">
+				<MeshName>Props/Planets/Cactus/Meshes/SM_Cactus10</MeshName>
+				<MeshName Level="1" LODSize="0.1" CrossQuads="true" TopOffset="0" />
+				<ScaleBase>5</ScaleBase>
+				<ScalePower>1.15</ScalePower>
+				<MaxScaleLevel>10</MaxScaleLevel>
+				<ScaleLevel>14</ScaleLevel>
+				<FractalNoise>
+					<Freq>10076.3</Freq>
+					<Octaves>4</Octaves>
+					<Lacunarity>2.0</Lacunarity>
+					<HFactor>1.0</HFactor>
+				</FractalNoise>
+				<ShadowCoverage>0.5</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.95" Y="1" />
+				<NoiseRange Lo="0.3" Hi="0.9" Floor="0.1" Amplitude="1" />
+				<YawRange X="0" Y="6.283" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="0.82591" Y="1.02422" Z="1.10121" W="1.0" />
+				<DiffuseColorVariation X="1.00945" Y="1.13203" Z="0.734142" W="1.0" />
+				<SlopeAlign>0.5</SlopeAlign>
+				<VerticalOffset>0.1</VerticalOffset>
+				<GroundRadius>0.1</GroundRadius>
+				<MaxUndercut>0.25</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.25</AlphaPower>
+				<Soundscape>desert</Soundscape>
+				<Collision>false</Collision>
+				<Count Level="12" Amount="400" />
+				<Count Level="13" Amount="1000" />
+				<Count Level="14" Amount="2500" />
+			</Layer>
+			<Layer ID="3">
+				<MeshName>Props/Planets/LowPolyForest/Grass/Grass_01_Flowers</MeshName>
+				<ScaleBase>5</ScaleBase>
+				<ScalePower>1</ScalePower>
+				<MaxScaleLevel>10</MaxScaleLevel>
+				<ScaleLevel>15</ScaleLevel>
+				<FractalNoise>
+					<Freq>4550.72</Freq>
+					<Octaves>4</Octaves>
+					<Lacunarity>2.0</Lacunarity>
+					<HFactor>1.0</HFactor>
+				</FractalNoise>
+				<ShadowCoverage>0.5</ShadowCoverage>
+				<AltRange X="0.775256" Y="0.899" />
+				<SlopeRange X="0.76" Y="1" />
+				<NoiseRange Lo="0.7" Hi="1" Floor="0.01" Amplitude="1" />
+				<YawRange X="0" Y="6.283" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="0.550965" Y="0.557955" Z="0.848975" W="1.0" />
+				<DiffuseColorVariation X="0.880113" Y="0.695877" Z="0.298289" W="1.0" />
+				<SlopeAlign>1</SlopeAlign>
+				<VerticalOffset>0</VerticalOffset>
+				<GroundRadius>1.2</GroundRadius>
+				<MaxUndercut>0.01</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>grass</Soundscape>
+				<Collision>false</Collision>
+				<Count Level="15" Amount="250" />
+			</Layer>
+			<Layer ID="4">
+				<MeshName>Props/Planets/Rocks01/Redstone/Models/SM-RedStone02_LOD_500tri_smooth</MeshName>
+				<MeshName Level="1" LODSize="0.1" CrossQuads="true" Lighting="Solid" TopOffset="1" />
+				<ScaleBase>10</ScaleBase>
+				<ScalePower>1.3</ScalePower>
+				<MaxScaleLevel>6</MaxScaleLevel>
+				<ScaleLevel>14</ScaleLevel>
+				<FractalNoise>
+					<Freq>6519.69</Freq>
+					<Octaves>4</Octaves>
+					<Lacunarity>2.0</Lacunarity>
+					<HFactor>1.0</HFactor>
+				</FractalNoise>
+				<ShadowCoverage>0.25</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.8" Y="0.85" />
+				<NoiseRange Lo="0.3" Hi="0.9" Floor="0.2" Amplitude="1" />
+				<YawRange X="0" Y="6.283" />
+				<PitchRange X="0" Y="6.283" />
+				<RollRange X="0" Y="6.283" />
+				<DiffuseColor X="1.14576" Y="1.58353" Z="1.39163" W="1.0" />
+				<DiffuseColorVariation X="1.83024" Y="1.34893" Z="0.765933" W="1.0" />
+				<SlopeAlign>1</SlopeAlign>
+				<VerticalOffset>0.1</VerticalOffset>
+				<GroundRadius>1</GroundRadius>
+				<MaxUndercut>0.1</MaxUndercut>
+				<ExcludeFromCities>true</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>rock</Soundscape>
+				<Collision>true</Collision>
+				<Cluster Count="10" Radius="7" Variants="3" Individuals="0.1" Align="1" />
+				<Count Level="10" Amount="5000" />
+				<Count Level="11" Amount="2000" />
+				<Count Level="12" Amount="1000" />
+				<Count Level="13" Amount="500" />
+				<Count Level="14" Amount="200" />
+				<Count Level="15" Amount="75" />
+				<Count Level="16" Amount="25" />
+				<Variants>
+					<Variant Weight="1">
+						<MeshName>Props/Planets/Rocks01/Redstone/Models/SM-RedStone01_LOD_500tri_smooth</MeshName>
+						<MeshName Level="1" LODSize="0.1" CrossQuads="true" Lighting="Solid" TopOffset="1" />
+					</Variant>
+				</Variants>
+			</Layer>
+			<Layer ID="5">
+				<MeshName>Props/Planets/Stones2/Meshes/SM-stone_small_a_lod1</MeshName>
+				<MeshName Level="1" LODSize="0.1" CrossQuads="true" Lighting="Solid" TopOffset="1" />
+				<ScaleBase>4</ScaleBase>
+				<ScalePower>1.5</ScalePower>
+				<MaxScaleLevel>6</MaxScaleLevel>
+				<ScaleLevel>14</ScaleLevel>
+				<FractalNoise>
+					<Freq>14099.5</Freq>
+					<Octaves>4</Octaves>
+					<Lacunarity>2.0</Lacunarity>
+					<HFactor>1.0</HFactor>
+				</FractalNoise>
+				<ShadowCoverage>0.25</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.61" Y="0.93" />
+				<NoiseRange Lo="0.3" Hi="0.9" Floor="0.1" Amplitude="1" />
+				<YawRange X="0" Y="6.283" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="1.15588" Y="1.06343" Z="1.50977" W="1.0" />
+				<DiffuseColorVariation X="1.56384" Y="1.10683" Z="0.90586" W="1.0" />
+				<SlopeAlign>1</SlopeAlign>
+				<VerticalOffset>0.05</VerticalOffset>
+				<GroundRadius>1</GroundRadius>
+				<MaxUndercut>0.1</MaxUndercut>
+				<ExcludeFromCities>true</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>rock</Soundscape>
+				<Collision>true</Collision>
+				<Count Level="9" Amount="500" />
+				<Count Level="10" Amount="1000" />
+				<Count Level="11" Amount="2000" />
+				<Count Level="12" Amount="1500" />
+				<Count Level="13" Amount="1000" />
+				<Count Level="14" Amount="500" />
+				<Count Level="15" Amount="100" />
+				<Variants>
+					<Variant Weight="1">
+						<MeshName>Props/Planets/Stones2/Meshes/SM-stone_small_b_lod1</MeshName>
+						<MeshName Level="1" LODSize="0.3">Props/Planets/Stones2/Meshes/SM-stone_small_b_lod3</MeshName>
+						<MeshName Level="2" LODSize="0.1" CrossQuads="true" Lighting="Solid" TopOffset="1" />
+					</Variant>
+					<Variant Weight="1">
+						<MeshName>Props/Planets/Stones2/Meshes/SM-stone_small_c_lod1</MeshName>
+						<MeshName Level="1" LODSize="0.1" CrossQuads="true" Lighting="Solid" TopOffset="1" />
+					</Variant>
+				</Variants>
+			</Layer>
+			<Layer ID="6">
+				<MeshName>Props/Planets/SmallRocks/Meshes/SM-SmallRocks_Patch1</MeshName>
+				<ScaleBase>1</ScaleBase>
+				<ScalePower>1.25</ScalePower>
+				<MaxScaleLevel>10</MaxScaleLevel>
+				<ScaleLevel>15</ScaleLevel>
+				<FractalNoise>
+					<Freq>5717.79</Freq>
+					<Octaves>4</Octaves>
+					<Lacunarity>2.0</Lacunarity>
+					<HFactor>1.0</HFactor>
+				</FractalNoise>
+				<ShadowCoverage>0.15</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.65" Y="0.97" />
+				<NoiseRange Lo="-0.2" Hi="0.9" Floor="0.05" Amplitude="1" />
+				<YawRange X="0" Y="6.283" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="8.06611" Y="6.66174" Z="5.84874" W="1.0" />
+				<DiffuseColorVariation X="10.913" Y="6.93365" Z="3.50924" W="1.0" />
+				<SlopeAlign>1</SlopeAlign>
+				<VerticalOffset>0.1</VerticalOffset>
+				<GroundRadius>1</GroundRadius>
+				<MaxUndercut>0.03</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>0.5</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>rock</Soundscape>
+				<Collision>false</Collision>
+				<Count Level="15" Amount="500" />
+				<Count Level="16" Amount="2500" />
+			</Layer>
+			<Layer ID="7">
+				<MeshName>Props/Planets/Cactus/Meshes/SM_Cactus7</MeshName>
+				<MeshName Level="1" LODSize="0.1" CrossQuads="true" TopOffset="0" />
+				<ScaleBase>15</ScaleBase>
+				<ScalePower>1.4</ScalePower>
+				<MaxScaleLevel>10</MaxScaleLevel>
+				<ScaleLevel>14</ScaleLevel>
+				<FractalNoise>
+					<Freq>14348.8</Freq>
+					<Octaves>4</Octaves>
+					<Lacunarity>2.0</Lacunarity>
+					<HFactor>1.0</HFactor>
+				</FractalNoise>
+				<ShadowCoverage>0.5</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.8" Y="0.97" />
+				<NoiseRange Lo="0.3" Hi="0.9" Floor="0.1" Amplitude="1" />
+				<YawRange X="0" Y="6.283" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="0.70973" Y="0.879422" Z="1.13389" W="1.0" />
+				<DiffuseColorVariation X="0.867448" Y="0.971993" Z="0.755924" W="1.0" />
+				<SlopeAlign>0.5</SlopeAlign>
+				<VerticalOffset>0.1</VerticalOffset>
+				<GroundRadius>0.1</GroundRadius>
+				<MaxUndercut>0.25</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>desert</Soundscape>
+				<Collision>false</Collision>
+				<Count Level="13" Amount="5" />
+				<Count Level="14" Amount="12" />
+				<Count Level="15" Amount="30" />
+			</Layer>
+			<Layer ID="8">
+				<MeshName>Props/Planets/LowPolyForest/Meshes/SM_Ground_Plant_02_LOD0</MeshName>
+				<ScaleBase>1.75</ScaleBase>
+				<ScalePower>1.2</ScalePower>
+				<MaxScaleLevel>10</MaxScaleLevel>
+				<ScaleLevel>14</ScaleLevel>
+				<FractalNoise>
+					<Freq>10362.3</Freq>
+					<Octaves>4</Octaves>
+					<Lacunarity>2.0</Lacunarity>
+					<HFactor>1.0</HFactor>
+				</FractalNoise>
+				<ShadowCoverage>0.25</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.9" Y="1" />
+				<NoiseRange Lo="0.3" Hi="0.9" Floor="0.1" Amplitude="1" />
+				<YawRange X="0" Y="6.283" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="0.804725" Y="0.771602" Z="1.32027" W="1.0" />
+				<DiffuseColorVariation X="1.20709" Y="0.943069" Z="0.565828" W="1.0" />
+				<SlopeAlign>0.5</SlopeAlign>
+				<VerticalOffset>0.1</VerticalOffset>
+				<GroundRadius>0.07</GroundRadius>
+				<MaxUndercut>0.25</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>grass</Soundscape>
+				<Collision>false</Collision>
+				<Cluster Count="10" Radius="4" Variants="3" Individuals="0.03" Align="1" />
+				<Count Level="13" Amount="32" />
+				<Count Level="14" Amount="80" />
+				<Count Level="15" Amount="200" />
+			</Layer>
+			<Layer ID="9">
+				<MeshName>Props/Planets/LowPolyForest/Meshes/SM_Ground_Plant_03_LOD0</MeshName>
+				<ScaleBase>1.5</ScaleBase>
+				<ScalePower>1.1</ScalePower>
+				<MaxScaleLevel>10</MaxScaleLevel>
+				<ScaleLevel>14</ScaleLevel>
+				<FractalNoise>
+					<Freq>13331.2</Freq>
+					<Octaves>4</Octaves>
+					<Lacunarity>2.0</Lacunarity>
+					<HFactor>1.0</HFactor>
+				</FractalNoise>
+				<ShadowCoverage>0.25</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.7" Y="0.93" />
+				<NoiseRange Lo="0.3" Hi="0.9" Floor="0.1" Amplitude="1" />
+				<YawRange X="0" Y="6.283" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="0.779546" Y="0.875408" Z="1.36204" W="1.0" />
+				<DiffuseColorVariation X="1.16932" Y="1.06994" Z="0.58373" W="1.0" />
+				<SlopeAlign>0.5</SlopeAlign>
+				<VerticalOffset>0.1</VerticalOffset>
+				<GroundRadius>0.22</GroundRadius>
+				<MaxUndercut>0.25</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>grass</Soundscape>
+				<Collision>false</Collision>
+				<Cluster Count="10" Radius="6" Variants="3" Individuals="0.03" Align="1" />
+				<Count Level="13" Amount="32" />
+				<Count Level="14" Amount="80" />
+				<Count Level="15" Amount="200" />
+			</Layer>
+			<Layer ID="10">
+				<MeshName>Props/Planets/Cactus/Meshes/SM_Cactus4</MeshName>
+				<MeshName Level="1" LODSize="0.1" CrossQuads="true" TopOffset="0" />
+				<ScaleBase>3</ScaleBase>
+				<ScalePower>1.2</ScalePower>
+				<MaxScaleLevel>10</MaxScaleLevel>
+				<ScaleLevel>14</ScaleLevel>
+				<FractalNoise>
+					<Freq>2247.66</Freq>
+					<Octaves>4</Octaves>
+					<Lacunarity>2.0</Lacunarity>
+					<HFactor>1.0</HFactor>
+				</FractalNoise>
+				<ShadowCoverage>0.5</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.92" Y="1" />
+				<NoiseRange Lo="-0.3" Hi="0.9" Floor="0.15" Amplitude="1" />
+				<YawRange X="0" Y="6.283" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="0.91086" Y="0.530138" Z="1.21448" W="1.0" />
+				<DiffuseColorVariation X="1.11327" Y="0.585942" Z="0.809653" W="1.0" />
+				<SlopeAlign>0</SlopeAlign>
+				<VerticalOffset>0.1</VerticalOffset>
+				<GroundRadius>0.1</GroundRadius>
+				<MaxUndercut>0.25</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.25</AlphaPower>
+				<Soundscape>desert</Soundscape>
+				<Collision>false</Collision>
+				<Count Level="12" Amount="2" />
+				<Count Level="13" Amount="8" />
+				<Count Level="14" Amount="25" />
+			</Layer>
+			<Layer ID="11">
+				<MeshName>Props/Planets/LowPolyForest/Meshes/SM_Tree_Tall_01_LOD0</MeshName>
+				<MeshName Level="1" LODSize="0.3">Props/Planets/LowPolyForest/Meshes/SM_Tree_Tall_01_LOD1</MeshName>
+				<MeshName Level="2" LODSize="0.1" CrossQuads="true" Lighting="Solid" TopOffset="0" />
+				<ScaleBase>1.5</ScaleBase>
+				<ScalePower>1.1</ScalePower>
+				<MaxScaleLevel>10</MaxScaleLevel>
+				<ScaleLevel>14</ScaleLevel>
+				<FractalNoise>
+					<Freq>1993.11</Freq>
+					<Octaves>4</Octaves>
+					<Lacunarity>2.0</Lacunarity>
+					<HFactor>1.0</HFactor>
+				</FractalNoise>
+				<ShadowCoverage>1</ShadowCoverage>
+				<AltRange X="0.775256" Y="0.899" />
+				<SlopeRange X="0.91" Y="1" />
+				<NoiseRange Lo="0" Hi="0.4" Floor="0.01" Amplitude="0.5" />
+				<YawRange X="0" Y="6.283" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="2.23308" Y="2.33524" Z="1.92183" W="1.0" />
+				<DiffuseColorVariation X="3.34962" Y="2.85419" Z="0.925327" W="1.0" />
+				<SlopeAlign>0</SlopeAlign>
+				<VerticalOffset>0.05</VerticalOffset>
+				<GroundRadius>0.15</GroundRadius>
+				<MaxUndercut>0.25</MaxUndercut>
+				<ExcludeFromCities>true</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>forest</Soundscape>
+				<Collision>true</Collision>
+				<Cluster Count="10" Radius="3" Variants="3" Individuals="0.03" Align="0" />
+				<Count Level="9" Amount="4800" />
+				<Count Level="10" Amount="2400" />
+				<Count Level="11" Amount="800" />
+				<Count Level="12" Amount="250" />
+				<Count Level="13" Amount="125" />
+				<Count Level="14" Amount="40" />
+				<Variants>
+					<Variant Weight="1">
+						<MeshName>Props/Planets/LowPolyForest/Meshes/SM_Tree_Tall_02_LOD0</MeshName>
+						<MeshName Level="1" LODSize="0.3">Props/Planets/LowPolyForest/Meshes/SM_Tree_Tall_02_LOD1</MeshName>
+						<MeshName Level="2" LODSize="0.1" CrossQuads="true" Lighting="Solid" TopOffset="0" />
+						<SlopeAlign>0</SlopeAlign>
+					</Variant>
+					<Variant Weight="1">
+						<MeshName>Props/Planets/LowPolyForest/Meshes/SM_Tree_Tall_04_LOD0</MeshName>
+						<MeshName Level="1" LODSize="0.3">Props/Planets/LowPolyForest/Meshes/SM_Tree_Tall_04_LOD1</MeshName>
+						<MeshName Level="2" LODSize="0.1" CrossQuads="true" Lighting="Solid" TopOffset="0" />
+						<SlopeAlign>0</SlopeAlign>
+					</Variant>
+					<Variant Weight="1">
+						<MeshName>Props/Planets/LowPolyForest/Meshes/SM_Tree_Tall_05_LOD0</MeshName>
+						<MeshName Level="1" LODSize="0.3">Props/Planets/LowPolyForest/Meshes/SM_Tree_Tall_05_LOD1</MeshName>
+						<MeshName Level="2" LODSize="0.1" CrossQuads="true" Lighting="Solid" TopOffset="0" />
+						<SlopeAlign>0</SlopeAlign>
+					</Variant>
+				</Variants>
+			</Layer>
+			<Layer ID="12">
+				<MeshName>Props/Planets/Cactus/Meshes/SM_Cactus8</MeshName>
+				<MeshName Level="1" LODSize="0.1" CrossQuads="true" TopOffset="0" />
+				<ScaleBase>25</ScaleBase>
+				<ScalePower>1.5</ScalePower>
+				<MaxScaleLevel>10</MaxScaleLevel>
+				<ScaleLevel>14</ScaleLevel>
+				<FractalNoise>
+					<Freq>2302.2</Freq>
+					<Octaves>4</Octaves>
+					<Lacunarity>2.0</Lacunarity>
+					<HFactor>1.0</HFactor>
+				</FractalNoise>
+				<ShadowCoverage>0.5</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.3" Y="0.87" />
+				<NoiseRange Lo="0.3" Hi="0.9" Floor="0.1" Amplitude="1" />
+				<YawRange X="0" Y="6.283" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="0.750185" Y="0.929359" Z="1.00025" W="1.0" />
+				<DiffuseColorVariation X="0.916893" Y="1.02719" Z="0.666831" W="1.0" />
+				<SlopeAlign>0.5</SlopeAlign>
+				<VerticalOffset>0.1</VerticalOffset>
+				<GroundRadius>0.1</GroundRadius>
+				<MaxUndercut>0.25</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>desert</Soundscape>
+				<Collision>false</Collision>
+				<Count Level="14" Amount="20" />
+				<Count Level="15" Amount="50" />
+			</Layer>
+			<Layer ID="13">
+				<MeshName>Props/Buildings/SM_Cilindertank_1</MeshName>
+				<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+				<ScaleBase>1.25</ScaleBase>
+				<ScalePower>1.15</ScalePower>
+				<MaxScaleLevel>7</MaxScaleLevel>
+				<ScaleLevel>13</ScaleLevel>
+				<CityNoise Name="Civilian" Amplitude="0.5" Max="0.6" Fade="0.1" />
+				<ShadowCoverage>1</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.9" Y="1" />
+				<YawRange X="0" Y="6.283" StepDegrees="90" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="1" Y="1" Z="1" W="1.0" />
+				<DiffuseColorVariation X="0.199976" Y="0.25" Z="0.299968" W="1.0" />
+				<SlopeAlign>0</SlopeAlign>
+				<VerticalOffset>0.05</VerticalOffset>
+				<GroundRadius>2</GroundRadius>
+				<MaxUndercut>0.25</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>city</Soundscape>
+				<Collision>true</Collision>
+				<Cluster Count="6" Radius="3" Variants="8" Individuals="0" Align="0" />
+				<Count Level="7" Amount="5000" />
+				<Count Level="8" Amount="3000" />
+				<Count Level="9" Amount="1500" />
+				<Count Level="10" Amount="1000" />
+				<Count Level="11" Amount="600" />
+				<Count Level="12" Amount="400" />
+				<Count Level="13" Amount="200" />
+				<Variants>
+					<Variant Weight="0.5">
+						<MeshName>Props/Buildings/SM_Cilindertank_2</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="0.4">
+						<MeshName>Props/Buildings/SM_Factory_1</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="0.4">
+						<MeshName>Props/Buildings/SM_Factory_2</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="0.5">
+						<MeshName>Props/Buildings/SM_Office_1</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="0.5">
+						<MeshName>Props/Buildings/SM_Office_2</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="0.5">
+						<MeshName>Props/Buildings/SM_Office_3</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="0.4">
+						<MeshName>Props/Buildings/SM_Warehouse_1</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="0.2">
+						<MeshName>Props/Buildings/SM_Warehouse_2</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="0.1">
+						<MeshName>Props/Buildings/SM_Warehouse_3</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+				</Variants>
+			</Layer>
+			<Layer ID="14">
+				<MeshName>Props/Buildings/SM_Office_4</MeshName>
+				<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+				<ScaleBase>1.5</ScaleBase>
+				<ScalePower>1.15</ScalePower>
+				<MaxScaleLevel>7</MaxScaleLevel>
+				<ScaleLevel>13</ScaleLevel>
+				<CityNoise Name="Civilian" Amplitude="0.5" Min="0.6" Max="0.8" Fade="0.1" />
+				<ShadowCoverage>1</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.9" Y="1" />
+				<YawRange X="0" Y="6.283" StepDegrees="90" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="1" Y="1" Z="1" W="1.0" />
+				<DiffuseColorVariation X="0.199976" Y="0.25" Z="0.299968" W="1.0" />
+				<SlopeAlign>0</SlopeAlign>
+				<VerticalOffset>0.05</VerticalOffset>
+				<GroundRadius>2</GroundRadius>
+				<MaxUndercut>0.25</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>city</Soundscape>
+				<Collision>true</Collision>
+				<Cluster Count="5" Radius="6" Variants="4" Individuals="0.02" Align="0" />
+				<Count Level="7" Amount="3200" />
+				<Count Level="8" Amount="1600" />
+				<Count Level="9" Amount="800" />
+				<Count Level="10" Amount="400" />
+				<Count Level="11" Amount="200" />
+				<Variants>
+					<Variant Weight="1">
+						<MeshName>Props/Buildings/SM_Office_5</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="1">
+						<MeshName>Props/Buildings/SM_Office_6</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+				</Variants>
+			</Layer>
+			<Layer ID="15">
+				<MeshName>Props/Buildings/SM_Office_7</MeshName>
+				<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+				<ScaleBase>1.5</ScaleBase>
+				<ScalePower>1.15</ScalePower>
+				<MaxScaleLevel>7</MaxScaleLevel>
+				<ScaleLevel>12</ScaleLevel>
+				<CityNoise Name="Civilian" Amplitude="0.5" Min="0.8" Max="0.95" Fade="0.1" />
+				<ShadowCoverage>1</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.9" Y="1" />
+				<YawRange X="0" Y="6.283" StepDegrees="90" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="1" Y="1" Z="1" W="1.0" />
+				<DiffuseColorVariation X="0.199976" Y="0.25" Z="0.299968" W="1.0" />
+				<SlopeAlign>0</SlopeAlign>
+				<VerticalOffset>0.05</VerticalOffset>
+				<GroundRadius>2</GroundRadius>
+				<MaxUndercut>0.25</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>city</Soundscape>
+				<Collision>true</Collision>
+				<Cluster Count="10" Radius="6" Variants="5" Individuals="0.05" Align="0" />
+				<Count Level="7" Amount="3200" />
+				<Count Level="8" Amount="1600" />
+				<Count Level="9" Amount="800" />
+				<Count Level="10" Amount="400" />
+				<Variants>
+					<Variant Weight="1">
+						<MeshName>Props/Buildings/SM_Office_8</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="1">
+						<MeshName>Props/Buildings/SM_Office_9</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="1">
+						<MeshName>Props/Buildings/SM_Office_10</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="1">
+						<MeshName>Props/Buildings/SM_Office_11</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+				</Variants>
+			</Layer>
+			<Layer ID="16">
+				<MeshName>Props/Buildings/SM_Tower_1</MeshName>
+				<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+				<ScaleBase>1</ScaleBase>
+				<ScalePower>1.15</ScalePower>
+				<MaxScaleLevel>7</MaxScaleLevel>
+				<ScaleLevel>11</ScaleLevel>
+				<CityNoise Name="Civilian" Amplitude="0.5" Min="0.95" Max="1" Fade="0.1" />
+				<ShadowCoverage>1</ShadowCoverage>
+				<AltRange X="0" Y="1" />
+				<SlopeRange X="0.9" Y="1" />
+				<YawRange X="0" Y="6.283" StepDegrees="90" />
+				<PitchRange X="0" Y="0" />
+				<RollRange X="0" Y="0" />
+				<DiffuseColor X="1" Y="1" Z="1" W="1.0" />
+				<DiffuseColorVariation X="0.199976" Y="0.25" Z="0.299968" W="1.0" />
+				<SlopeAlign>0</SlopeAlign>
+				<VerticalOffset>0.05</VerticalOffset>
+				<GroundRadius>2</GroundRadius>
+				<MaxUndercut>0.25</MaxUndercut>
+				<ExcludeFromCities>false</ExcludeFromCities>
+				<FadeFactor>1</FadeFactor>
+				<AlphaPower>0.5</AlphaPower>
+				<Soundscape>city</Soundscape>
+				<Collision>true</Collision>
+				<Cluster Count="5" Radius="6" Variants="5" Individuals="0.1" Align="0" />
+				<Count Level="7" Amount="3200" />
+				<Count Level="8" Amount="1600" />
+				<Count Level="9" Amount="800" />
+				<Count Level="10" Amount="400" />
+				<Variants>
+					<Variant Weight="1">
+						<MeshName>Props/Buildings/SM_Tower_2</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="1">
+						<MeshName>Props/Buildings/SM_Tower_3</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="1">
+						<MeshName>Props/Buildings/SM_Tower_4</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="1">
+						<MeshName>Props/Buildings/SM_Tower_5</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+					<Variant Weight="1">
+						<MeshName>Props/Buildings/SM_Tower_6</MeshName>
+						<MeshName Level="1" LODSize="0.05" CrossQuads="true" TopOffset="0" />
+					</Variant>
+				</Variants>
+			</Layer>
+		</Props>
+	</CClientPlanetComponent>
+</ActorConfig>

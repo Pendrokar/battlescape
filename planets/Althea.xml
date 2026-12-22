@@ -2,7 +2,7 @@
 	<Meta>
 		<ActorType>Planet</ActorType>
 		<MapIconName>Planet</MapIconName>
-		<MapIconColor X="0.6" Y="0.4" Z="0.1" W="1" />
+		<MapIconColor X="0.657" Y="0.370" Z="0.227" W="1" />
   		<MapIconSize>2000</MapIconSize>
 	</Meta>
 	<CNodeComponent>
@@ -25,105 +25,136 @@
 	</CClientActorComponent>
 	<CBodyComponent>
 	</CBodyComponent>
+	<CServerPlanetComponent>
+		<StationOrbit AltMin="60.0" AltMax="350.0" />
+	</CServerPlanetComponent>
 	<CPlanetComponent>
 		<Type>GasGiant</Type>
+		<IsAuthored>true</IsAuthored>
 		<Radius>63000.0</Radius>
 		<RotationSpeed Value="0.0" />
         <GravityMass>1.127e23</GravityMass>
 		<Atmosphere>
-			<Density>800.0</Density>
-			<Decay>0.17</Decay>
+			<Density>104.817</Density>
+			<Decay>0.0375</Decay>
+			<DensityMax>800</DensityMax>
 		</Atmosphere>
-	    <Ring State="true" >
-	        <Seed Value="1236" />
-			<MaxDepth Value="17" />
-	        <Radius Min="80000" Max="90000" />
-	        <Thickness Value="20.0" />
-	        <BaseColor>
-	            <Color R="70" G="56" B="50" Proba="100"/>
-	            <Color R="255" G="230" B="210" Proba="60"/>
-	            <Color R="180" G="168" B="150" Proba="40"/>
-	            <Color R="104" G="100" B="100" Proba="40"/>
-	        </BaseColor>
-		    <Fade Factor="0.0015" />
-			<Noise Factor="4.0" />
-	        <DiffuseColor Red="1.0" Green="1.0" Blue="1.0" />
-	        <AmbientColor Red="0.16" Green="0.16" Blue="0.16" />
-			<Map>
-				<Width>1024</Width>
-				<Height>64</Height>
-				<ColorRange>1</ColorRange>
-				<ContrastRange X="0.95" Y="0.95" />
-				<NoiseAmp>0.1</NoiseAmp>
-			</Map>
-	        <AsteroidField ImpostorFactor="2.0" >
-				<Cache>
-					<Mode>Time</Mode>
-					<Time>10.0</Time>
-				</Cache>
-	            <Meshes>
-	                <Mesh ID="0" Name="Celestial/Asteroids/BigA01/SM_BigA01" CollName="" CollFile="$Dev/Celestial/Asteroids/BigA01/e4fc0bb4.insm" />
-	                <Mesh ID="1" Name="Celestial/Asteroids/BigA02/SM_BigA02" CollName="" CollFile="$Dev/Celestial/Asteroids/BigA02/a03fe774.insm" />
-	                <Mesh ID="2" Name="Celestial/Asteroids/MedA01/SM_MedA01" CollName="" CollFile="$Dev/Celestial/Asteroids/MedA01/aba3af76.insm" />
-	                <Mesh ID="3" Name="Celestial/Asteroids/MedA02/SM_MedA02" CollName="" CollFile="$Dev/Celestial/Asteroids/MedA02/342737d7.insm" />
-	                <Mesh ID="4" Name="Celestial/Asteroids/SmallA01/SM_SmallA01" CollName="" CollFile="$Dev/Celestial/Asteroids/SmallA01/57a625d0.insm" />
-	                <Mesh ID="5" Name="Celestial/Asteroids/SmallA02/SM_SmallA02" CollName="" CollFile="$Dev/Celestial/Asteroids/SmallA02/e1bea016.insm" />
-	            </Meshes>
-
-	            <Level Depth="7" Count="2500" >
-	                <Mesh ID="0" Proba="0.5" MinSize="14.0" MaxSize="18.0" />
-	                <Mesh ID="1" Proba="0.5" MinSize="14.0" MaxSize="18.0" />
-	            </Level>
-	            <Level Depth="8" Count="1500" >
-	                <Mesh ID="0" Proba="0.5" MinSize="7.0" MaxSize="9.0" />
-	                <Mesh ID="1" Proba="0.5" MinSize="7.0" MaxSize="9.0" />
-	            </Level>
-	            <Level Depth="9" Count="750" >
-	                <Mesh ID="0" Proba="0.5" MinSize="3.0" MaxSize="5.0" />
-	                <Mesh ID="1" Proba="0.5" MinSize="3.0" MaxSize="5.0" />
-	            </Level>
-	            <Level Depth="10" Count="350" >
-	                <Mesh ID="2" Proba="0.5" MinSize="1.5" MaxSize="2.5" />
-	                <Mesh ID="3" Proba="0.5" MinSize="1.5" MaxSize="2.5" />
-	            </Level>
-	            <Level Depth="11" Count="125" >
-	                <Mesh ID="2" Proba="0.5" MinSize="1.0" MaxSize="1.25" />
-	                <Mesh ID="3" Proba="0.5" MinSize="1.0" MaxSize="1.25" />
-	            </Level>
-	            <Level Depth="12" Count="25" >
-	                <Mesh ID="2" Proba="0.5" MinSize="0.5" MaxSize="0.7" />
-	                <Mesh ID="3" Proba="0.5" MinSize="0.5" MaxSize="0.7" />
-	            </Level>
-	            <Level Depth="13" Count="8" >
-	                <Mesh ID="4" Proba="0.5" MinSize="0.25" MaxSize="0.35" />
-	                <Mesh ID="5" Proba="0.5" MinSize="0.25" MaxSize="0.35" />
-	            </Level>
-	            <Level Depth="14" Count="4" >
-	                <Mesh ID="4" Proba="0.5" MinSize="0.12" MaxSize="0.18" />
-	                <Mesh ID="5" Proba="0.5" MinSize="0.12" MaxSize="0.18" />
-	            </Level>
-	            <Level Depth="15" Count="2" >
-	                <Mesh ID="4" Proba="0.5" MinSize="0.08" MaxSize="0.1" />
-	                <Mesh ID="5" Proba="0.5" MinSize="0.08" MaxSize="0.1" />
-	            </Level>
-
-	            <Level Depth="17" Count="0" >
-	            </Level>
-
-		        <Dust Intensity="3000" NearFadeFactor="0.05" MinLevel="6" MaxLevel="11" BaseSize="6.0" />
-				<Debris Level="17" Count="50" />
-	        </AsteroidField>
+	    <Ring State="true">
+	    	<Seed Value="346546" />
+	    	<MaxDepth Value="18" />
+	    	<Radius Min="80000.0" Max="90000.0" />
+	    	<Thickness Value="5.13" />
+	    	<BaseColor>
+	    		<Color R="141" G="128" B="124" Proba="100"/>
+	    		<Color R="215" G="205" B="202" Proba="70"/>
+	    		<Color R="191" G="176" B="173" Proba="33"/>
+	    		<Color R="163" G="150" B="162" Proba="40"/>
+	    	</BaseColor>
+	    	<Fade Factor="0.0015" />
+	    	<Noise Factor="4.00" />
+	    	<DiffuseColor Red="0.980" Green="0.960" Blue="0.930" />
+	    	<AmbientColor Red="0.0326" Green="0.0301" Blue="0.0301" />
+	    	<Albedo Value="0.12" />
+	    	<Map>
+	    		<Width>1024</Width>
+	    		<Height>64</Height>
+	    		<ColorRange>3</ColorRange>
+	    		<ContrastRange X="0.480" Y="0.509" />
+	    		<NoiseAmp>0.170</NoiseAmp>
+	    		<BandWarp Texels="0.50" />
+	    		<Ringlets Spread="0.50" />
+	    		<BandBrightness Spread="0.50" FineSpread="0.35" />
+	    	</Map>
+	    	<AsteroidField ImpostorFactor="2.50">
+	    		<Cache>
+	    			<Mode>Time</Mode>
+	    			<Time>10.0</Time>
+	    		</Cache>
+	    		<Meshes>
+	    			<Mesh ID="0" Name="Celestial/Asteroids/BigA01/SM_BigA01" CollName="" CollFile="$Dev/Celestial/Asteroids/BigA01/e4fc0bb4.insm">
+	    				<LOD Level="1" Name="Celestial/Asteroids/BigA01/SM_BigA01_LOD1" />
+	    				<LOD Level="2" Name="Celestial/Asteroids/BigA01/SM_BigA01_LOD2" />
+	    			</Mesh>
+	    			<Mesh ID="1" Name="Celestial/Asteroids/BigA02/SM_BigA02" CollName="" CollFile="$Dev/Celestial/Asteroids/BigA02/a03fe774.insm">
+	    				<LOD Level="1" Name="Celestial/Asteroids/BigA02/SM_BigA02_LOD1" />
+	    				<LOD Level="2" Name="Celestial/Asteroids/BigA02/SM_BigA02_LOD2" />
+	    			</Mesh>
+	    			<Mesh ID="2" Name="Celestial/Asteroids/MedA01/SM_MedA01" CollName="" CollFile="$Dev/Celestial/Asteroids/MedA01/aba3af76.insm">
+	    				<LOD Level="1" Name="Celestial/Asteroids/MedA01/SM_MedA01_LOD1" />
+	    				<LOD Level="2" Name="Celestial/Asteroids/MedA01/SM_MedA01_LOD2" />
+	    			</Mesh>
+	    			<Mesh ID="3" Name="Celestial/Asteroids/MedA02/SM_MedA02" CollName="" CollFile="$Dev/Celestial/Asteroids/MedA02/342737d7.insm">
+	    				<LOD Level="1" Name="Celestial/Asteroids/MedA02/SM_MedA02_LOD1" />
+	    				<LOD Level="2" Name="Celestial/Asteroids/MedA02/SM_MedA02_LOD2" />
+	    			</Mesh>
+	    			<Mesh ID="4" Name="Celestial/Asteroids/SmallA01/SM_SmallA01" CollName="" CollFile="$Dev/Celestial/Asteroids/SmallA01/57a625d0.insm">
+	    				<LOD Level="1" Name="Celestial/Asteroids/SmallA01/SM_SmallA01_LOD1" />
+	    				<LOD Level="2" Name="Celestial/Asteroids/SmallA01/SM_SmallA01_LOD2" />
+	    			</Mesh>
+	    			<Mesh ID="5" Name="Celestial/Asteroids/SmallA02/SM_SmallA02" CollName="" CollFile="$Dev/Celestial/Asteroids/SmallA02/e1bea016.insm">
+	    				<LOD Level="1" Name="Celestial/Asteroids/SmallA02/SM_SmallA02_LOD1" />
+	    				<LOD Level="2" Name="Celestial/Asteroids/SmallA02/SM_SmallA02_LOD2" />
+	    			</Mesh>
+	    		</Meshes>
+	    		<Level Depth="8" Count="844">
+	    			<Mesh ID="0" Proba="0.5" MinSize="14.00" MaxSize="18.00" />
+	    			<Mesh ID="1" Proba="0.5" MinSize="14.00" MaxSize="18.00" />
+	    		</Level>
+	    		<Level Depth="9" Count="1012">
+	    			<Mesh ID="0" Proba="0.5" MinSize="7.00" MaxSize="9.00" />
+	    			<Mesh ID="1" Proba="0.5" MinSize="7.00" MaxSize="9.00" />
+	    		</Level>
+	    		<Level Depth="10" Count="1350">
+	    			<Mesh ID="0" Proba="0.5" MinSize="3.00" MaxSize="5.00" />
+	    			<Mesh ID="1" Proba="0.5" MinSize="3.00" MaxSize="5.00" />
+	    		</Level>
+	    		<Level Depth="11" Count="1350">
+	    			<Mesh ID="2" Proba="0.5" MinSize="1.50" MaxSize="2.50" />
+	    			<Mesh ID="3" Proba="0.5" MinSize="1.50" MaxSize="2.50" />
+	    		</Level>
+	    		<Level Depth="12" Count="945">
+	    			<Mesh ID="2" Proba="0.5" MinSize="1.00" MaxSize="1.25" />
+	    			<Mesh ID="3" Proba="0.5" MinSize="1.00" MaxSize="1.25" />
+	    		</Level>
+	    		<Level Depth="13" Count="405">
+	    			<Mesh ID="2" Proba="0.5" MinSize="0.50" MaxSize="0.70" />
+	    			<Mesh ID="3" Proba="0.5" MinSize="0.50" MaxSize="0.70" />
+	    		</Level>
+	    		<Level Depth="14" Count="189">
+	    			<Mesh ID="4" Proba="0.5" MinSize="0.25" MaxSize="0.35" />
+	    			<Mesh ID="5" Proba="0.5" MinSize="0.25" MaxSize="0.35" />
+	    		</Level>
+	    		<Level Depth="15" Count="216">
+	    			<Mesh ID="4" Proba="0.5" MinSize="0.12" MaxSize="0.18" />
+	    			<Mesh ID="5" Proba="0.5" MinSize="0.12" MaxSize="0.18" />
+	    		</Level>
+	    		<Level Depth="16" Count="324">
+	    			<Mesh ID="4" Proba="0.5" MinSize="0.08" MaxSize="0.10" />
+	    			<Mesh ID="5" Proba="0.5" MinSize="0.08" MaxSize="0.10" />
+	    		</Level>
+	    		<Level Depth="18" Count="0">
+	    		</Level>
+	    		<Dust Height="7.18" Density="0.6855" Pockets="0.61" PocketSize="40.0" />
+	    		<Debris Level="18" Count="50" />
+	    	</AsteroidField>
 	    </Ring>
 	</CPlanetComponent>
 	<CClientPlanetComponent>
 	    <Atmosphere State="true" >
-	        <Thickness Value="600.0" />
+	        <Thickness Value="800.0" />
 	        <BetaR Red="0.02" Green="0.003" Blue="0.001" />
 	        <HR Value="80.0" />
-	        <BetaMSca Red="0.0" Green="0.0" Blue="0.0" />
-	        <BetaMEx Red="0.0" Green="0.0" Blue="0.0" />
-	        <HM Value="8" />
+	        <BetaMSca Red="0.01" Green="0.035" Blue="0.005" />
+	        <HM Value="15" />
 	        <G Value="0.75" />
+			<Fog State="true">
+				<Density Value="2.5" />
+				<ScaleHeight Value="13" />
+				<G Value="0.78" />
+				<Albedo Value="0.95" />
+				<Tint Red="0.492" Green="0.162" Blue="0.143" />
+				<Intensity Value="1.0" />
+			</Fog>
 	    </Atmosphere>
 
 		<Cloud LayerID="0" State="true" Transparent="true" >
@@ -279,7 +310,7 @@
 			<DustProbaOffset>2.0</DustProbaOffset>
 			<DustProbaScale>1.0</DustProbaScale>
 			<DustColor X="0.5" Y="0.1" Z="0.05" W="1" />
-			<DustAlpha>2.0</DustAlpha>
+			<DustAlpha>1.0</DustAlpha>
 			<DustAmbient>0.2</DustAmbient>
 			<DustOctaves>6</DustOctaves>
 			<DustLacunarity>2.0</DustLacunarity>
@@ -304,7 +335,7 @@
 			<DustProbaOffset>0.75</DustProbaOffset>
 			<DustProbaScale>3.0</DustProbaScale>
 			<DustColor X="0.6" Y="0.2" Z="0.1" W="1" />
-			<DustAlpha>5.0</DustAlpha>
+			<DustAlpha>2.5</DustAlpha>
 			<DustAmbient>0.2</DustAmbient>
 			<DustOctaves>6</DustOctaves>
 			<DustLacunarity>2.0</DustLacunarity>
@@ -329,7 +360,7 @@
 			<DustProbaOffset>0.5</DustProbaOffset>
 			<DustProbaScale>1.0</DustProbaScale>
 			<DustColor X="0.7" Y="0.4" Z="0.2" W="1" />
-			<DustAlpha>2.0</DustAlpha>
+			<DustAlpha>1.0</DustAlpha>
 			<DustAmbient>0.1</DustAmbient>
 			<DustOctaves>6</DustOctaves>
 			<DustLacunarity>2.0</DustLacunarity>
@@ -353,85 +384,104 @@
 				<Wind>10.0</Wind>
 			</Sound>
 		</Sounds>
-	    <Ring State="true" >
-	        <Seed Value="1236" />
-			<MaxDepth Value="17" />
-	        <Radius Min="80000" Max="90000" />
-	        <Thickness Value="20.0" />
-	        <BaseColor>
-	            <Color R="70" G="56" B="50" Proba="100"/>
-	            <Color R="255" G="230" B="210" Proba="60"/>
-	            <Color R="180" G="168" B="150" Proba="40"/>
-	            <Color R="104" G="100" B="100" Proba="40"/>
-	        </BaseColor>
-		    <Fade Factor="0.0015" />
-			<Noise Factor="4.0" />
-	        <DiffuseColor Red="1.0" Green="1.0" Blue="1.0" />
-	        <AmbientColor Red="0.16" Green="0.16" Blue="0.16" />
-			<Map>
-				<Width>1024</Width>
-				<Height>64</Height>
-				<ColorRange>1</ColorRange>
-				<ContrastRange X="0.95" Y="0.95" />
-				<NoiseAmp>0.1</NoiseAmp>
-			</Map>
-	        <AsteroidField ImpostorFactor="2.0" >
-				<Cache>
-					<Mode>Time</Mode>
-					<Time>10.0</Time>
-				</Cache>
-	            <Meshes>
-	                <Mesh ID="0" Name="Celestial/Asteroids/BigA01/SM_BigA01" CollName="" CollFile="$Dev/Celestial/Asteroids/BigA01/e4fc0bb4.insm" />
-	                <Mesh ID="1" Name="Celestial/Asteroids/BigA02/SM_BigA02" CollName="" CollFile="$Dev/Celestial/Asteroids/BigA02/a03fe774.insm" />
-	                <Mesh ID="2" Name="Celestial/Asteroids/MedA01/SM_MedA01" CollName="" CollFile="$Dev/Celestial/Asteroids/MedA01/aba3af76.insm" />
-	                <Mesh ID="3" Name="Celestial/Asteroids/MedA02/SM_MedA02" CollName="" CollFile="$Dev/Celestial/Asteroids/MedA02/342737d7.insm" />
-	                <Mesh ID="4" Name="Celestial/Asteroids/SmallA01/SM_SmallA01" CollName="" CollFile="$Dev/Celestial/Asteroids/SmallA01/57a625d0.insm" />
-	                <Mesh ID="5" Name="Celestial/Asteroids/SmallA02/SM_SmallA02" CollName="" CollFile="$Dev/Celestial/Asteroids/SmallA02/e1bea016.insm" />
-	            </Meshes>
-
-	            <Level Depth="7" Count="2500" >
-	                <Mesh ID="0" Proba="0.5" MinSize="14.0" MaxSize="18.0" />
-	                <Mesh ID="1" Proba="0.5" MinSize="14.0" MaxSize="18.0" />
-	            </Level>
-	            <Level Depth="8" Count="1500" >
-	                <Mesh ID="0" Proba="0.5" MinSize="7.0" MaxSize="9.0" />
-	                <Mesh ID="1" Proba="0.5" MinSize="7.0" MaxSize="9.0" />
-	            </Level>
-	            <Level Depth="9" Count="1000" >
-	                <Mesh ID="0" Proba="0.5" MinSize="3.0" MaxSize="5.0" />
-	                <Mesh ID="1" Proba="0.5" MinSize="3.0" MaxSize="5.0" />
-	            </Level>
-	            <Level Depth="10" Count="500" >
-	                <Mesh ID="2" Proba="0.5" MinSize="1.5" MaxSize="2.5" />
-	                <Mesh ID="3" Proba="0.5" MinSize="1.5" MaxSize="2.5" />
-	            </Level>
-	            <Level Depth="11" Count="175" >
-	                <Mesh ID="2" Proba="0.5" MinSize="1.0" MaxSize="1.25" />
-	                <Mesh ID="3" Proba="0.5" MinSize="1.0" MaxSize="1.25" />
-	            </Level>
-	            <Level Depth="12" Count="37" >
-	                <Mesh ID="2" Proba="0.5" MinSize="0.5" MaxSize="0.7" />
-	                <Mesh ID="3" Proba="0.5" MinSize="0.5" MaxSize="0.7" />
-	            </Level>
-	            <Level Depth="13" Count="8" >
-	                <Mesh ID="4" Proba="0.5" MinSize="0.25" MaxSize="0.35" />
-	                <Mesh ID="5" Proba="0.5" MinSize="0.25" MaxSize="0.35" />
-	            </Level>
-	            <Level Depth="14" Count="5" >
-	                <Mesh ID="4" Proba="0.5" MinSize="0.12" MaxSize="0.18" />
-	                <Mesh ID="5" Proba="0.5" MinSize="0.12" MaxSize="0.18" />
-	            </Level>
-	            <Level Depth="15" Count="3" >
-	                <Mesh ID="4" Proba="0.5" MinSize="0.08" MaxSize="0.1" />
-	                <Mesh ID="5" Proba="0.5" MinSize="0.08" MaxSize="0.1" />
-	            </Level>
-
-	            <Level Depth="17" Count="0" >
-	            </Level>
-
-		        <Dust Intensity="3000" NearFadeFactor="0.05" MinLevel="6" MaxLevel="11" BaseSize="6.0" />
-				<Debris Level="17" Count="50" />
-	        </AsteroidField>
+	    <Ring State="true">
+	    	<Seed Value="346546" />
+	    	<MaxDepth Value="18" />
+	    	<Radius Min="80000.0" Max="90000.0" />
+	    	<Thickness Value="5.13" />
+	    	<BaseColor>
+	    		<Color R="141" G="128" B="124" Proba="100"/>
+	    		<Color R="215" G="205" B="202" Proba="70"/>
+	    		<Color R="191" G="176" B="173" Proba="33"/>
+	    		<Color R="163" G="150" B="162" Proba="40"/>
+	    	</BaseColor>
+	    	<Fade Factor="0.0015" />
+	    	<Noise Factor="4.00" />
+	    	<DiffuseColor Red="0.980" Green="0.960" Blue="0.930" />
+	    	<AmbientColor Red="0.0326" Green="0.0301" Blue="0.0301" />
+	    	<Albedo Value="0.12" />
+	    	<Map>
+	    		<Width>1024</Width>
+	    		<Height>64</Height>
+	    		<ColorRange>3</ColorRange>
+	    		<ContrastRange X="0.480" Y="0.509" />
+	    		<NoiseAmp>0.170</NoiseAmp>
+	    		<BandWarp Texels="0.50" />
+	    		<Ringlets Spread="0.50" />
+	    		<BandBrightness Spread="0.50" FineSpread="0.35" />
+	    	</Map>
+	    	<AsteroidField ImpostorFactor="2.50">
+	    		<Cache>
+	    			<Mode>Time</Mode>
+	    			<Time>10.0</Time>
+	    		</Cache>
+	    		<Meshes>
+	    			<Mesh ID="0" Name="Celestial/Asteroids/BigA01/SM_BigA01" CollName="" CollFile="$Dev/Celestial/Asteroids/BigA01/e4fc0bb4.insm">
+	    				<LOD Level="1" Name="Celestial/Asteroids/BigA01/SM_BigA01_LOD1" />
+	    				<LOD Level="2" Name="Celestial/Asteroids/BigA01/SM_BigA01_LOD2" />
+	    			</Mesh>
+	    			<Mesh ID="1" Name="Celestial/Asteroids/BigA02/SM_BigA02" CollName="" CollFile="$Dev/Celestial/Asteroids/BigA02/a03fe774.insm">
+	    				<LOD Level="1" Name="Celestial/Asteroids/BigA02/SM_BigA02_LOD1" />
+	    				<LOD Level="2" Name="Celestial/Asteroids/BigA02/SM_BigA02_LOD2" />
+	    			</Mesh>
+	    			<Mesh ID="2" Name="Celestial/Asteroids/MedA01/SM_MedA01" CollName="" CollFile="$Dev/Celestial/Asteroids/MedA01/aba3af76.insm">
+	    				<LOD Level="1" Name="Celestial/Asteroids/MedA01/SM_MedA01_LOD1" />
+	    				<LOD Level="2" Name="Celestial/Asteroids/MedA01/SM_MedA01_LOD2" />
+	    			</Mesh>
+	    			<Mesh ID="3" Name="Celestial/Asteroids/MedA02/SM_MedA02" CollName="" CollFile="$Dev/Celestial/Asteroids/MedA02/342737d7.insm">
+	    				<LOD Level="1" Name="Celestial/Asteroids/MedA02/SM_MedA02_LOD1" />
+	    				<LOD Level="2" Name="Celestial/Asteroids/MedA02/SM_MedA02_LOD2" />
+	    			</Mesh>
+	    			<Mesh ID="4" Name="Celestial/Asteroids/SmallA01/SM_SmallA01" CollName="" CollFile="$Dev/Celestial/Asteroids/SmallA01/57a625d0.insm">
+	    				<LOD Level="1" Name="Celestial/Asteroids/SmallA01/SM_SmallA01_LOD1" />
+	    				<LOD Level="2" Name="Celestial/Asteroids/SmallA01/SM_SmallA01_LOD2" />
+	    			</Mesh>
+	    			<Mesh ID="5" Name="Celestial/Asteroids/SmallA02/SM_SmallA02" CollName="" CollFile="$Dev/Celestial/Asteroids/SmallA02/e1bea016.insm">
+	    				<LOD Level="1" Name="Celestial/Asteroids/SmallA02/SM_SmallA02_LOD1" />
+	    				<LOD Level="2" Name="Celestial/Asteroids/SmallA02/SM_SmallA02_LOD2" />
+	    			</Mesh>
+	    		</Meshes>
+	    		<Level Depth="8" Count="844">
+	    			<Mesh ID="0" Proba="0.5" MinSize="14.00" MaxSize="18.00" />
+	    			<Mesh ID="1" Proba="0.5" MinSize="14.00" MaxSize="18.00" />
+	    		</Level>
+	    		<Level Depth="9" Count="1012">
+	    			<Mesh ID="0" Proba="0.5" MinSize="7.00" MaxSize="9.00" />
+	    			<Mesh ID="1" Proba="0.5" MinSize="7.00" MaxSize="9.00" />
+	    		</Level>
+	    		<Level Depth="10" Count="1350">
+	    			<Mesh ID="0" Proba="0.5" MinSize="3.00" MaxSize="5.00" />
+	    			<Mesh ID="1" Proba="0.5" MinSize="3.00" MaxSize="5.00" />
+	    		</Level>
+	    		<Level Depth="11" Count="1350">
+	    			<Mesh ID="2" Proba="0.5" MinSize="1.50" MaxSize="2.50" />
+	    			<Mesh ID="3" Proba="0.5" MinSize="1.50" MaxSize="2.50" />
+	    		</Level>
+	    		<Level Depth="12" Count="945">
+	    			<Mesh ID="2" Proba="0.5" MinSize="1.00" MaxSize="1.25" />
+	    			<Mesh ID="3" Proba="0.5" MinSize="1.00" MaxSize="1.25" />
+	    		</Level>
+	    		<Level Depth="13" Count="405">
+	    			<Mesh ID="2" Proba="0.5" MinSize="0.50" MaxSize="0.70" />
+	    			<Mesh ID="3" Proba="0.5" MinSize="0.50" MaxSize="0.70" />
+	    		</Level>
+	    		<Level Depth="14" Count="189">
+	    			<Mesh ID="4" Proba="0.5" MinSize="0.25" MaxSize="0.35" />
+	    			<Mesh ID="5" Proba="0.5" MinSize="0.25" MaxSize="0.35" />
+	    		</Level>
+	    		<Level Depth="15" Count="216">
+	    			<Mesh ID="4" Proba="0.5" MinSize="0.12" MaxSize="0.18" />
+	    			<Mesh ID="5" Proba="0.5" MinSize="0.12" MaxSize="0.18" />
+	    		</Level>
+	    		<Level Depth="16" Count="324">
+	    			<Mesh ID="4" Proba="0.5" MinSize="0.08" MaxSize="0.10" />
+	    			<Mesh ID="5" Proba="0.5" MinSize="0.08" MaxSize="0.10" />
+	    		</Level>
+	    		<Level Depth="18" Count="0">
+	    		</Level>
+	    		<Dust Height="7.18" Density="0.6855" Pockets="0.61" PocketSize="40.0" />
+	    		<Debris Level="18" Count="50" />
+	    	</AsteroidField>
 	    </Ring>
 	</CClientPlanetComponent>
 </ActorConfig>

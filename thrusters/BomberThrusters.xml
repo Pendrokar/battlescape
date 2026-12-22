@@ -4,7 +4,7 @@
 
     <Group ID="0" DeltaIntensity="5.0" AngAccFactor="1.0" >
 		<Range>2.5</Range>
-        <Light Intensity="400000.0" Offset="0.00120" >
+        <Light Intensity="400000.0" SourceRadius="0.00064" Offset="0.00120" >
             <Color X="0.05" Y="0.3" Z="1.0" />
             <FadingSize Min="0.1" Max="0.2" />
         </Light>
@@ -13,7 +13,7 @@
 
     <Group ID="1" DeltaIntensity="5.0" AngAccFactor="1.0" >
 		<Range>1.5</Range>
-        <Light Intensity="400000.0" Offset="0.0008" >
+        <Light Intensity="400000.0" SourceRadius="0.00064" Offset="0.0008" >
             <Color X="0.05" Y="0.3" Z="1.0" />
             <FadingSize Min="0.1" Max="0.2" />
         </Light>
@@ -21,7 +21,7 @@
     </Group>
     <Group ID="2" DeltaIntensity="5.0" AngAccFactor="1.0" >
 		<Range>1.0</Range>
-        <Light Intensity="75000.0" Offset="0.00100" >
+        <Light Intensity="75000.0" SourceRadius="0.00028" Offset="0.00100" >
             <Color X="0.77" Y="0.91" Z="1" />
             <FadingSize Min="0.1" Max="0.2" />
         </Light>

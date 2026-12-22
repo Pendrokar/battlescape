@@ -25,8 +25,101 @@
 	</CClientActorComponent>
 	<CBodyComponent>
 	</CBodyComponent>
+	<CServerPlanetComponent>
+		<Theme>arid</Theme>
+		<StationOrbit AltMin="250.0" AltMax="1000.0" />
+		<LandBaseSites>
+			<!-- Written by PlanetGen/Scripts/ConvertBattlescapesSpots.py from the hand-placed ground spots: a site's Fit lists every landbase of the spot's size class or smaller. Headings by PlanetGen/Scripts/FillLandBaseSiteHeadings.py: each base turned to its flattest pads (degrees clockwise from north of the base's +Y). -->
+			<Site Name="Large 1">
+				<Position X="-0.095981" Y="0.319476" Z="-0.942721" />
+				<Fit Class="SFC_LandBase_Large2" Heading="297.0" />
+				<Fit Class="SFC_LandBase_Large1" Heading="26.0" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="39.0" />
+				<Fit Class="SFC_LandBase_Medium2" Heading="326.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="132.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="230.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="359.0" />
+			</Site>
+			<Site Name="Medium 1">
+				<Position X="-0.879239" Y="0.401554" Z="-0.256306" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="154.0" />
+				<Fit Class="SFC_LandBase_Medium2" Heading="334.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="59.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="47.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="280.0" />
+			</Site>
+			<Site Name="Medium 2">
+				<Position X="-0.439456" Y="0.865929" Z="-0.238841" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="199.0" />
+				<Fit Class="SFC_LandBase_Medium2" Heading="196.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="151.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="246.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="340.0" />
+			</Site>
+			<Site Name="Large 2">
+				<Position X="-0.913407" Y="0.309103" Z="-0.264847" />
+				<Fit Class="SFC_LandBase_Large2" Heading="49.0" />
+				<Fit Class="SFC_LandBase_Large1" Heading="298.0" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="95.0" />
+				<Fit Class="SFC_LandBase_Medium2" Heading="37.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="33.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="4.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="9.0" />
+			</Site>
+			<Site Name="Large 3">
+				<Position X="-0.615124" Y="-0.606419" Z="-0.503864" />
+				<Fit Class="SFC_LandBase_Large2" Heading="148.0" />
+				<Fit Class="SFC_LandBase_Large1" Heading="18.0" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="261.0" />
+				<Fit Class="SFC_LandBase_Medium2" Heading="114.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="262.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="202.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="135.0" />
+			</Site>
+			<Site Name="Small 1">
+				<Position X="-0.773386" Y="-0.312253" Z="0.551699" />
+				<Fit Class="SFC_LandBase_Small2" Heading="210.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="224.0" />
+			</Site>
+			<Site Name="Medium 3">
+				<Position X="0.404781" Y="-0.757780" Z="0.511783" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="38.0" />
+				<Fit Class="SFC_LandBase_Medium2" Heading="174.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="44.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="287.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="231.0" />
+			</Site>
+			<Site Name="Medium 4">
+				<Position X="-0.336711" Y="-0.932443" Z="0.131058" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="120.0" />
+				<Fit Class="SFC_LandBase_Medium2" Heading="283.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="193.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="96.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="72.0" />
+			</Site>
+			<Site Name="Medium 5">
+				<Position X="-0.721321" Y="-0.665364" Z="-0.192317" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="327.0" />
+				<Fit Class="SFC_LandBase_Medium2" Heading="48.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="45.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="175.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="122.0" />
+			</Site>
+			<Site Name="Large 4">
+				<Position X="-0.570220" Y="-0.692021" Z="0.442669" />
+				<Fit Class="SFC_LandBase_Large2" Heading="273.0" />
+				<Fit Class="SFC_LandBase_Large1" Heading="160.0" />
+				<Fit Class="SFC_LandBase_Medium3" Heading="313.0" />
+				<Fit Class="SFC_LandBase_Medium2" Heading="44.0" />
+				<Fit Class="SFC_LandBase_Medium1" Heading="347.0" />
+				<Fit Class="SFC_LandBase_Small2" Heading="171.0" />
+				<Fit Class="SFC_LandBase_Small1" Heading="310.0" />
+			</Site>
+		</LandBaseSites>
+	</CServerPlanetComponent>
 	<CPlanetComponent>
-		<Type>Martian</Type>
+		<Type>Terrestrial</Type>
+		<IsAuthored>true</IsAuthored>
 		<Radius>5000.0</Radius>
 		<RotationSpeed Value="0.0" />
         <GravityMass>4.0e21</GravityMass>
@@ -35,9 +128,240 @@
 	        <SeaLevel Value="0.0" />
 	        <Slope Power="0.8" />
 	        <Fractal Altitude="0.1" Slope="0.7" />
+			<Elevation Min="0.0" Max="12.0" Output="Result">
+			    <Node ID="VarParamVector0" Type="VarParamVector" Name="planetPosWorld"/>
+			    <Node ID="Multifractal1" Type="Multifractal" Octaves="8" SOffset="0.699999988" Lacunarity="2" HFactor="0.100000001">
+			        <Node Type="Multiply" Slot="XYZ">
+			            <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			            <Input Slot="B" LinkType="Vec3" Value="17, 18, 16, 17"/>
+			        </Node>
+			    </Node>
+			    <Node ID="Multifractal2" Type="Multifractal" Octaves="14" SOffset="0.699999988" Lacunarity="2" HFactor="0.100000001">
+			        <Node Type="Multiply" Slot="XYZ">
+			            <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			            <Input Slot="B" LinkType="Vec3" Value="1.5, 1.29999995, 1.20000005, 1.39999998"/>
+			        </Node>
+			    </Node>
+			    <Node ID="RidgedMultifractal3" Type="RidgedMultifractal" Octaves="10" SOffset="0.899999976" Lacunarity="2" Gain="1.89999998" FreqScale="0.5" Power="2">
+			        <Node Type="Multiply" Slot="XYZ">
+			            <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			            <Input Slot="B" LinkType="Vec3" Value="64000, 64000, 64000, 64000"/>
+			        </Node>
+			    </Node>
+			    <Node ID="CellNoise4" Type="CellNoise">
+			        <Node Type="Add" Slot="XYZ">
+			            <Node Type="Multiply" Slot="A" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			                <Input Slot="B" LinkType="Vec3" Value="35176.1797, 35176.1797, 35176.1797, 35176.1797"/>
+			            </Node>
+			            <Node Type="Multiply" Slot="B" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="RidgedMultifractal3"/>
+			                <Input Slot="B" LinkType="Vec3" Value="0.100000001"/>
+			            </Node>
+			        </Node>
+			    </Node>
+			    <Node ID="RidgedMultifractal5" Type="RidgedMultifractal" Octaves="8" SOffset="0.899999976" Lacunarity="2" Gain="1.89999998" FreqScale="0.5" Power="2">
+			        <Node Type="Multiply" Slot="XYZ">
+			            <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			            <Input Slot="B" LinkType="Vec3" Value="218, 322.399994, 293.910004, 300"/>
+			        </Node>
+			    </Node>
+			    <Node ID="Multiply6" Type="Multiply">
+			        <Input Slot="A" LinkType="Float" Ref="RidgedMultifractal5"/>
+			        <Input Slot="B" LinkType="Float" Value="0.449999988"/>
+			    </Node>
+			    <Node ID="Multiply7" Type="Multiply">
+			        <Input Slot="A" LinkType="Float" Ref="CellNoise4"/>
+			        <Node Type="Clamp01" Slot="B" LinkType="Float">
+			            <Node Type="Multiply" Slot="A" LinkType="Float">
+			                <Node Type="Pow" Slot="A" LinkType="Float">
+			                    <Input Slot="A" LinkType="Float" Ref="Multiply6"/>
+			                    <Input Slot="B" LinkType="Float" Value="16"/>
+			                </Node>
+			                <Input Slot="B" LinkType="Float" Value="2000"/>
+			            </Node>
+			        </Node>
+			    </Node>
+			    <Node ID="RidgedFbm8" Type="RidgedFbm" Octaves="16" Weight="0.5" Frequency="2" Power="4">
+			        <Node Type="Multiply" Slot="XYZ">
+			            <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			            <Input Slot="B" LinkType="Vec3" Value="1250, 1250, 1250, 1250"/>
+			        </Node>
+			    </Node>
+			    <Node ID="Multiply9" Type="Multiply">
+			        <Input Slot="A" LinkType="Float" Ref="RidgedFbm8"/>
+			        <Input Slot="B" LinkType="Float" Value="0.150000006"/>
+			    </Node>
+			    <Node ID="RidgedMultifractal10" Type="RidgedMultifractal" Octaves="10" SOffset="0.899999976" Lacunarity="2" Gain="1.89999998" FreqScale="0.5" Power="2">
+			        <Node Type="Multiply" Slot="XYZ">
+			            <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			            <Input Slot="B" LinkType="Vec3" Value="300, 300, 300, 300"/>
+			        </Node>
+			    </Node>
+			    <Node ID="CraterNoise11" Type="CraterNoise" Density="0.899999976" Params="-0.5, 0.800000012, 3, 0.5">
+			        <Node Type="Add" Slot="XYZ">
+			            <Node Type="Multiply" Slot="A" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			                <Input Slot="B" LinkType="Vec3" Value="2000, 2000, 2000, 2000"/>
+			            </Node>
+			            <Node Type="Multiply" Slot="B" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="RidgedMultifractal10"/>
+			                <Input Slot="B" LinkType="Vec3" Value="0.5"/>
+			            </Node>
+			        </Node>
+			    </Node>
+			    <Node ID="CraterNoise12" Type="CraterNoise" Density="0.930000007" Params="-0.5, 0.800000012, 3, 0.5">
+			        <Node Type="Add" Slot="XYZ">
+			            <Node Type="Multiply" Slot="A" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			                <Input Slot="B" LinkType="Vec3" Value="700, 700, 700, 700"/>
+			            </Node>
+			            <Node Type="Multiply" Slot="B" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="RidgedMultifractal10"/>
+			                <Input Slot="B" LinkType="Vec3" Value="0.25"/>
+			            </Node>
+			        </Node>
+			    </Node>
+			    <Node ID="CraterNoise13" Type="CraterNoise" Density="0.949999988" Params="-0.5, 0.800000012, 3, 0.5">
+			        <Node Type="Add" Slot="XYZ">
+			            <Node Type="Multiply" Slot="A" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			                <Input Slot="B" LinkType="Vec3" Value="200, 200, 200, 200"/>
+			            </Node>
+			            <Node Type="Multiply" Slot="B" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="RidgedMultifractal10"/>
+			                <Input Slot="B" LinkType="Vec3" Value="0.25"/>
+			            </Node>
+			        </Node>
+			    </Node>
+			    <Node ID="RidgedMultifractal14" Type="RidgedMultifractal" Octaves="10" SOffset="0.899999976" Lacunarity="2" Gain="1.89999998" FreqScale="0.5" Power="2">
+			        <Node Type="Multiply" Slot="XYZ">
+			            <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			            <Input Slot="B" LinkType="Vec3" Value="40, 40, 40, 40"/>
+			        </Node>
+			    </Node>
+			    <Node ID="CraterNoise15" Type="CraterNoise" Density="0.970000029" Params="-0.5, 0.800000012, 3, 0.5">
+			        <Node Type="Add" Slot="XYZ">
+			            <Node Type="Multiply" Slot="A" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			                <Input Slot="B" LinkType="Vec3" Value="50, 50, 50, 50"/>
+			            </Node>
+			            <Node Type="Multiply" Slot="B" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="RidgedMultifractal14"/>
+			                <Input Slot="B" LinkType="Vec3" Value="0.200000003"/>
+			            </Node>
+			        </Node>
+			    </Node>
+			    <Node ID="Multiply16" Type="Multiply">
+			        <Input Slot="A" LinkType="Float" Ref="CraterNoise15"/>
+			        <Input Slot="B" LinkType="Float" Value="0.125"/>
+			    </Node>
+			    <Node ID="CraterNoise17" Type="CraterNoise" Density="0.99000001" Params="-0.5, 0.800000012, 3, 0.5">
+			        <Node Type="Add" Slot="XYZ">
+			            <Node Type="Multiply" Slot="A" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			                <Input Slot="B" LinkType="Vec3" Value="6, 6, 6, 6"/>
+			            </Node>
+			            <Node Type="Multiply" Slot="B" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="RidgedMultifractal14"/>
+			                <Input Slot="B" LinkType="Vec3" Value="0.100000001"/>
+			            </Node>
+			        </Node>
+			    </Node>
+			    <Node ID="Multifractal18" Type="Multifractal" Octaves="16" SOffset="0.699999988" Lacunarity="2" HFactor="0.25">
+			        <Node Type="Multiply" Slot="XYZ">
+			            <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			            <Input Slot="B" LinkType="Vec3" Value="10, 15, 12, 13"/>
+			        </Node>
+			    </Node>
+			    <Node ID="CraterNoise19" Type="CraterNoise" Density="0.800000012" Params="-0.5, 0.800000012, 3, 0.5">
+			        <Node Type="Add" Slot="XYZ">
+			            <Node Type="Multiply" Slot="A" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			                <Input Slot="B" LinkType="Vec3" Value="3.0999999, 2.70000005, 2.9000001, 3"/>
+			            </Node>
+			            <Node Type="Multiply" Slot="B" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="Multifractal18"/>
+			                <Input Slot="B" LinkType="Vec3" Value="0.5"/>
+			            </Node>
+			        </Node>
+			    </Node>
+			    <Node ID="CraterNoise20" Type="CraterNoise" Density="0" Params="-0.5, 0.800000012, 3, 0.5">
+			        <Node Type="Add" Slot="XYZ">
+			            <Node Type="Multiply" Slot="A" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			                <Input Slot="B" LinkType="Vec3" Value="2.0999999, 1.70000005, 1.89999998, 2"/>
+			            </Node>
+			            <Node Type="Multiply" Slot="B" LinkType="Vec3">
+			                <Input Slot="A" LinkType="Vec3" Ref="Multifractal18"/>
+			                <Input Slot="B" LinkType="Vec3" Value="0.100000001"/>
+			            </Node>
+			        </Node>
+			    </Node>
+			    <Node ID="Add21" Type="Add">
+			        <Node Type="Multiply" Slot="A" LinkType="Float">
+			            <Input Slot="A" LinkType="Float" Ref="CraterNoise17"/>
+			            <Input Slot="B" LinkType="Float" Value="0.449999988"/>
+			        </Node>
+			        <Node Type="Add" Slot="B" LinkType="Float">
+			            <Node Type="Multiply" Slot="A" LinkType="Float">
+			                <Input Slot="A" LinkType="Float" Ref="CraterNoise19"/>
+			                <Input Slot="B" LinkType="Float" Value="0.25"/>
+			            </Node>
+			            <Node Type="Multiply" Slot="B" LinkType="Float">
+			                <Input Slot="A" LinkType="Float" Ref="CraterNoise20"/>
+			                <Input Slot="B" LinkType="Float" Value="0.5"/>
+			            </Node>
+			        </Node>
+			    </Node>
+			    <Node ID="Add22" Type="Add">
+			        <Node Type="Multiply" Slot="A" LinkType="Float">
+			            <Input Slot="A" LinkType="Float" Ref="CraterNoise11"/>
+			            <Input Slot="B" LinkType="Float" Value="0.0199999996"/>
+			        </Node>
+			        <Node Type="Add" Slot="B" LinkType="Float">
+			            <Node Type="Multiply" Slot="A" LinkType="Float">
+			                <Input Slot="A" LinkType="Float" Ref="CraterNoise12"/>
+			                <Input Slot="B" LinkType="Float" Value="0.0350000001"/>
+			            </Node>
+			            <Node Type="Add" Slot="B" LinkType="Float">
+			                <Node Type="Multiply" Slot="A" LinkType="Float">
+			                    <Input Slot="A" LinkType="Float" Ref="CraterNoise13"/>
+			                    <Input Slot="B" LinkType="Float" Value="0.075000003"/>
+			                </Node>
+			                <Node Type="Add" Slot="B" LinkType="Float">
+			                    <Input Slot="A" LinkType="Float" Ref="Multiply16"/>
+			                    <Input Slot="B" LinkType="Float" Ref="Add21"/>
+			                </Node>
+			            </Node>
+			        </Node>
+			    </Node>
+			    <Node ID="Result" Type="Add">
+			        <Node Type="Multiply" Slot="A" LinkType="Float">
+			            <Input Slot="A" LinkType="Float" Ref="Multifractal1"/>
+			            <Input Slot="B" LinkType="Float" Value="0.100000001"/>
+			        </Node>
+			        <Node Type="Add" Slot="B" LinkType="Float">
+			            <Node Type="Multiply" Slot="A" LinkType="Float">
+			                <Input Slot="A" LinkType="Float" Ref="Multifractal2"/>
+			                <Input Slot="B" LinkType="Float" Value="0.100000001"/>
+			            </Node>
+			            <Node Type="Add" Slot="B" LinkType="Float">
+			                <Node Type="Multiply" Slot="A" LinkType="Float">
+			                    <Input Slot="A" LinkType="Float" Ref="Multiply7"/>
+			                    <Input Slot="B" LinkType="Float" Value="0.00749999983"/>
+			                </Node>
+			                <Node Type="Add" Slot="B" LinkType="Float">
+			                    <Input Slot="A" LinkType="Float" Ref="Multiply9"/>
+			                    <Input Slot="B" LinkType="Float" Ref="Add22"/>
+			                </Node>
+			            </Node>
+			        </Node>
+			    </Node>
+			</Elevation>
 	    </Ground>
 		<Atmosphere>
-			<Density>50.0</Density>
+			<Density>0.485376</Density>
 			<Decay>0.2</Decay>
 		</Atmosphere>
 	</CPlanetComponent>
@@ -50,12 +374,26 @@
 	        <BetaMEx Red="0.012" Green="0.006" Blue="0.003" />
 			<HM Value="8.0" />
 			<G Value="0.5" />
+
+			<Clouds2 State="true" Seed="1450234583" Bottom="4.22" Top="7.59" MaxLift="7.14">
+				<Weather Scale="259.3" Coverage="0.023" Bands="0.562" Resolution="2048" Thinning="1" Generator="Flow" Jets="1.606" Eddies="0.846" JetWaves="4" Fronts="0.981" Cells="1.247" Veils="0.766" Cyclones="0.906" TropicalStorms="0.291" Contrast="1.5" ContrastMass="0.2" ContrastBlur="1" ContrastTop="0.985" />
+				<Density Value="10" />
+				<Shape Footprint="60" Scale="18" HeightBand="1" Detail="2.5" Clustering="0.5" ClusterScale="150" Scallop="0.45" />
+				<Type Min="0.366" Max="0.866" />
+				<Albedo Value="0.983" />
+				<Wind Speed="200" Evolve="6" Cells="30" />
+			</Clouds2>
 	    </Atmosphere>
 	    <Ground State="true" >
-	        <Patch TexRes="512" />
+	        <!-- Mean terrain reflectance, LINEAR rgb, derived from the diffuse layers, their
+	             DiffuseColor tints, and the sky they reflect where roughness is low. Lifts the
+	             skylight via multiple scattering; does nothing at a single scattering order. -->
+	        <MeanAlbedo Red="0.096" Green="0.067" Blue="0.041" />
+	        <Patch TexRes="512" MaxLevel="18" />
 	        <SeaLevel Value="0.0" />
 	        <Slope Power="0.8" />
 	        <Fractal Altitude="0.1" Slope="0.7" />
+			<Elevation Min="0.0" Max="12.0" />
 	    </Ground>
 	    <Ocean State="false" />
 	    <Cloud State="false" />
@@ -63,7 +401,7 @@
 	        <Noise Value="DblEmu" />
 	        <Wireframe Value="0" />
 	        <Culling Value="Back" />
-	        <BlendedNoise Freq1="46.0" Freq2="23.0" Freq3="3000.0" Weight1="0.2" Weight2="0.8" Weight3="0" />
+	        <BlendedNoise Freq1="16.0" Freq2="32.0" Freq3="64.0" Weight1="0.2" Weight2="0.3" Weight3="0.5" />
 	    </Material>
 	    <Layers>
 	    	<Layer ID="0" DiffuseTexPack="Celestial/Planets/Textures/Martian/T_Planet_Mars_TexPackD:1" NormalTexPack="Celestial/Planets/Textures/Martian/T_Planet_Mars_TexPackN:1" RoughnessInAlpha="true" >
@@ -99,11 +437,11 @@
 	        	<Rule ID="0" ParentID="-1" Layer1="8" Layer2="8" AltMin="0.0" AltMax="1.0" SlopeMin="0" SlopeMax="1" />
 	    	    <Rule ID="1" ParentID="0" Layer1="1" Layer2="1" AltMin="0.0" AltMax="0.35" SlopeMin="0.76" SlopeMax="1.0" SlopeMinDelta="" SlopeMaxDelta="" AltMinDelta="0.0" AltMaxDelta="0.1" />
 	    	    <Rule ID="2" ParentID="0" Layer1="2" Layer2="2" AltMin="0.35" AltMax="0.55" SlopeMin="0.76" SlopeMax="1.0" SlopeMinDelta="" SlopeMaxDelta="" AltMinDelta="0.1" AltMaxDelta="0.05" />
-	    	    <Rule ID="3" ParentID="0" Layer1="5" Layer2="5" AltMin="0.55" AltMax="0.65" SlopeMin="0.76" SlopeMax="1.0" AltMinDelta="0.05" AltMaxDelta="0.1" />
-	    	    <Rule ID="4" ParentID="0" Layer1="0" Layer2="0" AltMin="0.65" AltMax="0.8" SlopeMin="0.76" SlopeMax="1.0" AltMinDelta="0.1" AltMaxDelta="0.1" />
+	    	    <Rule ID="3" ParentID="0" Layer1="5" Layer2="5" AltMin="0.55" AltMax="0.65" SlopeMin="0.76" SlopeMax="1.0" AltMinDelta="0.033" AltMaxDelta="0.066" />
+	    	    <Rule ID="4" ParentID="0" Layer1="0" Layer2="0" AltMin="0.65" AltMax="0.8" SlopeMin="0.76" SlopeMax="1.0" AltMinDelta="0.074" AltMaxDelta="0.074" />
 	    	    <Rule ID="5" ParentID="0" Layer1="8" Layer2="2" AltMin="0.8" AltMax="1.0" SlopeMin="0.76" SlopeMax="1.0" AltMinDelta="0.1" AltMaxDelta="0.0" />
 	         	<Rule ID="6" ParentID="0" Layer1="3" Layer2="3" AltMin="0.02" AltMax="1.0" SlopeMin="0.0" SlopeMax= "0.73" SlopeMinDelta="0" SlopeMaxDelta="0.06" AltMinDelta="0.1" AltMaxDelta="" />
-	    	    <Rule ID="7" ParentID="0" Layer1="4" Layer2="4" AltMin="0.02" AltMax="1.0" SlopeMin="0.0" SlopeMax="0.68" SlopeMinDelta="0" SlopeMaxDelta="0.06" AltMinDelta="0.05" AltMaxDelta="0.05" />
+	    	    <Rule ID="7" ParentID="0" Layer1="4" Layer2="4" AltMin="0.02" AltMax="1.0" SlopeMin="0.0" SlopeMax="0.68" SlopeMinDelta="0" SlopeMaxDelta="0.06" AltMinDelta="0.05" />
 				<Rule ID="8" ParentID="0" Layer1="7" Layer2="7" AltMin="0.0" AltMax="0.2" SlopeMin="0.0" SlopeMax="0.8" SlopeMinDelta="0." SlopeMaxDelta="0.04" AltMinDelta="" AltMaxDelta="0.15" />
 		    </Biome>
 	    </Rules>
@@ -143,7 +481,9 @@
 		</Sounds>
 		<Props>
 			<Layer ID="0">
-				<MeshName>Props/Planets/SmoothAlienRocks/Meshes/SM_Dunes_Rock_Big_00_LOD4</MeshName>
+				<MeshName>Props/Planets/SmoothAlienRocks/Meshes/SM_Dunes_Rock_Big_00_LOD3</MeshName>
+				<MeshName Level="1" LODSize="0.1">Props/Planets/SmoothAlienRocks/Meshes/SM_Dunes_Rock_Big_00_LOD4</MeshName>
+				<MeshName Level="2" LODSize="0.02" CrossQuads="true" />
 				<ScaleBase>4.0</ScaleBase>
 				<ScalePower>1.5</ScalePower>
 				<MaxScaleLevel>10</MaxScaleLevel>
@@ -154,7 +494,7 @@
 					<Lacunarity>2.0</Lacunarity>
 					<HFactor>1.0</HFactor>
 				</FractalNoise>
-				<MaxShadowDist>1.0</MaxShadowDist>
+				<ShadowCoverage>1.00</ShadowCoverage>
 				<AltRange X="0.0" Y="1.0" />
 				<SlopeRange X="0.0" Y="0.9" />
 				<NoiseRange X="0.0" Y="10.0" />
@@ -163,17 +503,19 @@
 				<RollRange X="0.0" Y="0.0" />
 				<DiffuseColor X="0.15" Y="0.3" Z="0.5" W="1.0" />
 				<SlopeAlign>0.9</SlopeAlign>
-				<Count Level="9" Amount="1" />
-				<Count Level="10" Amount="2" />
-				<Count Level="11" Amount="4" />
-				<Count Level="12" Amount="8" />
-				<Count Level="13" Amount="15" />
-				<Count Level="14" Amount="25" />
-				<Count Level="15" Amount="40" />
+				<Soundscape>alien</Soundscape>
+				<Count Level="9" Amount="2" />
+				<Count Level="10" Amount="7" />
+				<Count Level="11" Amount="15" />
+				<Count Level="12" Amount="30" />
+				<Count Level="13" Amount="45" />
+				<Count Level="14" Amount="100" />
+				<Collision>true</Collision>
 			</Layer>
 
 			<Layer ID="1">
 				<MeshName>Props/Planets/SmoothAlienRocks/Meshes/SM_Dunes_Rock_Big_01_LOD4</MeshName>
+				<MeshName Level="1" LODSize="0.02" CrossQuads="true" />
 				<ScaleBase>4.0</ScaleBase>
 				<ScalePower>1.5</ScalePower>
 				<MaxScaleLevel>10</MaxScaleLevel>
@@ -184,7 +526,7 @@
 					<Lacunarity>2.0</Lacunarity>
 					<HFactor>1.0</HFactor>
 				</FractalNoise>
-				<MaxShadowDist>1.0</MaxShadowDist>
+				<ShadowCoverage>1.00</ShadowCoverage>
 				<AltRange X="0.0" Y="1.0" />
 				<SlopeRange X="0.0" Y="0.9" />
 				<NoiseRange X="0.0" Y="10.0" />
@@ -193,18 +535,20 @@
 				<RollRange X="0.0" Y="0.0" />
 				<DiffuseColor X="0.15" Y="0.3" Z="0.5" W="1.0" />
 				<SlopeAlign>0.9</SlopeAlign>
-				<Count Level="9" Amount="1" />
-				<Count Level="10" Amount="2" />
-				<Count Level="11" Amount="4" />
-				<Count Level="12" Amount="8" />
-				<Count Level="13" Amount="15" />
-				<Count Level="14" Amount="25" />
-				<Count Level="15" Amount="40" />
-
+				<Soundscape>alien</Soundscape>
+				<Count Level="9" Amount="3" />
+				<Count Level="10" Amount="8" />
+				<Count Level="11" Amount="16" />
+				<Count Level="12" Amount="35" />
+				<Count Level="13" Amount="55" />
+				<Count Level="14" Amount="100" />
+				<Collision>true</Collision>
 			</Layer>
 
 			<Layer ID="2">
-				<MeshName>Props/Planets/SmoothAlienRocks/Meshes/SM_Dunes_Rock_Big_02_LOD4</MeshName>
+				<MeshName>Props/Planets/SmoothAlienRocks/Meshes/SM_Dunes_Rock_Big_02_LOD3</MeshName>
+				<MeshName Level="1" LODSize="0.1">Props/Planets/SmoothAlienRocks/Meshes/SM_Dunes_Rock_Big_02_LOD4</MeshName>
+				<MeshName Level="2" LODSize="0.02" CrossQuads="true" />
 				<ScaleBase>4.0</ScaleBase>
 				<ScalePower>1.5</ScalePower>
 				<MaxScaleLevel>10</MaxScaleLevel>
@@ -215,7 +559,7 @@
 					<Lacunarity>2.0</Lacunarity>
 					<HFactor>1.0</HFactor>
 				</FractalNoise>
-				<MaxShadowDist>1.0</MaxShadowDist>
+				<ShadowCoverage>1.00</ShadowCoverage>
 				<AltRange X="0.0" Y="1.0" />
 				<SlopeRange X="0.0" Y="0.9" />
 				<NoiseRange X="0.0" Y="10.0" />
@@ -224,17 +568,19 @@
 				<RollRange X="0.0" Y="0.0" />
 				<DiffuseColor X="0.15" Y="0.3" Z="0.5" W="1.0" />
 				<SlopeAlign>0.9</SlopeAlign>
-				<Count Level="9" Amount="1" />
-				<Count Level="10" Amount="2" />
-				<Count Level="11" Amount="4" />
-				<Count Level="12" Amount="8" />
-				<Count Level="13" Amount="15" />
-				<Count Level="14" Amount="25" />
-				<Count Level="15" Amount="40" />
+				<Soundscape>alien</Soundscape>
+				<Count Level="9" Amount="2" />
+				<Count Level="10" Amount="6" />
+				<Count Level="11" Amount="13" />
+				<Count Level="12" Amount="28" />
+				<Count Level="13" Amount="65" />
+				<Count Level="14" Amount="110" />
+				<Collision>true</Collision>
 			</Layer>
 
 			<Layer ID="3">
 				<MeshName>Props/Planets/Alien/Meshes/SM_Gastarias</MeshName>
+				<MeshName Level="1" LODSize="0.02" CrossQuads="true" />
 				<ScaleBase>40.0</ScaleBase>
 				<ScalePower>1.5</ScalePower>
 				<MaxScaleLevel>10</MaxScaleLevel>
@@ -245,7 +591,7 @@
 					<Lacunarity>2.0</Lacunarity>
 					<HFactor>1.0</HFactor>
 				</FractalNoise>
-				<MaxShadowDist>2.0</MaxShadowDist>
+				<ShadowCoverage>1.00</ShadowCoverage>
 				<AltRange X="0.0" Y="1.0" />
 				<SlopeRange X="0.8" Y="0.9" />
 				<NoiseRange X="0.0" Y="1.0" />
@@ -254,12 +600,14 @@
 				<RollRange X="0.0" Y="0.0" />
 				<DiffuseColor X="1.0" Y="1.0" Z="1.0" W="1.0" />
 				<SlopeAlign>1.0</SlopeAlign>
+				<Soundscape>alien</Soundscape>
 				<Count Level="10" Amount="1" />
+				<Collision>true</Collision>
 			</Layer>
 
 			<Layer ID="4">
 				<MeshName>Props/Planets/Alien/Meshes/SM_GastariasEgg</MeshName>
-<!-- 				<ScaleBase>15.0</ScaleBase> -->
+				<MeshName Level="1" LODSize="0.02" CrossQuads="true" />
 				<ScaleBase>40.0</ScaleBase>
 				<ScalePower>1.5</ScalePower>
 				<MaxScaleLevel>10</MaxScaleLevel>
@@ -270,7 +618,7 @@
 					<Lacunarity>2.0</Lacunarity>
 					<HFactor>1.0</HFactor>
 				</FractalNoise>
-				<MaxShadowDist>0.5</MaxShadowDist>
+				<ShadowCoverage>1.00</ShadowCoverage>
 				<AltRange X="0.0" Y="1.0" />
 				<SlopeRange X="0.8" Y="0.9" />
 				<NoiseRange X="0.0" Y="1.0" />
@@ -279,13 +627,17 @@
 				<RollRange X="0.0" Y="0.0" />
 				<DiffuseColor X="1.0" Y="1.0" Z="1.0" W="1.0" />
 				<SlopeAlign>0.5</SlopeAlign>
+				<Soundscape>alien</Soundscape>
 				<Count Level="11" Amount="1" />
+				<Collision>true</Collision>
 			</Layer>
 
 			<Layer ID="5">
 				<MeshName>Props/Planets/Cactus/Meshes/SM_Cactus10</MeshName>
-				<ScaleBase>3.0</ScaleBase>
-				<ScalePower>1.1</ScalePower>
+				<MeshName Level="1" LODSize="0.02" CrossQuads="true" />
+				<AlphaPower>0.25</AlphaPower>
+				<ScaleBase>5.0</ScaleBase>
+				<ScalePower>1.15</ScalePower>
 				<MaxScaleLevel>10</MaxScaleLevel>
 				<ScaleLevel>14</ScaleLevel>
 				<FractalNoise>
@@ -294,7 +646,7 @@
 					<Lacunarity>2.0</Lacunarity>
 					<HFactor>1.0</HFactor>
 				</FractalNoise>
-				<MaxShadowDist>0.5</MaxShadowDist>
+				<ShadowCoverage>1.00</ShadowCoverage>
 				<AltRange X="0.0" Y="1.0" />
 				<SlopeRange X="0.95" Y="1.0" />
 				<NoiseRange X="0.6" Y="1.0" />
@@ -303,9 +655,10 @@
 				<RollRange X="0.0" Y="0.0" />
 				<DiffuseColor X="0.2" Y="0.2" Z="0.2" W="1.0" />
 				<SlopeAlign>0.5</SlopeAlign>
-				<Count Level="13" Amount="50" />
-				<Count Level="14" Amount="250" />
-				<Count Level="15" Amount="800" />
+				<Soundscape>desert</Soundscape>
+				<Count Level="12" Amount="120" />
+				<Count Level="13" Amount="600" />
+				<Count Level="14" Amount="2500" />
 			</Layer>
 		</Props>
 	</CClientPlanetComponent>
