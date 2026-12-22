@@ -6,8 +6,9 @@
                 <CollisionFile>$Dev/Celestial/Asteroids/MedA01/aba3af76.insm</CollisionFile>
 				<CollisionScale>1000</CollisionScale>
                 <Collisions>true</Collisions>
-                <Bounce>0.25</Bounce>
-                <Friction>0.01</Friction>
+                <Bounce>0.1</Bounce>
+                <Friction>0.8</Friction>
+                <BounceVel>0.0005</BounceVel>
             </PhysicsBody>
 			<Scale X="1000" Y="1000" Z="1000" />
 			<Module>
@@ -22,8 +23,9 @@
                 <CollisionFile>$Dev/Celestial/Asteroids/MedA01/aba3af76.insm</CollisionFile>
 				<CollisionScale>1000</CollisionScale>
                 <Collisions>true</Collisions>
-                <Bounce>0.25</Bounce>
-                <Friction>0.01</Friction>
+                <Bounce>0.1</Bounce>
+                <Friction>0.8</Friction>
+                <BounceVel>0.0005</BounceVel>
             </PhysicsBody>
 			<Scale X="1000" Y="1000" Z="1000" />
 			<Module>

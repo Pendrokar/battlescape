@@ -1,6 +1,8 @@
-<ActorConfig>
+﻿<ActorConfig>
 	<Meta>
 		<ActorType>Prop</ActorType>
+		<SmogSolid>true</SmogSolid>
+		<PreloadDebug>true</PreloadDebug>
 	</Meta>
 	<CClientNodeComponent>
         <Object Mesh="Ships/SFC-Cruiser/Debris/SM_SFC_Cruiser_Debris_Part1_Lod0" >
@@ -49,17 +51,76 @@
         <EmissiveIntensity>0.0</EmissiveIntensity>
 		<DyingExplosions>25</DyingExplosions>
 		<DyingEffect>DyingExplosion</DyingEffect>
-		<DyingEffectScale>1.0</DyingEffectScale>
-		<DeathExplosions>6</DeathExplosions>
-		<DyingEffect>DyingExplosion</DyingEffect>
+		<DyingEffectScale>0.243</DyingEffectScale>
+		<DeathExplosions>19</DeathExplosions>
+		<DeathExplosionsScale>0.735</DeathExplosionsScale>
+		<DeathExplosionsDelay>1.0</DeathExplosionsDelay>
+		<DeathExplosionsDuration>2</DeathExplosionsDuration>
 		<DeathEffect>CapShipExplosionCore</DeathEffect>
-		<DyingEffectScale>0.10</DyingEffectScale>
-		<DeathEffectScale>2.0</DeathEffectScale>
+		<DeathEffectScale>2.19</DeathEffectScale>
 		<ShrapnelEffect>ShrapnelBig</ShrapnelEffect>
-		<ShrapnelEffectScale>3.0</ShrapnelEffectScale>
+		<ShrapnelCount>4</ShrapnelCount>
+		<ShrapnelSpeedScale>0.15</ShrapnelSpeedScale>
+		<ShrapnelEffectScale>2.0</ShrapnelEffectScale>
 		<ShowDamageTrail>true</ShowDamageTrail>
 		<ContrailEffectSize>0.2</ContrailEffectSize>
 		<DamageEffectSize>0.2</DamageEffectSize>
+
+		<ReentryMesh>FX/ReEntry/Debris/SM_Cruiser_Debris_Part1-re-entry</ReentryMesh>
+		<ReentryFrictionScale>0.12</ReentryFrictionScale>
+		<ReentryTailSize>0.19</ReentryTailSize>
+	</CClientHullComponent>
+	<CClientInterpolationComponent />
+    <CClientCameraViewComponent>
+        <Camera Type="External">
+            <ViewPosition X="0" Y="0.002" Z="-0.008" />
+			<ViewAngle X="0" Y="0" />
+        </Camera>
+    </CClientCameraViewComponent>
+	<CServerActorComponent>
+		<Name>Wreckage</Name>
+	</CServerActorComponent>
+	<CActorComponent>
+    	<Indicator>Structure</Indicator>
+		<SurfaceType>Metal</SurfaceType>
+	</CActorComponent>
+	<CClientActorComponent>
+	</CClientActorComponent>
+	<CBodyComponent>
+    	<PhysicsBody Type="Mesh" >
+			<CollisionFile>$Dev/Ships/SFC-Cruiser/Debris/222d24c5.insm</CollisionFile>
+			<Dynamic>true</Dynamic>
+            <Mass>6000.0</Mass>
+            <Softness>0.7</Softness>
+            <Bounce>0</Bounce>
+            <Collisions>true</Collisions>
+			<CollisionScale>1</CollisionScale>
+			<BodyGroup>4</BodyGroup>
+        </PhysicsBody>
+		<HitMesh>
+			<CollisionFile>$Dev/Ships/SFC-Cruiser/Debris/222d24c5.insm</CollisionFile>
+			<CollisionScale>1</CollisionScale>
+			<SplitCost>0.001</SplitCost>
+		</HitMesh>
+	</CBodyComponent>
+	<CHullComponent>
+		<HitPoints>10000</HitPoints>
+		<!-- Drag defaults to zero, which would leave atmospheric friction (and so the re-entry
+		     effect that reads it) at zero. Coefficients match the parent ship's; the areas are
+		     uniform because a tumbling fragment has no preferred face to the airflow. -->
+		<DragCoeffs X="0.00024" Y="0.0011" />
+		<!-- Friction the re-entry effect needs before it shows anything, subtracted from sqrt(drag force) and so
+		     also the point its scale starts from. At this mass and drag it works out at roughly (speed/50 m/s)^1.5
+		     x 0.2 near sea level, so 0.25 puts the first glow just above 50 m/s whatever way the piece tumbles,
+		     half brightness around 100 and full flames by 150. Damage is not affected: it keeps its own fixed
+		     threshold of 1.0, which no fall through air reaches. -->
+		<FrictionThreshold>0.25</FrictionThreshold>
+		<DragAreas X="0.8" Y="0.8" Z="0.8" />
+		<DyingDuration>5.0</DyingDuration>
+		<DeathTiming>3.0</DeathTiming>
+		<DeathDuration>4.0</DeathDuration>
+		<MaxLifeTime>240.0</MaxLifeTime>
+		<MaxLifeTimeDeath>true</MaxLifeTimeDeath>
 
 		<Skin>
 			<Name>CruiserScoria</Name>
@@ -93,45 +154,5 @@
 			<Name>CruiserHavoc</Name>
 			<ColorMap>Ships/SFC-Cruiser/Skins/T_HAVOC</ColorMap>
 		</Skin>
-
-	</CClientHullComponent>
-	<CClientInterpolationComponent />
-    <CClientCameraViewComponent>
-        <Camera Type="External">
-            <ViewPosition X="0" Y="0.002" Z="-0.008" />
-			<ViewAngle X="0" Y="0" />
-        </Camera>
-    </CClientCameraViewComponent>
-	<CServerActorComponent>
-		<Name>Wreckage</Name>
-	</CServerActorComponent>
-	<CActorComponent>
-    	<Indicator>Structure</Indicator>
-		<SurfaceType>Metal</SurfaceType>
-	</CActorComponent>
-	<CClientActorComponent>
-	</CClientActorComponent>
-	<CBodyComponent>
-    	<PhysicsBody Type="Mesh" >
-			<CollisionFile>$Dev/Ships/SFC-Cruiser/Debris/222d24c5.insm</CollisionFile>
-			<Dynamic>true</Dynamic>
-            <Mass>6000.0</Mass>
-            <Collisions>true</Collisions>
-			<CollisionScale>1</CollisionScale>
-			<BodyGroup>4</BodyGroup>
-        </PhysicsBody>
-		<HitMesh>
-			<CollisionFile>$Dev/Ships/SFC-Cruiser/Debris/222d24c5.insm</CollisionFile>
-			<CollisionScale>1</CollisionScale>
-			<SplitCost>0.001</SplitCost>
-		</HitMesh>
-	</CBodyComponent>
-	<CHullComponent>
-		<HitPoints>5000</HitPoints>
-		<DyingDuration>5.0</DyingDuration>
-		<DeathTiming>1.0</DeathTiming>
-		<DeathDuration>2.0</DeathDuration>
-		<MaxLifeTime>240.0</MaxLifeTime>
-		<MaxLifeTimeDeath>true</MaxLifeTimeDeath>
 	</CHullComponent>
 </ActorConfig>

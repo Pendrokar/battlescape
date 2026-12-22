@@ -1,6 +1,8 @@
-<ActorConfig>
+﻿<ActorConfig>
 	<Meta>
 		<ActorType>Prop</ActorType>
+		<SmogSolid>true</SmogSolid>
+		<PreloadDebug>true</PreloadDebug>
 	</Meta>
 	<CClientNodeComponent>
         <Object Mesh="Ships/SFC-Destroyer/Debris/SM_SFC_Destroyer_Debris_Part2_Lod0" >
@@ -21,25 +23,24 @@
         <EmissiveIntensity>0.0</EmissiveIntensity>
 		<DyingExplosions>25</DyingExplosions>
 		<DyingEffect>DyingExplosion</DyingEffect>
-		<DyingEffectScale>1.0</DyingEffectScale>
-		<DeathExplosions>6</DeathExplosions>
-		<DyingEffect>DyingExplosion</DyingEffect>
+		<DyingEffectScale>0.126</DyingEffectScale>
+		<DeathExplosions>11</DeathExplosions>
+		<DeathExplosionsScale>0.375</DeathExplosionsScale>
+		<DeathExplosionsDelay>1.0</DeathExplosionsDelay>
+		<DeathExplosionsDuration>2</DeathExplosionsDuration>
 		<DeathEffect>CapShipExplosionCore</DeathEffect>
-		<DyingEffectScale>0.10</DyingEffectScale>
-		<DeathEffectScale>2.0</DeathEffectScale>
+		<DeathEffectScale>0.78</DeathEffectScale>
 		<ShrapnelEffect>ShrapnelBig</ShrapnelEffect>
-		<ShrapnelEffectScale>3.0</ShrapnelEffectScale>
+		<ShrapnelCount>3</ShrapnelCount>
+		<ShrapnelSpeedScale>0.2</ShrapnelSpeedScale>
+		<ShrapnelEffectScale>1.0</ShrapnelEffectScale>
 		<ShowDamageTrail>true</ShowDamageTrail>
 		<ContrailEffectSize>0.2</ContrailEffectSize>
 		<DamageEffectSize>0.1</DamageEffectSize>
-		<Skin>
-			<Name>DestroyerScoria</Name>
-			<ColorMap>Ships/SFC-Destroyer/Skins/T_Destroyer_Scoria</ColorMap>
-		</Skin>
-		<Skin>
-			<Name>DestroyerHavoc</Name>
-			<ColorMap>Ships/SFC-Destroyer/Skins/T_Destroyer_Havoc</ColorMap>
-		</Skin>
+
+		<ReentryMesh>FX/ReEntry/Debris/SM_Destroyer_Debris_Part2-re-entry</ReentryMesh>
+		<ReentryFrictionScale>0.15</ReentryFrictionScale>
+		<ReentryTailSize>0.07</ReentryTailSize>
 	</CClientHullComponent>
 	<CClientInterpolationComponent />
     <CClientCameraViewComponent>
@@ -62,6 +63,8 @@
 			<CollisionFile>$Dev/Ships/SFC-Destroyer/Debris/b2828e19.insm</CollisionFile>
 			<Dynamic>true</Dynamic>
             <Mass>3000.0</Mass>
+            <Softness>0.7</Softness>
+            <Bounce>0</Bounce>
             <Collisions>true</Collisions>
 			<CollisionScale>1</CollisionScale>
 			<BodyGroup>4</BodyGroup>
@@ -73,11 +76,29 @@
 		</HitMesh>
 	</CBodyComponent>
 	<CHullComponent>
-		<HitPoints>2500</HitPoints>
+		<HitPoints>5000</HitPoints>
+		<!-- Drag defaults to zero, which would leave atmospheric friction (and so the re-entry
+		     effect that reads it) at zero. Coefficients match the parent ship's; the areas are
+		     uniform because a tumbling fragment has no preferred face to the airflow. -->
+		<DragCoeffs X="0.0003" Y="0.0017" />
+		<!-- Friction the re-entry effect needs before it shows, subtracted from sqrt(drag force). At this
+		     class's mass and drag it holds the flames off below ~50 m/s and reaches full flame by 150;
+		     derived in Gameplay/Scripts/ReentryThresholds.py. Damage keeps its own 1.0. -->
+		<FrictionThreshold>0.20</FrictionThreshold>
+		<DragAreas X="0.8" Y="0.8" Z="0.8" />
 		<DyingDuration>5.0</DyingDuration>
-		<DeathTiming>1.0</DeathTiming>
-		<DeathDuration>2.0</DeathDuration>
-		<MaxLifeTime>120.0</MaxLifeTime>
+		<DeathTiming>3.0</DeathTiming>
+		<DeathDuration>4.0</DeathDuration>
+		<MaxLifeTime>180.0</MaxLifeTime>
 		<MaxLifeTimeDeath>true</MaxLifeTimeDeath>
+
+		<Skin>
+			<Name>DestroyerScoria</Name>
+			<ColorMap>Ships/SFC-Destroyer/Skins/T_Destroyer_Scoria</ColorMap>
+		</Skin>
+		<Skin>
+			<Name>DestroyerHavoc</Name>
+			<ColorMap>Ships/SFC-Destroyer/Skins/T_Destroyer_Havoc</ColorMap>
+		</Skin>
 	</CHullComponent>
 </ActorConfig>

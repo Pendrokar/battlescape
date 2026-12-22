@@ -62,8 +62,9 @@
         	<SidesSize X="0.016468" Y="0.016468" Z="0.036500" />
             <Offset X="0" Y="0" Z="0" />
             <Mass>1000.0</Mass>
-            <Bounce>0.0</Bounce>
-            <Friction>0.2</Friction>
+            <Bounce>0.1</Bounce>
+            <Friction>0.8</Friction>
+            <BounceVel>0.0005</BounceVel>
 			<AutoDisable>true</AutoDisable>
         </PhysicsBody>
 	</CBodyComponent>

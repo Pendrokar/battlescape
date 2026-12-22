@@ -19,6 +19,7 @@
 				<Name>low1</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>3000000</Lumens>
+				<SourceRadius>0.000954</SourceRadius>
 				<position x="-0.04823200032114982605" y="0.26000002026557922363" z="0.16031080484390258789" Type="3dsMax"/>
 				<Cutoff>1024.0</Cutoff>
 			</Light>
@@ -27,6 +28,7 @@
 				<Name>low2</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>3000000</Lumens>
+				<SourceRadius>0.000954</SourceRadius>
 				<position x="-0.04823200032114982605" y="0.41000002622604370117" z="0.16031080484390258789" Type="3dsMax"/>
 				<Cutoff>1024.0</Cutoff>
 			</Light>
@@ -35,6 +37,7 @@
 				<Name>low4</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>3000000</Lumens>
+				<SourceRadius>0.000954</SourceRadius>
 				<position x="0.048232268542051315308" y="0.41000002622604370117" z="0.16031080484390258789" Type="3dsMax"/>
 				<Cutoff>1024.0</Cutoff>
 			</Light>
@@ -43,6 +46,7 @@
 				<Name>low3</Name>
 				<Color X="1.0" Y="0.768628" Z="0.686275" />
 				<Lumens>3000000</Lumens>
+				<SourceRadius>0.000954</SourceRadius>
 				<position x="0.048232268542051315308" y="0.26000002026557922363" z="0.16031080484390258789" Type="3dsMax"/>
 				<Cutoff>1024.0</Cutoff>
 			</Light>
@@ -51,6 +55,7 @@
 				<Name>Spot002</Name>
 				<Color X="1.0" Y="1.0" Z="1.0" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<Innercone>15.0</Innercone>
 				<Outercone>50.0</Outercone>
 				<position x="-0.044591136276721954346" y="0" z="0.065590083599090576172" Type="3dsMax"/>
@@ -63,6 +68,7 @@
 				<Name>Spot001</Name>
 				<Color X="1.0" Y="1.0" Z="1.0" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<Innercone>15.0</Innercone>
 				<Outercone>50.0</Outercone>
 				<position x="0.044583667069673538208" y="0" z="0.065601997077465057373" Type="3dsMax"/>
@@ -75,6 +81,7 @@
 				<Name>Omni002</Name>
 				<Color X="1.0" Y="1.0" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.003896</SourceRadius>
 				<position x="0" y="0.34592470526695251465" z="0.1464923173189163208" Type="3dsMax"/>
 				<Cutoff>1024.0</Cutoff>
 			</Light>
@@ -83,6 +90,7 @@
 				<Name>Spot001</Name>
 				<Color X="1.0" Y="1.0" Z="1.0" />
 				<Lumens>10000000.0</Lumens>
+				<SourceRadius>0.001742</SourceRadius>
 				<Innercone>15.0</Innercone>
 				<Outercone>50.0</Outercone>
 				<position x="0.044583667069673538208" y="0" z="0.065601997077465057373" Type="3dsMax"/>
@@ -94,6 +102,7 @@
 				<Name>Spot002</Name>
 				<Color X="1.0" Y="1.0" Z="1.0" />
 				<Lumens>10000000.0</Lumens>
+				<SourceRadius>0.001742</SourceRadius>
 				<Innercone>15.0</Innercone>
 				<Outercone>50.0</Outercone>
 				<position x="-0.044591136276721954346" y="0" z="0.065590083599090576172" Type="3dsMax"/>
@@ -105,6 +114,7 @@
 				<Name>Omni002</Name>
 				<Color X="1.0" Y="1.0" Z="1.0" />
 				<Lumens>50000000.0</Lumens>
+				<SourceRadius>0.003896</SourceRadius>
 				<position x="0" y="0.34592470526695251465" z="0.1464923173189163208" Type="3dsMax"/>
 				<Cutoff>1024.0</Cutoff>
 			</Light>

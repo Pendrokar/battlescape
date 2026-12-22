@@ -315,6 +315,30 @@
 		<DistRange X="5" Y="500.0" />
 		<Looping>true</Looping>
 	</SoundEffect3D>
+	<SoundEffect3D>
+		<Name>Hovercraft1</Name>
+		<Path>event:/Ambient/Hovercraft1</Path>
+		<VolumeRange X="0" Y="0.5" />
+		<DistRange X="0.02" Y="0.5" />
+		<Looping>true</Looping>
+		<RandomOffset>60.0</RandomOffset>
+	</SoundEffect3D>
+	<SoundEffect3D>
+		<Name>Hovercraft2</Name>
+		<Path>event:/Ambient/Hovercraft2</Path>
+		<VolumeRange X="0" Y="0.5" />
+		<DistRange X="0.02" Y="0.5" />
+		<Looping>true</Looping>
+		<RandomOffset>60.0</RandomOffset>
+	</SoundEffect3D>
+	<SoundEffect3D>
+		<Name>Hovercraft3</Name>
+		<Path>event:/Ambient/Hovercraft3</Path>
+		<VolumeRange X="0" Y="0.5" />
+		<DistRange X="0.02" Y="0.5" />
+		<Looping>true</Looping>
+		<RandomOffset>35.0</RandomOffset>
+	</SoundEffect3D>
 
 	<!-- Planet-specific sounds -->
 	<SoundEffect2D>
@@ -336,6 +360,30 @@
 		<Looping>true</Looping>
 	</SoundEffect2D>
 	<SoundEffect2D>
+		<Name>AmbientOcean1</Name>
+		<Path>event:/Ambient/AmbientOcean1</Path>
+		<Volume>0.0</Volume>
+		<Looping>true</Looping>
+	</SoundEffect2D>
+	<SoundEffect2D>
+		<Name>AmbientOcean2</Name>
+		<Path>event:/Ambient/AmbientOcean2</Path>
+		<Volume>0.0</Volume>
+		<Looping>true</Looping>
+	</SoundEffect2D>
+	<SoundEffect2D>
+		<Name>AmbientOcean3</Name>
+		<Path>event:/Ambient/AmbientOcean3</Path>
+		<Volume>0.0</Volume>
+		<Looping>true</Looping>
+	</SoundEffect2D>
+	<SoundEffect2D>
+		<Name>AmbientUnderwater1</Name>
+		<Path>event:/Ambient/Underwater1</Path>
+		<Volume>0.0</Volume>
+		<Looping>true</Looping>
+	</SoundEffect2D>
+	<SoundEffect2D>
 		<Name>AmbientWindCold</Name>
 		<Path>event:/Ambient/AmbientWindCold</Path>
 		<Volume>0.0</Volume>
@@ -344,6 +392,30 @@
 	<SoundEffect2D>
 		<Name>AmbientAlien</Name>
 		<Path>event:/Ambient/AmbientAlien</Path>
+		<Volume>0.0</Volume>
+		<Looping>true</Looping>
+	</SoundEffect2D>
+	<SoundEffect2D>
+		<Name>AmbientForest1</Name>
+		<Path>event:/Ambient/ForestAmbience1</Path>
+		<Volume>0.0</Volume>
+		<Looping>true</Looping>
+	</SoundEffect2D>
+	<SoundEffect2D>
+		<Name>AmbientForest2</Name>
+		<Path>event:/Ambient/ForestAmbience2</Path>
+		<Volume>0.0</Volume>
+		<Looping>true</Looping>
+	</SoundEffect2D>
+	<SoundEffect2D>
+		<Name>AmbientPlain1</Name>
+		<Path>event:/Ambient/PlainAmbience1</Path>
+		<Volume>0.0</Volume>
+		<Looping>true</Looping>
+	</SoundEffect2D>
+	<SoundEffect2D>
+		<Name>AmbientCity1</Name>
+		<Path>event:/Ambient/CityAmbience1</Path>
 		<Volume>0.0</Volume>
 		<Looping>true</Looping>
 	</SoundEffect2D>
@@ -635,12 +707,14 @@
 		<Path>event:/General/PowerOn</Path>
 		<VolumeRange X="0" Y="1" />
 		<DistRange X="0.05" Y="5.0" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>PowerOff</Name>
 		<Path>event:/General/PowerOff</Path>
 		<VolumeRange X="0" Y="1" />
 		<DistRange X="0.05" Y="5.0" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>WarpCharging</Name>
@@ -692,6 +766,7 @@
 		<Path>event:/Damage/ElectricityFizzle</Path>
 		<VolumeRange X="0" Y="0.25" />
 		<DistRange X="0.05" Y="1.0" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>DamageShieldSmall</Name>
@@ -1028,12 +1103,14 @@
 		<Path>event:/Hits/HitSelfKinetic</Path>
 		<VolumeRange X="0" Y="0.25" />
 		<DistRange X="0.06" Y="3.0" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>HitEnemy</Name>
 		<Path>event:/Hits/HitEnemyKinetic</Path>
 		<VolumeRange X="0" Y="1" />
 		<DistRange X="0.06" Y="3.0" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>FarExplosion</Name>
@@ -1090,6 +1167,7 @@
 		<Path>event:/General/CollisionMetal</Path>
 		<VolumeRange X="0" Y="0.5" />
 		<DistRange X="0.045" Y="3.0" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>ImpactGunGround</Name>
@@ -1102,6 +1180,7 @@
 		<Path>event:/Hits/ImpactGunMetal</Path>
 		<VolumeRange X="0" Y="1.0" />
 		<DistRange X="0.02" Y="1.5" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>ImpactGunShield</Name>
@@ -1120,6 +1199,7 @@
 		<Path>event:/Hits/ImpactBlasterMetal</Path>
 		<VolumeRange X="0" Y="1.0" />
 		<DistRange X="0.02" Y="1.5" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>ImpactBlasterShield</Name>
@@ -1150,18 +1230,21 @@
 		<Path>event:/General/CollisionMetal</Path> <!-- Note: reusing CollisionMetal atm ! We need a variation ! -->
 		<VolumeRange X="0" Y="1.0" />
 		<DistRange X="0.01" Y="5.0" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>ImpactRepair</Name>
 		<Path>event:/Hits/ImpactRepair</Path>
 		<VolumeRange X="0" Y="1.0" />
 		<DistRange X="0.02" Y="1.5" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>Welding</Name>
 		<Path>event:/Hits/Welding</Path>
 		<VolumeRange X="0" Y="0.25" />
 		<DistRange X="0.01" Y="1.5" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>ImpactSpinalCanonBase</Name>
@@ -1176,6 +1259,7 @@
 		<VolumeRange X="0" Y="1.0" />
 		<DistRange X="3.0" Y="100.0" />
 		<CutoffRange>1.0</CutoffRange>
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>ImpactSpinalCanonGround</Name>
@@ -1189,18 +1273,21 @@
 		<Path>event:/Hits/ImpactKineticMetal1</Path>
 		<VolumeRange X="0" Y="1.0" />
 		<DistRange X="0.02" Y="1.5" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>ImpactKineticMetal2</Name>
 		<Path>event:/Hits/ImpactKineticMetal2</Path>
 		<VolumeRange X="0" Y="1.0" />
 		<DistRange X="0.04" Y="4.0" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>ImpactKineticMetal3</Name>
 		<Path>event:/Hits/ImpactKineticMetal3</Path>
 		<VolumeRange X="0" Y="1.0" />
 		<DistRange X="0.08" Y="10.0" />
+		<IsHullInternal>true</IsHullInternal>
 	</SoundEffect3D>
 
 	<!-- Misc sounds -->
@@ -1213,8 +1300,8 @@
 	<SoundEffect3D>
 		<Name>SpawnMarker</Name>
 		<Path>event:/General/SpawnMarker</Path>
-		<VolumeRange X="0" Y="1.0" />
-		<DistRange X="0.1" Y="10.0" />
+		<VolumeRange X="0" Y="0.5" />
+		<DistRange X="0.05" Y="2.0" />
 	</SoundEffect3D>
 	<SoundEffect3D>
 		<Name>Ping</Name>
@@ -1325,6 +1412,43 @@
 		<Path>event:/Voice/en/Voice-Negative</Path>
 		<VolumeRange X="0" Y="1.0" />
 		<DistRange X="0.1" Y="20.0" />
+	</SoundEffect3D>
+
+	<!-- Character sounds -->
+	<SoundEffect3D>
+		<Name>FootstepDirt</Name>
+		<Path>event:/General/Character/FootstepDirt</Path>
+		<VolumeRange X="0" Y="0.2" />
+		<DistRange X="0.01" Y="0.1" />
+	</SoundEffect3D>
+	<SoundEffect3D>
+		<Name>FootstepGrass</Name>
+		<Path>event:/General/Character/FootstepGrass</Path>
+		<VolumeRange X="0" Y="0.2" />
+		<DistRange X="0.01" Y="0.1" />
+		<!-- The planet ground textures this is the footstep of, written as a planet <Layer>'s DiffuseTexPack.
+		     A texture no <Footstep> lists plays FootstepDirt. -->
+		<Footstep TexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:0" />			<!-- Grass01 -->
+		<Footstep TexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:1" />			<!-- Grass02 -->
+		<Footstep TexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:2" />			<!-- Grass03 -->
+		<Footstep TexPack="Celestial/Planets/Textures/Dry/T_Planet_Dry_TexPackD:3" />			<!-- Grass04 -->
+		<Footstep TexPack="Celestial/Planets/Textures/Gaian/T_Planet_Gaian_TexPackD:4" />		<!-- CliffGrass01 -->
+		<Footstep TexPack="Celestial/Planets/Textures/Gaian/T_Planet_Gaian_TexPackD:6" />		<!-- GrassCliff01 -->
+		<Footstep TexPack="Celestial/Planets/Textures/Gaian/T_Planet_Gaian_TexPackD:10" />		<!-- Meadow01 -->
+		<Footstep TexPack="Celestial/Planets/Textures/Gaian/T_Planet_Gaian_TexPackD:11" />		<!-- MeadowDry01 -->
+		<Footstep TexPack="Celestial/Planets/Textures/Gaian/T_Planet_Gaian_TexPackD:14" />		<!-- Meadow03 -->
+	</SoundEffect3D>
+	<SoundEffect3D>
+		<Name>Jump</Name>
+		<Path>event:/General/Character/Jump</Path>
+		<VolumeRange X="0" Y="1.0" />
+		<DistRange X="0.01" Y="0.1" />
+	</SoundEffect3D>
+	<SoundEffect3D>
+		<Name>Land</Name>
+		<Path>event:/General/Character/Land</Path>
+		<VolumeRange X="0" Y="0.5" />
+		<DistRange X="0.01" Y="0.1" />
 	</SoundEffect3D>
 
 	<!-- Transmissions, computer voice etc.. -->

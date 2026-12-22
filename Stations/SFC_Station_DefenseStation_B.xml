@@ -60,6 +60,9 @@
 			<ServerModule>
 				<CreditsReward>200</CreditsReward>
 				<OnDestroyedPopupText>Server_Destroyed_Module_DefenseStation_Text_Self</OnDestroyedPopupText>
+				<DeathEffectName>ModuleDeathOrbitalCanon</DeathEffectName>
+				<DeathEffectScale>1.0</DeathEffectScale>
+				<DeathEffectOffset X="0" Y="0" Z="0" />
 			</ServerModule>
 		</TransformNode>
 	</Condition>

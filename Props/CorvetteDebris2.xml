@@ -1,6 +1,8 @@
 <ActorConfig>
 	<Meta>
 		<ActorType>Prop</ActorType>
+		<SmogSolid>true</SmogSolid>
+		<PreloadDebug>true</PreloadDebug>
 	</Meta>
 	<CClientNodeComponent>
         <Object Mesh="Ships/SFC-Corvette/Debris/SM_SFC_Corvette_Debris_Part2_Lod0" >
@@ -20,7 +22,7 @@
 		<TransformNode />
 	</CServerNodeComponent>
 	<CClientHullComponent>
-        <EmissiveIntensity>50000.0</EmissiveIntensity>
+        <EmissiveIntensity>0.0</EmissiveIntensity>
 		<ThrustersEmissiveScale>5.0</ThrustersEmissiveScale>
 		<Paint>
 			<MeshInstance ID="4" Name="Corvette_MI_LightBeige">Primary</MeshInstance>
@@ -33,24 +35,23 @@
 
 		<DeathEffectCount>1</DeathEffectCount>
 		<DeathEffectDuration>0.5</DeathEffectDuration>
+		<DeathExplosionsScale>0.18</DeathExplosionsScale>
+		<DeathExplosions>5</DeathExplosions>
 		<DeathEffect>SmallShipExplosion</DeathEffect>
-		<DeathEffectScale>0.5</DeathEffectScale>
+		<DeathEffectScale>0.352</DeathEffectScale>
 		<DeathEffectRange>50.0</DeathEffectRange>
 
-		<ShrapnelEffect>ShrapnelSmall</ShrapnelEffect>
+		<ShrapnelEffectType>0</ShrapnelEffectType>
+		<ShrapnelSpeedScale>0.6</ShrapnelSpeedScale>
 		<ShrapnelEffectScale>0.5</ShrapnelEffectScale>
 
 		<ShowDamageTrail>true</ShowDamageTrail>
 		<ContrailEffectSize>0.01</ContrailEffectSize>
 		<DamageEffectSize>0.035</DamageEffectSize>
-		<Skin>
-			<Name>CorvetteScoria</Name>
-			<ColorMap>Ships/SFC-Corvette/Skins/T_Skin_Scoria</ColorMap>
-		</Skin>
-		<Skin>
-			<Name>CorvetteHavoc</Name>
-			<ColorMap>Ships/SFC-Corvette/Skins/T_Skin_Havoc</ColorMap>
-		</Skin>
+
+		<ReentryMesh>FX/ReEntry/Debris/SM_Corvette_Debris_Part2-re-entry</ReentryMesh>
+		<ReentryFrictionScale>0.8</ReentryFrictionScale>
+		<ReentryTailSize>0.039</ReentryTailSize>
 	</CClientHullComponent>
 	<CClientInterpolationComponent />
     <CClientCameraViewComponent>
@@ -70,12 +71,14 @@
 	</CClientActorComponent>
 	<CBodyComponent>
     	<PhysicsBody Type="Box" >
-            <SidesSize X="0.0480000190" Y="0.0223000087" Z="0.0825925916" />
-            <Offset X="0" Y="5.0004106014966965e-05" Z="0.0093037169426679611" />
+            <SidesSize X="0.02825258765" Y="0.02180000395" Z="0.04619195871" />
+            <Offset X="-0.0005022394471" Y="2.793967724e-09" Z="0.003810874186" />
             <Mass>75.0</Mass>
+            <Softness>0.7</Softness>
             <Collisions>true</Collisions>
-            <Bounce>0.0</Bounce>
-            <Friction>1.4</Friction>
+            <Bounce>0</Bounce>
+            <Friction>0.8</Friction>
+            <BounceVel>0.0005</BounceVel>
 			<BodyGroup>4</BodyGroup>
         </PhysicsBody>
 		<HitMesh>
@@ -85,11 +88,29 @@
 		</HitMesh>
 	</CBodyComponent>
 	<CHullComponent>
-		<HitPoints>75</HitPoints>
+		<HitPoints>150</HitPoints>
+		<!-- Drag defaults to zero, which would leave atmospheric friction (and so the re-entry
+		     effect that reads it) at zero. Coefficients match the parent ship's; the areas are
+		     uniform because a tumbling fragment has no preferred face to the airflow. -->
+		<DragCoeffs X="0.003" Y="0.0395" />
+		<!-- Friction the re-entry effect needs before it shows, subtracted from sqrt(drag force). At this
+		     class's mass and drag it holds the flames off below ~50 m/s and reaches full flame by 150;
+		     derived in Gameplay/Scripts/ReentryThresholds.py. Damage keeps its own 1.0. -->
+		<FrictionThreshold>0.10</FrictionThreshold>
+		<DragAreas X="0.8" Y="0.8" Z="0.8" />
 		<DyingDuration>1.0</DyingDuration>
 		<DeathTiming>0.0</DeathTiming>
 		<DeathDuration>1.0</DeathDuration>
 		<MaxLifeTime>90.0</MaxLifeTime>
 		<MaxLifeTimeDeath>true</MaxLifeTimeDeath>
+
+		<Skin>
+			<Name>CorvetteScoria</Name>
+			<ColorMap>Ships/SFC-Corvette/Skins/T_Skin_Scoria</ColorMap>
+		</Skin>
+		<Skin>
+			<Name>CorvetteHavoc</Name>
+			<ColorMap>Ships/SFC-Corvette/Skins/T_Skin_Havoc</ColorMap>
+		</Skin>
 	</CHullComponent>
 </ActorConfig>

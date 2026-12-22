@@ -1,6 +1,7 @@
 <ActorConfig>
 	<Meta>
 		<ActorType>Ship</ActorType>
+		<SmogSolid>true</SmogSolid>
 		<IsCapShip>false</IsCapShip>
 		<SpawnType>Fighter</SpawnType>
 		<IsPlayerSpawnable>true</IsPlayerSpawnable>
@@ -13,6 +14,7 @@
        	<WorldBoxSize X="0.019316" Y="0.009618" Z="0.025341" />
 		<CarryPointsCost>3</CarryPointsCost>
 		<IndicatorCornerClassID>0</IndicatorCornerClassID>
+		<PreloadDebug>true</PreloadDebug>
 	</Meta>
 	<CClientNodeComponent>
         <Object Mesh="Ships/SFC-Bomber/SM_SFC_Bomber_ext_no_cockpit_Lod0" >
@@ -37,6 +39,9 @@
                     <Innercone>70</Innercone>
                     <Color X="1" Y="1" Z="0.8" />
                     <Lumens>200000000</Lumens>
+					<SpecScale>0.0</SpecScale>
+					<SourceRadius>0.03</SourceRadius>
+					<ShadowMap State="true" Size="128" MinRate="0.0" MaxRate="0.0" MinHash="0.0" MaxHash="0.0" />
                 </Light>
             </Socket>
 
@@ -46,6 +51,7 @@
 				<Lumens>40000.0</Lumens>
 				<position x="0.0050999997183680534" y="-0.00014000019291415811" z="0.0037000000011175871" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 
  			<Light Type="PointLight" >
@@ -54,6 +60,7 @@
 				<Lumens>40000.0</Lumens>
 				<position x="0.0056999996304512024" y="0.0023000000510364771" z="-0.00089999998454004526" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 		
 			<Light Type="PointLight" >
@@ -62,6 +69,7 @@
 				<Lumens>40000.0</Lumens>
 				<position x="0.0066999997943639755" y="0.0071000000461935997" z="-0.0010999999940395355" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 		
 			<Light Type="PointLight" >
@@ -70,6 +78,7 @@
 				<Lumens>40000.0</Lumens>
 				<position x="0.0028599998913705349" y="0.011330000124871731" z="-0.0035399992484599352" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 
 			<Light Type="PointLight" >
@@ -78,6 +87,7 @@
 				<Lumens>40000.0</Lumens>
 				<position x="0.0017599998973309994" y="-0.0063000000081956387" z="0.0044499998912215233" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 
 			<Light Type="PointLight" >
@@ -86,6 +96,7 @@
 				<Lumens>40000.0</Lumens>
 				<position x="0.008999999612569809" y="-0.0055499998852610588" z="-0.00085000018589198589" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 		
 			<Light Type="PointLight" >
@@ -94,6 +105,7 @@
 				<Lumens>40000.0</Lumens>
 				<position x="0.0024999999441206455" y="-0.00019999982032459229" z="-0.004799999762326479" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 
 			<Light Type="PointLight" >
@@ -102,6 +114,7 @@
 				<Lumens>40000.0</Lumens>
 				<position x="-0.008999999612569809" y="-0.0055499998852610588" z="-0.00085000018589198589" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 		
 			<Light Type="PointLight" >
@@ -110,6 +123,7 @@
 				<Lumens>40000.0</Lumens>
 				<position x="-0.0024999999441206455" y="-0.00019999982032459229" z="-0.004799999762326479" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 		
 			<Light Type="PointLight" >
@@ -118,6 +132,7 @@
 				<Lumens>40000.0</Lumens>
 				<position x="-0.0050999997183680534" y="-0.00014000019291415811" z="0.0037000000011175871" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 		
 			<Light Type="PointLight" >
@@ -126,6 +141,7 @@
 				<Lumens>40000.0</Lumens>
 				<position x="-0.0028599998913705349" y="0.011330000124871731" z="-0.0035399992484599352" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 		
 			<Light Type="PointLight" >
@@ -134,6 +150,7 @@
 				<Lumens>40000.0</Lumens>
 				<position x="-0.0017599998973309994" y="-0.0063000000081956387" z="0.0044499998912215233" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 
 			<Light Type="PointLight" >
@@ -142,14 +159,16 @@
 				<Lumens>40000.0</Lumens>
 				<position x="0" y="-0.0092799998819828033" z="0.00076999998418614268" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Name>Omni002</Name>
 				<Color X="1.0" Y="1.0" Z="1.0" />
 				<Lumens>40000.0</Lumens>
 				<position x="-0.0066999997943639755" y="0.0071000000461935997" z="-0.0010999999940395355" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 
 			<Light Type="PointLight" >
@@ -158,6 +177,7 @@
 				<Lumens>40000.0</Lumens>
 				<position x="-0.0056999996304512024" y="0.0023000000510364771" z="-0.00089999998454004526" Type="3dsMax"/>
 				<Range>4.0</Range>
+				<SourceRadius>0.00011</SourceRadius>
 			</Light>
 
         </Object>
@@ -172,6 +192,7 @@
 			<MeshInstance ID="0" Name="Bomber_Hull001_MI_SFC_Bomber_Hull">Primary</MeshInstance>
 		</Paint>
 
+		<DeathCameraDistScale>6.0</DeathCameraDistScale>
 		<DyingExplosions>20</DyingExplosions>
 		<DyingEffect>DyingExplosion</DyingEffect>
 		<DyingEffectScale>0.050</DyingEffectScale>
@@ -182,7 +203,8 @@
 		<DeathEffectScale>0.7</DeathEffectScale>
 		<DeathEffectRange>70.0</DeathEffectRange>
 
-		<ShrapnelEffect>ShrapnelSmall</ShrapnelEffect>
+		<ShrapnelEffectType>0</ShrapnelEffectType>
+		<ShrapnelCount>1</ShrapnelCount>
 		<ShrapnelEffectScale>0.7</ShrapnelEffectScale>
 
 		<ContrailEffectSize>0.06</ContrailEffectSize>
@@ -245,247 +267,351 @@
         <Object Mesh="Cockpits/SFC-Bomber/SM_SFC_Bomber_Cockpit_Splitmfds" >
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="-0.00013699980627279729" y="0.010778998956084251" z="0.0015000002458691597" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
-		
+
  			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00029600021662190557" y="0.010723999701440334" z="0.0014120000414550304" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00026600022101774812" y="0.010723999701440334" z="0.0014120000414550304" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00014700023166369647" y="0.010758999735116959" z="0.0014430002775043249" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00014700023166369647" y="0.010771000757813454" z="0.0014870002632960677" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00053200032562017441" y="0.010417000390589237" z="0.0014860003720968962" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00050900032510980964" y="0.010417000390589237" z="0.0014200004516169429" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="1.0" Y="0.258824" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00048400030937045813" y="0.010394998826086521" z="0.0013740007998421788" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Color X="1.0" Y="0.258824" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00024700039648450911" y="0.010738998651504517" z="0.0014860006049275398" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="1.0" Y="0.258824" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00024700039648450911" y="0.01072899904102087" z="0.001447000540792942" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Color X="1.0" Y="0.258824" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.0002740003983490169" y="0.010710999369621277" z="0.0013710004277527332" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="1.0" Y="0.258824" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="-0.00019899968174286187" y="0.010781999677419662" z="0.0015100004384294152" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="1.0" Y="0.258824" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="-0.00017799968190956861" y="0.010746999643743038" z="0.0013880004407837987" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Color X="1.0" Y="0.258824" Z="0.0" />
-				<Lumens>20000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2742</Lumens>
 				<position x="-0.00017799968190956861" y="0.010758999735116959" z="0.0014300004113465548" Type="3dsMax"/>
 				<Range>0.2</Range>
+				<SourceRadius>0.000014</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0" y="0.010800999589264393" z="0.0016130002913996577" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0235294" Y="1.0" Z="0.0" />
-				<Lumens>20000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2742</Lumens>
 				<position x="0.00035000030766241252" y="0.010239000432193279" z="0.0010510004358366132" Type="3dsMax"/>
 				<Range>0.2</Range>
+				<SourceRadius>0.000014</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0235294" Y="1.0" Z="0.0" />
-				<Lumens>20000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2742</Lumens>
 				<position x="0.00035000030766241252" y="0.010308999568223953" z="0.0010520004434511065" Type="3dsMax"/>
 				<Range>0.2</Range>
+				<SourceRadius>0.000014</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00045500029227696359" y="0.010433999821543694" z="0.0010900003835558891" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00049000029684975743" y="0.010433999821543694" z="0.0010900003835558891" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Color X="0.0235294" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00052500027231872082" y="0.010433999821543694" z="0.0010900003835558891" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00052400032291188836" y="0.010479000397026539" z="0.0010900003835558891" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.00052500027231872082" y="0.010553999803960323" z="0.0010900003835558891" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0235294" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="-0.00044499969226308167" y="0.010333999991416931" z="0.0010900003835558891" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0235294" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="-0.00044499969226308167" y="0.01040400005877018" z="0.0010900003835558891" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="-0.0003099996829405427" y="0.010618999600410461" z="0.0010900003835558891" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0235294" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="-0.00044999967212788761" y="0.010506000369787216" z="0.0010900003835558891" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="-0.0004419996403157711" y="0.010636000894010067" z="0.0010900003835558891" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="-0.00050599966198205948" y="0.010629000142216682" z="0.0010900003835558891" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="0.0" Y="1.0" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="-0.00050599966198205948" y="0.01056899968534708" z="0.0010900003835558891" Type="3dsMax"/>
 				<Range>0.1</Range>
-			</Light>
-		
-			<Light Type="PointLight" >
-				<Color X="1.0" Y="0.258824" Z="0.0" />
-				<Lumens>20000.0</Lumens>
-				<position x="-0.00048799969954416156" y="0.010349000804126263" z="0.0010900003835558891" Type="3dsMax"/>
-				<Range>0.2</Range>
-			</Light>
-		
-			<Light Type="PointLight" >
-				<Color X="1.0" Y="0.258824" Z="0.0" />
-				<Lumens>20000.0</Lumens>
-				<position x="-0.00048799969954416156" y="0.01040900032967329" z="0.0010900003835558891" Type="3dsMax"/>
-				<Range>0.2</Range>
-			</Light>
-		
-			<Light Type="PointLight" >
-				<Color X="1.0" Y="0.258824" Z="0.0" />
-				<Lumens>16000.0</Lumens>
-				<position x="-0.00053599965758621693" y="0.010437999852001667" z="0.0010810004314407706" Type="3dsMax"/>
-				<Range>0.1</Range>
-			</Light>
-		
-			<Light Type="PointLight" >
-				<Color X="1.0" Y="0.258824" Z="0.0" />
-				<Lumens>16000.0</Lumens>
-				<position x="-0.00053599965758621693" y="0.010394001379609108" z="0.0010810004314407706" Type="3dsMax"/>
-				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
 				<Color X="1.0" Y="0.258824" Z="0.0" />
-				<Lumens>16000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>2742</Lumens>
+				<position x="-0.00048799969954416156" y="0.010349000804126263" z="0.0010900003835558891" Type="3dsMax"/>
+				<Range>0.2</Range>
+				<SourceRadius>0.000014</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
+			</Light>
+
+			<Light Type="PointLight" >
+				<Color X="1.0" Y="0.258824" Z="0.0" />
+				<MLQ>1.0</MLQ>
+				<Lumens>2742</Lumens>
+				<position x="-0.00048799969954416156" y="0.01040900032967329" z="0.0010900003835558891" Type="3dsMax"/>
+				<Range>0.2</Range>
+				<SourceRadius>0.000014</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
+			</Light>
+
+			<Light Type="PointLight" >
+				<Color X="1.0" Y="0.258824" Z="0.0" />
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
+				<position x="-0.00053599965758621693" y="0.010437999852001667" z="0.0010810004314407706" Type="3dsMax"/>
+				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
+			</Light>
+
+			<Light Type="PointLight" >
+				<Color X="1.0" Y="0.258824" Z="0.0" />
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
+				<position x="-0.00053599965758621693" y="0.010394001379609108" z="0.0010810004314407706" Type="3dsMax"/>
+				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
+			</Light>
+
+			<Light Type="PointLight" >
+				<Color X="1.0" Y="0.258824" Z="0.0" />
+				<MLQ>1.0</MLQ>
+				<Lumens>2342</Lumens>
 				<position x="0.0003950003010686487" y="0.010491000488400459" z="0.0010810004314407706" Type="3dsMax"/>
 				<Range>0.1</Range>
+				<SourceRadius>0.000012</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Color X="1.0" Y="0.905882" Z="0.745098" />
 				<Lumens>60000.0</Lumens>
 				<position x="0.0002700002514757216" y="0.0099188769236207008" z="0.0012459391728043556" Type="3dsMax"/>
 				<Range>1.25</Range>
+				<SourceRadius>0.0002</SourceRadius>
+				<IntensityScale>1.0</IntensityScale>
 			</Light>
 
 			<Light Type="PointLight" >
@@ -493,27 +619,38 @@
 				<Lumens>60000.0</Lumens>
 				<position x="-0.00026999972760677338" y="0.0099188769236207008" z="0.0012459391728043556" Type="3dsMax"/>
 				<Range>1.25</Range>
+				<SourceRadius>0.0002</SourceRadius>
+				<IntensityScale>1.0</IntensityScale>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Color X="0.745098" Y="0.968628" Z="1.0" />
-				<Lumens>30000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>4391</Lumens>
 				<position x="0" y="0.0096780005842447281" z="0.0019870004616677761" Type="3dsMax"/>
 				<Range>0.5</Range>
+				<SourceRadius>0.000017</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Color X="0.745098" Y="0.968628" Z="1.0" />
-				<Lumens>30000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>4391</Lumens>
 				<position x="-0.00024999974993988872" y="0.0097480006515979767" z="0.0019870004616677761" Type="3dsMax"/>
 				<Range>0.5</Range>
+				<SourceRadius>0.000017</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
-		
+
 			<Light Type="PointLight" >
 				<Color X="0.745098" Y="0.968628" Z="1.0" />
-				<Lumens>30000.0</Lumens>
+				<MLQ>1.0</MLQ>
+				<Lumens>4391</Lumens>
 				<position x="0.00025000024470500648" y="0.0097480006515979767" z="0.0019870004616677761" Type="3dsMax"/>
 				<Range>0.5</Range>
+				<SourceRadius>0.000017</SourceRadius>
+				<IntensityScale>0.1</IntensityScale>
 			</Light>
         </Object>
         <ViewPosition X="0" Y="0.00175" Z="0.01018" />
@@ -524,6 +661,7 @@
                 <Position X="0" Y="0.002014" Z="0.009831" />
                 <Rotation X="0" Y="0" Z="0" W="1"/>
 				<Range>2.5</Range>
+				<SourceRadius>0.00051</SourceRadius>
                 <LightPulse>
                     <Period>0.480</Period>
                     <Phase>0.0</Phase>
@@ -537,6 +675,7 @@
                 <Position X="-0.000030" Y="0.001605" Z="0.010791" />
                 <Rotation X="0" Y="0" Z="0" W="1"/>
 				<Range>0.5</Range>
+				<SourceRadius>0.00036</SourceRadius>
                 <LightPulse>
                     <Period>0.504</Period>
                     <Phase>0.0</Phase>
@@ -593,8 +732,9 @@
             <Offset X="0" Y="0" Z="0" />
             <Mass>32.0</Mass>
             <Collisions>true</Collisions>
-            <Bounce>0.0</Bounce>
-            <Friction>0.2</Friction>
+            <Bounce>0.1</Bounce>
+            <Friction>0.8</Friction>
+            <BounceVel>0.0005</BounceVel>
     	</PhysicsBody>
 		<HitMesh>
 			<CollisionFile>$Dev/Ships/SFC-Bomber/Collision/0f81b8d4.insm</CollisionFile>
@@ -624,22 +764,25 @@
 	</CEngineComponent>
 	<CHullComponent>
 		<HitPoints>300</HitPoints>
-		<DeathDuration>3.0</DeathDuration>
+		<DeathDuration>4.0</DeathDuration>
 		<DeathTiming>0.0</DeathTiming>
 
 		<DeathDebrisTiming>0.0</DeathDebrisTiming>
  		<DeathDebrisCount>0</DeathDebrisCount>
-		<MainDeathDebrisCount>1</MainDeathDebrisCount>
 		<MainDeathDebris>BomberDebris1</MainDeathDebris>
 		<MainDeathDebrisSpeedScale>0.75</MainDeathDebrisSpeedScale>
 		<MainDeathDebrisRotScale>15.0</MainDeathDebrisRotScale>
 
-		<KillCamTiming>2.0</KillCamTiming>
+		<KillCamTiming>3.0</KillCamTiming>
 		<DeathCredits>80</DeathCredits>
 		<GriefCredits>25</GriefCredits>
 		<DeathXP>50</DeathXP>
 		<DragCoeffs X="0.007" Y="0.7" />
 		<DragAreas X="0.4" Y="0.3" Z="1" />
+		<!-- aerodynamic lift (CPlanetComponent::liftForce): G at CapSpeed in TestPlanet's sea-level air, Stall in degrees, Side and Induced as shares of the lift, Fade the side and vertical thrusters' share left at full air load -->
+		<Lift G="3.8" Stall="14" Side="0.2" Induced="0.2" Fade="0.5" />
+		<!-- weathervane (CPlanetComponent::weathervaneTorque): Share of the rotation authority at CapSpeed in TestPlanet's sea-level air, 90 degrees off the flight path -->
+		<Weathervane Share="0.4" />
 		<ArmorPoints>1</ArmorPoints>
 
 		<Skin>

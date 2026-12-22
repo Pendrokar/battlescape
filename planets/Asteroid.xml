@@ -25,28 +25,85 @@
 	</CClientActorComponent>
 	<CBodyComponent>
 	</CBodyComponent>
+	<CServerPlanetComponent>
+		<Theme>selenian</Theme>
+		<StationOrbit AltMin="600.0" AltMax="900.0" />
+	</CServerPlanetComponent>
 	<CPlanetComponent>
-		<Type>Asteroid</Type>
+		<Type>Terrestrial</Type>
+		<IsAuthored>true</IsAuthored>
 		<Radius>215.0</Radius>
 		<RotationSpeed Value="0.0" />
-        <GravityMass>1.3e18</GravityMass>
-	    <Ground State="true" >
+        <GravityMass>2.1e17</GravityMass>
+	    <Ground State="true" MaxLevel="13" >
 	        <Patch TexRes="512" />
 	        <SeaLevel Value="0.0" />
 	        <Slope Power="0.8" />
 	        <Fractal Altitude="0.1" Slope="0.7" />
-	        <Elevation Min="0" Max="420" />
-			<MaxDepthLevel>13</MaxDepthLevel>
+	        <Elevation Min="0" Max="420" Output="Result">
+			    <Node ID="VarParamVector0" Type="VarParamVector" Name="planetPosWorld"/>
+			    <Node ID="RidgedMultifractal1" Type="RidgedMultifractal" Octaves="10" SOffset="0.899999976" Lacunarity="2" Gain="1.89999998" FreqScale="0.5" Power="2">
+			        <Node Type="Multiply" Slot="XYZ">
+			            <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			            <Input Slot="B" LinkType="Vec3" Value="128, 128, 128, 128"/>
+			        </Node>
+			    </Node>
+			    <Node ID="RidgedFbm2" Type="RidgedFbm" Octaves="16" Weight="0.5" Frequency="2" Power="3">
+			        <Node Type="Multiply" Slot="XYZ">
+			            <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			            <Input Slot="B" LinkType="Vec3" Value="1, 0.800000012, 1.39999998, 0.400000006"/>
+			        </Node>
+			    </Node>
+			    <Node ID="Fbm3" Type="Fbm" Octaves="5" Weight="0.75" Frequency="2">
+			        <Node Type="Multiply" Slot="XYZ">
+			            <Input Slot="A" LinkType="Vec3" Ref="VarParamVector0"/>
+			            <Input Slot="B" LinkType="Vec3" Value="0.100000001, 0.100000001, 0.100000001, 0.100000001"/>
+			        </Node>
+			    </Node>
+			    <Node ID="Multiply4" Type="Multiply">
+			        <Node Type="Clamp01" Slot="A" LinkType="Float">
+			            <Node Type="Add" Slot="A" LinkType="Float">
+			                <Node Type="Multiply" Slot="A" LinkType="Float">
+			                    <Input Slot="A" LinkType="Float" Ref="Fbm3"/>
+			                    <Input Slot="B" LinkType="Float" Value="0.5"/>
+			                </Node>
+			                <Input Slot="B" LinkType="Float" Value="0.5"/>
+			            </Node>
+			        </Node>
+			        <Input Slot="B" LinkType="Float" Value="0.5"/>
+			    </Node>
+			    <Node ID="Result" Type="Clamp01">
+			        <Node Type="Add" Slot="A" LinkType="Float">
+			            <Node Type="Multiply" Slot="A" LinkType="Float">
+			                <Input Slot="A" LinkType="Float" Ref="RidgedMultifractal1"/>
+			                <Input Slot="B" LinkType="Float" Value="0.000500000024"/>
+			            </Node>
+			            <Node Type="Add" Slot="B" LinkType="Float">
+			                <Node Type="Multiply" Slot="A" LinkType="Float">
+			                    <Input Slot="A" LinkType="Float" Ref="RidgedFbm2"/>
+			                    <Input Slot="B" LinkType="Float" Value="0.5"/>
+			                </Node>
+			                <Node Type="Add" Slot="B" LinkType="Float">
+			                    <Input Slot="A" LinkType="Float" Ref="Multiply4"/>
+			                    <Input Slot="B" LinkType="Float" Value="0"/>
+			                </Node>
+			            </Node>
+			        </Node>
+			    </Node>
+			</Elevation>
 	    </Ground>
 	</CPlanetComponent>
 	<CClientPlanetComponent>
-	    <Ground State="true" >
-	        <Patch TexRes="512" />
+	    <Ground State="true" MaxLevel="13" >
+	        <!-- Mean terrain reflectance, LINEAR rgb, derived from the diffuse layers, their
+	             DiffuseColor tints, and the sky they reflect where roughness is low. Lifts the
+	             skylight via multiple scattering; does nothing at a single scattering order. -->
+	        <MeanAlbedo Red="0.118" Green="0.106" Blue="0.098" />
+	        <Patch TexRes="512" MaxLevel="18" />
 	        <SeaLevel Value="0.0" />
 	        <Slope Power="0.8" />
 	        <Fractal Altitude="0.1" Slope="0.7" />
 	        <Elevation Min="0" Max="420" />
-			<MaxDepthLevel>14</MaxDepthLevel>
 	    </Ground>
 	    <Ocean State="false" />
 	    <Cloud State="false" />
@@ -54,7 +111,7 @@
 	        <Noise Value="DblEmu" />
 	        <Wireframe Value="0" />
 	        <Culling Value="Back" />
-	        <BlendedNoise Freq1="5.0" Freq2="12.0" Freq3="25.0" Weight1="0.6" Weight2="0.5" Weight3="0.4" />
+	        <BlendedNoise Freq1="8.0" Freq2="16.0" Freq3="32.0" Weight1="0.2" Weight2="0.3" Weight3="0.5" />
 			<UVLevel0>3</UVLevel0>
 			<FractalLevel>3</FractalLevel>
 	    </Material>

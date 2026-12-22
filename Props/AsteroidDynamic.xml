@@ -1,0 +1,53 @@
+<ActorConfig>
+	<!-- A ring asteroid a ship pushed loose (CServerPhysics::_promoteAsteroids). The mesh and the sphere below are placeholders:
+	     the planet's asteroid field gives the real mesh, scale and convex hull per instance (CBodyComponent::m_asteroidShape).
+	     Spawned and despawned by the server only; it goes back to its static self out of sight (C_ASTEROID_RESTORE_*). -->
+	<Meta>
+		<ActorType>Prop</ActorType>
+	</Meta>
+	<CClientNodeComponent>
+		<Object Mesh="Celestial/Asteroids/SmallA01/SM_SmallA01" >
+			<RejectionSize>0.00001</RejectionSize>
+		</Object>
+	</CClientNodeComponent>
+	<CServerNodeComponent>
+		<TransformNode />
+	</CServerNodeComponent>
+	<CClientHullComponent>
+		<EmissiveIntensity>0.0</EmissiveIntensity>
+		<DyingExplosions>0</DyingExplosions>
+		<DeathExplosions>0</DeathExplosions>
+		<!-- rock: no blasts while hull-damaged or dying (a zero scale spawns none), no damage smoke, no contrail -->
+		<DyingExplosionsMode>false</DyingExplosionsMode>
+		<DyingEffectScale>0.0</DyingEffectScale>
+		<ShowDamageTrail>false</ShowDamageTrail>
+		<ShowContrail>false</ShowContrail>
+	</CClientHullComponent>
+	<CClientInterpolationComponent />
+	<CServerActorComponent>
+		<Name>Asteroid</Name>
+	</CServerActorComponent>
+	<CActorComponent>
+		<Indicator>None</Indicator>
+		<SurfaceType>Surface</SurfaceType>
+	</CActorComponent>
+	<CClientActorComponent>
+	</CClientActorComponent>
+	<CBodyComponent>
+		<PhysicsBody Type="Sphere" >
+			<Radius>0.01</Radius>
+			<Dynamic>true</Dynamic>
+			<Mass>1000.0</Mass>
+			<Bounce>0.1</Bounce>
+			<Friction>0.8</Friction>
+			<BounceVel>0.0005</BounceVel>
+			<Collisions>true</Collisions>
+		</PhysicsBody>
+	</CBodyComponent>
+	<CHullComponent>
+		<HitPoints>100000</HitPoints>
+		<DyingDuration>0.0</DyingDuration>
+		<DeathDuration>0.5</DeathDuration>
+		<DeathTiming>0.0</DeathTiming>
+	</CHullComponent>
+</ActorConfig>

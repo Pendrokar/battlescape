@@ -1,0 +1,58 @@
+<ActorConfig>
+	<!-- The player on foot. See Docs/Claude/Gameplay/Audit/AuditWalkOutsideMode.md.
+
+	     Deliberately the thinnest actor in the game, and every omission below is load-bearing:
+	       - no mesh, so there is nothing to draw even if it were streamed
+	       - no CServerSensorComponent, so checkIndicator rejects it and it appears on nobody's HUD
+	       - a near-zero NetworkSize, so checkActive never streams it to anyone but its owner
+	       - no hull and no shield, so it cannot be targeted, damaged or killed
+	     What it does have is a collision shape, because walking into things is the entire point.
+
+	     Note: this comment sits INSIDE the root. CXML::_buildTreeFromXML only skips comments among a node's
+	     children -- a comment before the root element is taken for a second root, and the whole file ends up
+	     one level deeper than every reader expects. -->
+	<Meta>
+		<!-- Its own type rather than Prop, so the walker is identified in O(1) from class metadata on both
+		     sides, and so the places that push props around -- explosion knockback, the debug spawners -- pass
+		     over it without needing a special case each. -->
+		<ActorType>Avatar</ActorType>
+		<PreloadDebug>true</PreloadDebug>
+	</Meta>
+	<CClientNodeComponent>
+		<TransformNode />
+	</CClientNodeComponent>
+	<CServerNodeComponent>
+		<TransformNode />
+	</CServerNodeComponent>
+	<CClientInterpolationComponent />
+	<CServerActorComponent>
+		<Name>Avatar</Name>
+		<!-- Streamed to its owner only: checkActive forces the viewed/controlled actor active, and this is far
+		     too small for the size-on-screen test to clear the threshold for anyone else. -->
+		<NetworkSize>0.00001</NetworkSize>
+	</CServerActorComponent>
+	<CActorComponent>
+		<!-- No <Indicator>: it defaults to None, which is what keeps the walker off every HUD -->
+		<SurfaceType>Metal</SurfaceType>
+	</CActorComponent>
+	<CClientActorComponent>
+	</CClientActorComponent>
+	<CBodyComponent>
+		<!-- A sphere, not a box: it has no orientation to tumble visibly, and it cannot snag on a mesh edge or
+		     wedge in a corner. The radius is set by the eye rather than by the feet -- the eye must sit INSIDE
+		     the shell or the camera pushes its face through hulls the body is still clear of -- so radius and
+		     CWalkController's C_WALK_EYE_HEIGHT are chosen together and sum to the walker's eye height.
+		     Friction is near zero because the walker is driven by setVelocity, so friction can only fight the
+		     drive. AutoDisable is left off (the default) so it is never put to rest and its contact list stays
+		     fresh, and BodyGroup is left at the default so it collides with hulls through their collision mesh
+		     rather than their box -- and stays out of TBodyGroup::Static, which is what every weapon and LOS
+		     ray cast filters on. -->
+		<PhysicsBody Type="Sphere" >
+			<Radius>0.00108</Radius>
+			<Mass>0.08</Mass>
+			<Bounce>0.0</Bounce>
+			<Friction>0.05</Friction>
+			<BounceVel>0.0005</BounceVel>
+		</PhysicsBody>
+	</CBodyComponent>
+</ActorConfig>

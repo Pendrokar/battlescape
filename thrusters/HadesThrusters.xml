@@ -4,7 +4,7 @@
 
     <Group ID="0" DeltaIntensity="5.0" AngAccFactor="1.0" >
 		<Range>1.5</Range>
-        <Light Intensity="1000000.0" Offset="0.00060" >
+        <Light Intensity="1000000.0" SourceRadius="0.001" Offset="0.00060" >
             <Color X="0.05" Y="0.3" Z="1.0" />
             <FadingSize Min="0.1" Max="0.2" />
         </Light>

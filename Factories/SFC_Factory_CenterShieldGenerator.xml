@@ -7,7 +7,7 @@
 		    <LOD Level="4" Mesh="Structures/SFC-Factory/SM_SFC_Factory_CenterShieldGenerator_Lod4" />
 		    <LOD Level="5" Mesh="Structures/SFC-Factory/SM_SFC_Factory_CenterShieldGenerator_Lod5" />
 		    <LOD Level="6" Mesh="Structures/SFC-Factory/SM_SFC_Factory_CenterShieldGenerator_Lod6" />
-		    <LODPower>0.5</LODPower>
+		    <LODPower>1.0</LODPower>
 			<RejectionSize>0.005</RejectionSize>
 
 		     <PhysicsBody Type="Mesh" >
@@ -19,6 +19,7 @@
 				<Name>Omni001</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<position x="-0.042291510850191116333" y="-0.55172163248062133789" z="0.17558819055557250977" Type="3dsMax"/>
 				<Cutoff>2048</Cutoff>
 			</Light>
@@ -27,6 +28,7 @@
 				<Name>Spot009</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<Innercone>43.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.016603721305727958679" y="-0.47858980298042297363" z="0.24404665827751159668" Type="3dsMax"/>
@@ -39,6 +41,7 @@
 				<Name>Spot008</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<Innercone>43.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.016587914898991584778" y="-0.47858989238739013672" z="0.24404665827751159668" Type="3dsMax"/>
@@ -51,6 +54,7 @@
 				<Name>Spot007</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<Innercone>43.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-7.9111077866400592029e-06" y="-0.44984507560729980469" z="0.24404665827751159668" Type="3dsMax"/>
@@ -63,6 +67,7 @@
 				<Name>Spot006</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<Innercone>43.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.057180158793926239014" y="-0.40830934047698974609" z="0.24404665827751159668" Type="3dsMax"/>
@@ -75,6 +80,7 @@
 				<Name>Omni002</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<position x="0.042238596826791763306" y="-0.55159848928451538086" z="0.17558819055557250977" Type="3dsMax"/>
 				<Cutoff>2048</Cutoff>
 			</Light>
@@ -83,6 +89,7 @@
 				<Name>Spot005</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<Innercone>43.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.023988574743270874023" y="-0.40830934047698974609" z="0.24404665827751159668" Type="3dsMax"/>
@@ -95,6 +102,7 @@
 				<Name>Spot004</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<Innercone>43.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.040584418922662734985" y="-0.37956449389457702637" z="0.24404665827751159668" Type="3dsMax"/>
@@ -107,6 +115,7 @@
 				<Name>Spot003</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<Innercone>43.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.023980656638741493225" y="-0.40829563140869140625" z="0.24404665827751159668" Type="3dsMax"/>
@@ -119,6 +128,7 @@
 				<Name>Spot002</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<Innercone>43.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.057172335684299468994" y="-0.40829563140869140625" z="0.24404665827751159668" Type="3dsMax"/>
@@ -131,6 +141,7 @@
 				<Name>Spot001</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<Innercone>43.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.040576454252004623413" y="-0.37955087423324584961" z="0.24404665827751159668" Type="3dsMax"/>
@@ -176,9 +187,9 @@
 			<ServerModule>
 				<CreditsReward>15</CreditsReward>
 				<OnDestroyedPopupText>Server_Destroyed_Module_Shields_Text_Self</OnDestroyedPopupText>
-				<DeathEffectName>EMPMissileExplosion</DeathEffectName>
+				<DeathEffectName>ModuleDeathShieldGeneratorSmall</DeathEffectName>
 				<DeathEffectScale>1.0</DeathEffectScale>
-				<DeathEffectOffset X="0" Y="0.5" Z="0" />
+				<DeathEffectOffset X="0" Y="0.18" Z="-0.4" />
 				<DeathShockwaveRange>0.25</DeathShockwaveRange>
 				<DeathShockwaveDamage>200.0</DeathShockwaveDamage>
 			</ServerModule>

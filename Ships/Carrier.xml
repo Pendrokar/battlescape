@@ -1,6 +1,7 @@
 <ActorConfig>
 	<Meta>
 		<ActorType>Ship</ActorType>
+		<SmogSolid>true</SmogSolid>
 		<IsCapShip>true</IsCapShip>
 		<SpawnType>Carrier</SpawnType>
 		<IsPlayerSpawnable>true</IsPlayerSpawnable>
@@ -13,6 +14,7 @@
 		<WorldBoxSize X="1.14701" Y="0.375646" Z="2.216075" />
 		<MaxSpawnedInGame>4</MaxSpawnedInGame>
 		<IndicatorCornerClassID>3</IndicatorCornerClassID>
+		<PreloadDebug>true</PreloadDebug>
 	</Meta>
 	<CClientNodeComponent>
         <Object Mesh="Ships/SFC-Carrier/SM_SFC_Carrier_LT_Lod0" >
@@ -35,6 +37,7 @@
 				<Name>Spot024</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.098879732191562652588" y="0.30004444718360900879" z="0.079559050500392913818" Type="3dsMax"/>
@@ -47,6 +50,7 @@
 				<Name>Spot023</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.071121498942375183105" y="0.36057358980178833008" z="0.084714047610759735107" Type="3dsMax"/>
@@ -59,6 +63,7 @@
 				<Name>Spot022</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.069632716476917266846" y="0.42115983366966247559" z="0.078651033341884613037" Type="3dsMax"/>
@@ -71,6 +76,7 @@
 				<Name>Spot021</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.070244006812572479248" y="0.48085457086563110352" z="0.07443904876708984375" Type="3dsMax"/>
@@ -83,6 +89,7 @@
 				<Name>Spot020</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.34452810883522033691" y="0.00012662951485253870487" z="0.1329450756311416626" Type="3dsMax"/>
@@ -95,6 +102,7 @@
 				<Name>Spot019</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.34752795100212097168" y="-0.08245458453893661499" z="0.13591103255748748779" Type="3dsMax"/>
@@ -107,6 +115,7 @@
 				<Name>Spot018</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.34452825784683227539" y="0.00012665275426115840673" z="-0.13294455409049987793" Type="3dsMax"/>
@@ -119,6 +128,7 @@
 				<Name>Spot017</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.34752807021141052246" y="-0.082454554736614227295" z="-0.13591064512729644775" Type="3dsMax"/>
@@ -131,6 +141,7 @@
 				<Name>Spot016</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.098879761993885040283" y="0.30004444718360900879" z="-0.079558908939361572266" Type="3dsMax"/>
@@ -143,6 +154,7 @@
 				<Name>Spot015</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.071121528744697570801" y="0.36057358980178833008" z="-0.084713920950889587402" Type="3dsMax"/>
@@ -155,6 +167,7 @@
 				<Name>Spot014</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.069632746279239654541" y="0.42115983366966247559" z="-0.078650534152984619141" Type="3dsMax"/>
@@ -167,6 +180,7 @@
 				<Name>Spot013</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="0.070244006812572479248" y="0.48085457086563110352" z="-0.074438638985157012939" Type="3dsMax"/>
@@ -179,6 +193,7 @@
 				<Name>Omni044</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.25318428874015808105" y="-1.0165836811065673828" z="0.06745494157075881958" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -187,6 +202,7 @@
 				<Name>Omni043</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.074211940169334411621" y="0.27612707018852233887" z="0.096098028123378753662" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -195,6 +211,7 @@
 				<Name>Omni042</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.24499537050724029541" y="0.76876175403594970703" z="0.072688095271587371826" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -203,6 +220,7 @@
 				<Name>Omni041</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.24499531090259552002" y="0.55163633823394775391" z="0.072688095271587371826" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -211,6 +229,7 @@
 				<Name>Omni040</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.27812483906745910645" y="0.21523320674896240234" z="0.078844055533409118652" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -219,6 +238,7 @@
 				<Name>Omni039</Name>
 				<Color X="1.0" Y="0.176471" Z="0.176471" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.35582253336906433105" y="0.91555738449096679688" z="1.337682675739415572e-07" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -227,6 +247,7 @@
 				<Name>Omni038</Name>
 				<Color X="1.0" Y="0.176471" Z="0.176471" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.35676056146621704102" y="0.81434148550033569336" z="1.2506133373335615033e-07" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -235,6 +256,7 @@
 				<Name>Omni037</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.44383308291435241699" y="0.071547336876392364502" z="0.053985077887773513794" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -243,6 +265,7 @@
 				<Name>Omni036</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.44383308291435241699" y="0.071547336876392364502" z="-0.053984820842742919922" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -251,6 +274,7 @@
 				<Name>Omni035</Name>
 				<Color X="1.0" Y="0.176471" Z="0.176471" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.38278448581695556641" y="-0.44914919137954711914" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -259,6 +283,7 @@
 				<Name>Omni034</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.31811869144439697266" y="-0.63641005754470825195" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -267,6 +292,7 @@
 				<Name>Omni033</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.25318428874015808105" y="-1.0165836811065673828" z="-0.067454911768436431885" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -275,6 +301,7 @@
 				<Name>Omni030</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.24499537050724029541" y="0.76876175403594970703" z="-0.072688326239585876465" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -283,6 +310,7 @@
 				<Name>Omni029</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.24499537050724029541" y="0.55163633823394775391" z="-0.072688326239585876465" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -291,6 +319,7 @@
 				<Name>Omni028</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.27812483906745910645" y="0.21523323655128479004" z="-0.078844152390956878662" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -299,6 +328,7 @@
 				<Name>Omni027</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.074211969971656799316" y="0.27612707018852233887" z="-0.096098303794860839844" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -307,6 +337,7 @@
 				<Name>Spot012</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.098879702389240264893" y="0.30004444718360900879" z="-0.079558998346328735352" Type="3dsMax"/>
@@ -319,6 +350,7 @@
 				<Name>Spot011</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.071121454238891601563" y="0.36057358980178833008" z="-0.084714002907276153564" Type="3dsMax"/>
@@ -331,6 +363,7 @@
 				<Name>Spot010</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.069632656872272491455" y="0.42115983366966247559" z="-0.078651003539562225342" Type="3dsMax"/>
@@ -343,6 +376,7 @@
 				<Name>Spot009</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.070243917405605316162" y="0.48085457086563110352" z="-0.074439004063606262207" Type="3dsMax"/>
@@ -355,6 +389,7 @@
 				<Name>Omni026</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.20412205159664154053" y="-0.0049551394768059253693" z="-0.15451401472091674805" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -363,6 +398,7 @@
 				<Name>Omni024</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.084941409528255462646" y="-0.5348065495491027832" z="-0.12350300699472427368" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -371,6 +407,7 @@
 				<Name>Omni023</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.084537647664546966553" y="-0.5348065495491027832" z="-0.12350300699472427368" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -379,6 +416,7 @@
 				<Name>Omni022</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.25318446755409240723" y="-1.0165836811065673828" z="-0.067455008625984191895" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -387,6 +425,7 @@
 				<Name>Omni021</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.074211910367012023926" y="0.27612707018852233887" z="-0.096097998321056365967" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -395,6 +434,7 @@
 				<Name>Omni020</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.24499525129795074463" y="0.76876175403594970703" z="-0.07268800586462020874" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -403,6 +443,7 @@
 				<Name>Omni019</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.24499525129795074463" y="0.55163633823394775391" z="-0.07268800586462020874" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -411,6 +452,7 @@
 				<Name>Omni018</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.27812477946281433105" y="0.21523326635360717773" z="-0.078843995928764343262" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -419,6 +461,7 @@
 				<Name>Omni017</Name>
 				<Color X="0.721569" Y="0.870588" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0" y="-0.40000000596046447754" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -427,6 +470,7 @@
 				<Name>Omni016</Name>
 				<Color X="0.721569" Y="0.870588" Z="1.0" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0" y="0.59999996423721313477" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -435,6 +479,7 @@
 				<Name>Omni015</Name>
 				<Color X="1.0" Y="0.176471" Z="0.176471" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.35582235455513000488" y="0.91555750370025634766" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -443,6 +488,7 @@
 				<Name>Omni014</Name>
 				<Color X="1.0" Y="0.176471" Z="0.176471" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.35676044225692749023" y="0.81434160470962524414" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -451,6 +497,7 @@
 				<Name>Spot008</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.3445281982421875" y="0.00012670135765802115202" z="-0.13294501602649688721" Type="3dsMax"/>
@@ -463,6 +510,7 @@
 				<Name>Spot007</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.34752801060676574707" y="-0.082454510033130645752" z="-0.1359110027551651001" Type="3dsMax"/>
@@ -475,6 +523,7 @@
 				<Name>Omni013</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.44383308291435241699" y="0.07154741138219833374" z="-0.053985003381967544556" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -483,6 +532,7 @@
 				<Name>Omni012</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.44383308291435241699" y="0.07154741138219833374" z="0.05398489534854888916" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -491,6 +541,7 @@
 				<Name>Spot006</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.3445281982421875" y="0.00012670135765802115202" z="0.13294461369514465332" Type="3dsMax"/>
@@ -503,6 +554,7 @@
 				<Name>Spot005</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.34752801060676574707" y="-0.082454510033130645752" z="0.13591070473194122314" Type="3dsMax"/>
@@ -515,6 +567,7 @@
 				<Name>Omni011</Name>
 				<Color X="1.0" Y="0.176471" Z="0.176471" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.3827845454216003418" y="-0.44914913177490234375" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -523,6 +576,7 @@
 				<Name>Omni010</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.31811881065368652344" y="-0.63641005754470825195" z="0" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -531,6 +585,7 @@
 				<Name>Omni009</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.25318446755409240723" y="-1.0165836811065673828" z="0.067454852163791656494" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -539,6 +594,7 @@
 				<Name>Omni008</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="0.084941409528255462646" y="-0.5348065495491027832" z="0.12350282073020935059" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -547,6 +603,7 @@
 				<Name>Omni007</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.084537647664546966553" y="-0.5348065495491027832" z="0.12350282073020935059" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -555,6 +612,7 @@
 				<Name>Omni006</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.2185344994068145752" y="-0.28455716371536254883" z="0.13567563891410827637" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -563,6 +621,7 @@
 				<Name>Omni005</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.2185344994068145752" y="-0.46565866470336914063" z="0.13769705593585968018" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -571,6 +630,7 @@
 				<Name>Spot004</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.098879702389240264893" y="0.30004444718360900879" z="0.079558953642845153809" Type="3dsMax"/>
@@ -583,6 +643,7 @@
 				<Name>Spot003</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.071121454238891601563" y="0.36057358980178833008" z="0.19097763299942016602" Type="3dsMax"/>
@@ -595,6 +656,7 @@
 				<Name>Spot002</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.069632656872272491455" y="0.42115983366966247559" z="0.078650563955307006836" Type="3dsMax"/>
@@ -607,6 +669,7 @@
 				<Name>Spot001</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.013</SourceRadius>
 				<Innercone>25.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.070243917405605316162" y="0.48085457086563110352" z="0.074438683688640594482" Type="3dsMax"/>
@@ -619,6 +682,7 @@
 				<Name>Omni004</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.24499525129795074463" y="0.76876175403594970703" z="0.072688415646553039551" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -627,6 +691,7 @@
 				<Name>Omni003</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.24499525129795074463" y="0.55163633823394775391" z="0.072688415646553039551" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -635,6 +700,7 @@
 				<Name>Omni002</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.27812477946281433105" y="0.21523326635360717773" z="0.078844211995601654053" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -643,6 +709,7 @@
 				<Name>Omni001</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.004</SourceRadius>
 				<position x="-0.074211910367012023926" y="0.27612707018852233887" z="0.096098333597183227539" Type="3dsMax"/>
 				<Cutoff>1024</Cutoff>
 			</Light>
@@ -747,6 +814,7 @@
         <EmissiveIntensity>50000.0</EmissiveIntensity>
 		<ThrustersEmissiveScale>5.0</ThrustersEmissiveScale>
 
+		<DeathCameraDistScale>1.3</DeathCameraDistScale>
 		<DyingExplosions>100</DyingExplosions>
 		<DyingEffect>DyingExplosion</DyingEffect>
 		<DyingEffectScale>1.50</DyingEffectScale>
@@ -769,7 +837,7 @@
 		<DeathEffectRange>400.0</DeathEffectRange>
 		<DeathEffectLocalSpace>true</DeathEffectLocalSpace>
 
-		<ShrapnelCount>30</ShrapnelCount>
+		<ShrapnelCount>28</ShrapnelCount>
 		<ShrapnelEffect>ShrapnelBig</ShrapnelEffect>
 		<ShrapnelEffectScale>3.5</ShrapnelEffectScale>
 		<ShrapnelEffectDelay>6.0</ShrapnelEffectDelay>
@@ -831,18 +899,12 @@
 		<SurfaceType>Metal</SurfaceType>
 	</CActorComponent>
 	<CBodyComponent>
-    	<PhysicsBody Type="Mesh" >
-			<CollisionFile>$Dev/Ships/SFC-Carrier/Collision/a8b477c3.insm</CollisionFile>
+    	<PhysicsBody Type="Convex" >
+			<CollisionFile>$Dev/Ships/SFC-Carrier/Collision/3420a72f.insm</CollisionFile>
 			<Dynamic>true</Dynamic>
             <Mass>82000.0</Mass>
             <Collisions>true</Collisions>
         </PhysicsBody>
-<!--     	<PhysicsBody Type="Box" >
-        	<SidesSize X="1.16533" Y="0.36359" Z="2.16519" />
-            <Offset X="0" Y="0" Z="-0.05475" />
-            <Mass>100000.0</Mass>
-            <Collisions>true</Collisions>
-        </PhysicsBody> -->
 		<HitMesh>
 			<CollisionFile>$Dev/Ships/SFC-Carrier/Collision/79bf60f0.insm</CollisionFile>
 			<SplitCost>0.05</SplitCost>
@@ -873,11 +935,10 @@
 		<HitPoints>60000</HitPoints>
 		<DeathDuration>20.0</DeathDuration>
 		<DeathTiming>0.0</DeathTiming>
-		<KillCamTiming>4.0</KillCamTiming>
+		<KillCamTiming>11.0</KillCamTiming>
 		<DeathDebrisTiming>6.0</DeathDebrisTiming>
 		<DeathDebrisCount>0</DeathDebrisCount>
 		<DeathDebrisScale>20</DeathDebrisScale>
-		<MainDeathDebrisCount>1</MainDeathDebrisCount>
 		<MainDeathDebrisSpeedScale>1.0</MainDeathDebrisSpeedScale>
 		<MainDeathDebrisRotScale>1.0</MainDeathDebrisRotScale>
 		<MainDeathDebris X="-237.629" Z="564.192" Y="0">CarrierDebris1</MainDeathDebris>
@@ -891,6 +952,8 @@
 		<DeathXP>500</DeathXP>
 		<DragCoeffs X="0.00005" Y="0.015" /> <!-- .x = linear friction .y = angular friction -->
 		<DragAreas X="0.5" Y="0.2" Z="1" />
+		<!-- weathervane (CPlanetComponent::weathervaneTorque): Share of the rotation authority at CapSpeed in TestPlanet's sea-level air, 90 degrees off the flight path -->
+		<Weathervane Share="0.3" />
 		<ArmorPoints>4</ArmorPoints>
 
 		<Skin>

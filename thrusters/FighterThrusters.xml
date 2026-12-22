@@ -4,7 +4,7 @@
 
     <Group ID="0" DeltaIntensity="5.0" AngAccFactor="1.0" >
 		<Range>1.5</Range>
-        <Light Intensity="200000.0" Offset="0.00060" >
+        <Light Intensity="200000.0" SourceRadius="0.00045" Offset="0.00060" >
             <Color X="0.05" Y="0.3" Z="1.0" />
             <FadingSize Min="0.1" Max="0.2" />
         </Light>
@@ -13,7 +13,12 @@
 
     <Group ID="1" DeltaIntensity="5.0" AngAccFactor="1.0" >
 		<Range>0.8</Range>
-        <Light Intensity="50000.0" Offset="0.00100" >
+        <!-- Intensity also sets the light's reach: cutoff = sqrt(Intensity / MLQ), so cull = sqrt(I/MLQ - 1).
+             At 50000 that was 3.35 m, and the top/bottom jets sit 1 m outboard on a fuselage this small, so the
+             sphere swept back through the cockpit and lit its interior (these are unshadowed point lights).
+             8192 = 4096 * 2 puts the cull at exactly 1.00 m. The glow on the hull at the nozzle is barely
+             affected; only the metre-plus spill is gone. -->
+        <Light Intensity="8192.0" SourceRadius="0.00023" Offset="0.00100" >
             <Color X="0.77" Y="0.91" Z="1" />
             <FadingSize Min="0.1" Max="0.2" />
         </Light>

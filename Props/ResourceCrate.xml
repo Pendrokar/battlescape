@@ -1,6 +1,7 @@
 <ActorConfig>
 	<Meta>
 		<ActorType>Loot</ActorType>
+		<PreloadDebug>true</PreloadDebug>
 	</Meta>
 	<CClientNodeComponent>
         <Object Mesh="Props/ResupplyCrate/SM_ResupplyCrate_Lod0" >
@@ -52,19 +53,25 @@
         	<SidesSize X="0.020" Y="0.015" Z="0.026" />
             <Offset X="0" Y="0" Z="0" />
             <Mass>1.0</Mass>
-            <Bounce>0.0</Bounce>
-            <Friction>0.2</Friction>
+            <Bounce>0.1</Bounce>
+            <Friction>0.8</Friction>
+            <BounceVel>0.0005</BounceVel>
         </PhysicsBody>
 	</CBodyComponent>
 	<CHullComponent>
 		<HitPoints>200</HitPoints>
+		<!-- Drag defaults to zero, which left a crate falling through an atmosphere with no terminal velocity.
+		     Coefficients match the smallest debris class; the areas are uniform because a tumbling crate has no
+		     preferred face to the airflow. -->
+		<DragCoeffs X="0.06" Y="2" />
+		<DragAreas X="0.8" Y="0.8" Z="0.8" />
 		<DyingDuration>0.0</DyingDuration>
 		<DeathDuration>0.0</DeathDuration>
 		<DeathCredits>0</DeathCredits>
 	</CHullComponent>
 	<CServerCrateComponent>
 		<CrateType>Resources</CrateType>
-		<Amount>500</Amount>
+		<Amount>625</Amount>
 		<Lifetime>180.0</Lifetime>
 	</CServerCrateComponent>
 </ActorConfig>

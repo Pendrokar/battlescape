@@ -19,6 +19,7 @@
 				<Name>Omni002</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<position x="0" y="0.043749313801527023315" z="0.047396101057529449463" Type="3dsMax"/>
 				<Cutoff>1024.0</Cutoff>
 			</Light>
@@ -27,6 +28,7 @@
 				<Name>Omni001</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<position x="0" y="-0.044094737619161605835" z="0.047396101057529449463" Type="3dsMax"/>
 				<Cutoff>1024.0</Cutoff>
 			</Light>
@@ -79,6 +81,9 @@
 			<ServerModule>
 				<CreditsReward>40</CreditsReward>
 				<OnDestroyedPopupText>Server_Destroyed_Module_DefenseTower_Text_Self</OnDestroyedPopupText>
+				<DeathEffectName>ModuleDeathDefenseTower</DeathEffectName>
+				<DeathEffectScale>2.0</DeathEffectScale>
+				<DeathEffectOffset X="0" Y="0.15" Z="0" />
 			</ServerModule>
 		</TransformNode>
 	</Condition>

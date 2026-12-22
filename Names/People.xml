@@ -1,0 +1,307 @@
+<Names MixGiven="0.08">
+	<!-- People: given names and surnames per culture. Read by CServerNamePool; the reference implementation is
+	     Docs/Claude/Server/Scripts/NameGenPoC.py, which reads this same file. Lists are comma-separated; a
+	     "Male|Female" entry gives both forms. Weights are relative. -->
+	<Culture Name="Anglo" Weight="12" Donor="6">
+		<Given Gender="M">James, Thomas, Daniel, Samuel, Oliver, Henry, Jack, Ethan, Nathan, Owen, Liam, Connor, Callum, Aaron, Adam, Ryan, Lucas, Isaac, Caleb, Elliot, Reid, Marcus, Grant, Wesley, Dylan, Gavin, Declan, Rhys, Evan, Miles, Tobias, Simon, Harvey, Alfie, Rowan, Joel</Given>
+		<Given Gender="F">Emma, Olivia, Sophie, Grace, Chloe, Hannah, Emily, Charlotte, Amelia, Lucy, Isla, Ruby, Evie, Megan, Holly, Abigail, Claire, Rachel, Laura, Kate, Erin, Siobhan, Niamh, Fiona, Morgan, Harper, Paige, Maeve, Tessa, Naomi, Imogen, Freya, Bethany, Heather, Rosalind, Joanna</Given>
+		<Surnames Weight="4">Smith, Taylor, Walker, Wright, Turner, Parker, Cooper, Fletcher, Carter, Baker, Mason, Fisher, Hunter, Porter, Thatcher, Chandler, Sawyer, Webb, Harper, Barnes, Holt, Reeves, Blake, Hale, Cole, Grey, Lowe, Marsh, Pryce, Rhodes, Shaw, Stone, Wade, Ward, Wells, West, Young, Doyle, Quinn, Brennan, Gallagher, Kavanagh, Keane, Lynch, Malone, Nolan, Regan, Sheridan, Walsh, Morrison, Stewart, Campbell, Ross, Munro, Kerr, Boyd, Dunbar, Fraser, Hughes, Price, Evans, Griffiths, Lloyd, Powell, Vaughan, Rees, Robertson, Richardson, Watson, Dawson, Hudson, Jackson, Harrison, Paterson, Anderson, Gibson, Nelson, Wilson, Thompson, Dickson, Stevenson, Hodgson, Emerson, Ellison, McAllister, McKenna, MacLeod, McBride, MacKay, McGrath, MacKenzie, McCormack</Surnames>
+		<Compound Weight="3">
+			<Roots>Ash, Brad, Stan, Hart, Brom, Whit, Hal, Kings, Oak, Thorn, Ald, Crom, Hay, Lang, Nor, Pem, Red, Ship, Stock, Wal, Wes, Win, Hol, Pres, Rad, Shel, Bar, Brook, Col, Dun, Farn, Hemp, Mar, Ather, Brent, Cal, Dart, Elm, Fair, Glen, Kel, Lin, Mid, New, Rother, Salt, Tal, Wake, Wood, Ever, Hather, Pen, Sel, Hawks, Black, Broad, Chester, Cross, Ding, Gold, Hunting, Ling, Spring</Roots>
+			<Suffixes>ton, ley, ford, wood, field, well, by, ham, worth, more, wick, stead, bury, dale, brook, combe, hurst, low, gate, cott, mere, ridge, shaw, thorpe</Suffixes>
+		</Compound>
+	</Culture>
+	<Culture Name="German" Weight="7" Donor="1">
+		<Given Gender="M">Lukas, Felix, Jonas, Leon, Maximilian, Paul, Elias, Noah, Matthias, Stefan, Tobias, Florian, Sebastian, Julian, Moritz, Niklas, Jan, Fabian, Dominik, Kilian, Anton, Konrad, Lorenz, Benedikt, Raphael, Henrik, Johannes, Emil, Oskar, Theo, Friedrich, Werner</Given>
+		<Given Gender="F">Anna, Lena, Lea, Hannah, Sophie, Marie, Johanna, Katharina, Laura, Julia, Lisa, Clara, Emilia, Frieda, Greta, Ida, Mathilda, Paula, Theresa, Charlotte, Helena, Sabine, Anja, Birgit, Franziska, Leonie, Miriam, Nele, Svenja, Wiebke, Ursula, Gisela</Given>
+		<Surnames Weight="4">Muller, Schmidt, Schneider, Fischer, Weber, Meyer, Wagner, Becker, Schulz, Hoffmann, Koch, Richter, Klein, Wolf, Schroder, Neumann, Schwarz, Zimmermann, Braun, Kruger, Hofmann, Hartmann, Lange, Werner, Krause, Lehmann, Kohler, Maier, Huber, Kaiser, Fuchs, Peters, Lang, Scholz, Jung, Vogel, Friedrich, Keller, Gunther, Frank, Berger, Winkler, Roth, Beck, Lorenz, Baumann, Franke, Albrecht, Schuster, Ludwig, Bohm, Winter, Kraus, Schumacher, Kramer, Vogt, Stein, Jager, Otto, Sommer, Gross, Seidel, Heinrich, Brandt, Haas, Schreiber, Graf, Schulte, Dietrich, Ziegler, Kuhn, Pohl, Engel, Horn, Busch, Bergmann, Voigt, Sauer, Arnold, Wolff, Pfeiffer, Gruber, Pichler, Leitner, Egger, Brunner, Wimmer, Aigner</Surnames>
+		<Compound Weight="3">
+			<Roots>Adler, Stein, Rosen, Wald, Eisen, Linden, Hoch, Brand, Stahl, Kirch, Hof, Wein, Muhl, Schon, Kron, Gold, Silber, Falken, Lichten, Schwarz, Weiss, Grun, Roth, Kalt, Eich, Birken, Tann, Ehren, Frei, Hohen, Stern, Sonnen, Blum, Morgen, Wies, Buch, Hirsch, Fels, Brun, Stolz, Feuer, Wasser, Winter, Sommer, Kessel, Hammer</Roots>
+			<Suffixes>berg, stein, feld, mann, bach, dorf, hof, burg, thal, heim, wald, hausen, bauer, ner, egger, huber, inger, brunner, hardt, stadt, rieder, eck, lehner</Suffixes>
+		</Compound>
+		<Forbid RootEnds="er" Suffixes="ner,egger,inger,eck" />
+		<Forbid RootEnds="en" Suffixes="ner,egger,inger,eck,lehner" />
+		<Forbid RootEnds="ch,ck" Suffixes="ner,eck" />
+	</Culture>
+	<Culture Name="Dutch" Weight="3">
+		<Given Gender="M">Daan, Sem, Lucas, Milan, Bram, Thijs, Ruben, Jesse, Stijn, Joris, Pieter, Maarten, Wouter, Koen, Jeroen, Niels, Sander, Bas, Floris, Gijs, Hidde, Jelle, Rik, Tijmen</Given>
+		<Given Gender="F">Emma, Julia, Sanne, Lotte, Femke, Anouk, Fleur, Noor, Roos, Lieke, Eva, Iris, Maud, Saskia, Ilse, Marieke, Esmee, Isa, Tess, Floor, Jet, Merel, Nienke, Wies</Given>
+		<Surnames Weight="4">Jansen, Bakker, Visser, Smit, Meijer, Mulder, Bos, Vos, Peters, Hendriks, Dekker, Brouwer, Dijkstra, Smits, Kuiper, Vermeulen, Willems, Verhoeven, Kramer, Maas, Hoekstra, Koster, Prins, Blom, Huisman, Peeters, Janssens, Maes, Wouters, Goossens, Claes, Mertens, de Vries, de Jong, de Boer, de Groot, de Graaf, de Bruijn, de Wit, de Haan, de Lange, de Vos, de Ruiter, de Klerk, de Leeuw, de Wolf, de Kok, van Dijk, van Dam, van Leeuwen, van Beek, van Vliet, van Rijn, van Doorn, van Houten, van Wijk, van Loon, van Dongen, van Oosten, van Rooij, van Gils, van Os, van Veen, van Zanten, van Buren, van Essen, van Laar, van der Berg, van der Meer, van der Veen, van der Linden, van der Wal, van der Heijden, van der Laan, van der Velde, van der Werf, van der Horst, van der Kamp, van der Molen, van der Plas, van der Zee, van der Sluis, van der Pol, van den Bosch, van den Broek, van den Heuvel, van den Hoek, van den Brink, van den Akker</Surnames>
+		<Compound Weight="2" Particle="van">
+			<Roots>Ooster, Wester, Noord, Zuid, Hoog, Ouden, Nieuwen, Groen, Rozen, Hazel, Eiken, Berken, Zand, Kruis, Linde, Brede, Holle, Steen, Mole, Water</Roots>
+			<Suffixes>hout, veen, dijk, dam, horst, hoven, broek, beek, berg, wijk, kamp, huizen, burg, donk, velde, laar</Suffixes>
+		</Compound>
+	</Culture>
+	<Culture Name="French" Weight="7" Donor="1">
+		<Given Gender="M">Louis, Gabriel, Arthur, Jules, Hugo, Raphael, Leo, Adam, Theo, Nathan, Mathis, Antoine, Julien, Nicolas, Guillaume, Maxime, Etienne, Benoit, Remi, Olivier, Baptiste, Clement, Florian, Mathieu, Quentin, Romain, Thibault, Yann, Pierre, Lucien, Gaspard, Anatole</Given>
+		<Given Gender="F">Louise, Alice, Chloe, Ines, Lea, Manon, Camille, Juliette, Margaux, Pauline, Celine, Amelie, Elodie, Clemence, Mathilde, Oceane, Solene, Maelle, Anais, Noemie, Aurelie, Coralie, Gaelle, Helene, Isabelle, Laure, Marion, Sandrine, Victoire, Zoe, Apolline, Capucine</Given>
+		<Surnames Weight="4">Martin, Bernard, Robert, Richard, Petit, Durand, Leroy, Moreau, Laurent, Lefebvre, Michel, David, Bertrand, Roux, Vincent, Fournier, Morel, Girard, Andre, Mercier, Lambert, Bonnet, Francois, Garnier, Faure, Rousseau, Blanc, Guerin, Henry, Roussel, Perrin, Morin, Gauthier, Fontaine, Chevalier, Robin, Masson, Gerard, Boyer, Denis, Joly, Gautier, Roger, Roche, Roy, Noel, Meunier, Marchand, Blanchard, Barbier, Brun, Dumas, Brunet, Colin, Renard, Arnaud, Rolland, Caron, Aubert, Giraud, Vidal, Bourgeois, Renaud, Picard, Gaillard, Fabre, Hubert, Guillot, Riviere, Rey, Moulin, Berger, Menard, Fleury, Deschamps, Carpentier, Maillard, Marchal, Aubry, Vasseur, Renault, Jacquet, Collet, Prevost, Poirier, Charpentier, Royer, Huet, Baron, Pons, Carre, Breton, Remy, Perrot, Guyot, Barre, Marty, Cousin</Surnames>
+		<Compound Weight="1" Prefix="Du">
+			<Suffixes>bois, pont, mont, val, puis, champ, four, pre, moulin, fresne, lac, bourg, rocher, chesne, breuil, plessis, bosc, pin, tertre, verger</Suffixes>
+		</Compound>
+		<Compound Weight="1" Prefix="Le">
+			<Suffixes>blanc, brun, noir, grand, clerc, maire, roux, fevre, gall, moine, comte, duc, marchand, breton, goff, bihan, guen, page, sage, gros, beau, bon, fort</Suffixes>
+		</Compound>
+		<Compound Weight="1" Prefix="La">
+			<Suffixes>fontaine, roche, croix, garde, forge, grange, riviere, motte, haye, salle, tour, plante, borde, pierre, vallee</Suffixes>
+		</Compound>
+		<Compound Weight="2">
+			<Roots>Bern, Blanch, Bouch, Char, Chev, Coll, Cour, Dur, Fav, Garn, Gaut, Gir, Guill, Jacqu, Marc, Mich, Mor, Pich, Rich, Rob, Roch, Sauv, Tess, Vall, Bat, Bouv, Cham, Cress, Gren, Lam, Mart, Pan, Rag, Renn, Sav, Ten, Brat, Moss</Roots>
+			<Suffixes>ard, ier, eau, ot, et, in, on, and, aud, ault, ais, elin, ouin</Suffixes>
+		</Compound>
+	</Culture>
+	<Culture Name="Italian" Weight="6" Donor="1">
+		<Given Gender="M">Leonardo, Francesco, Alessandro, Lorenzo, Mattia, Andrea, Gabriele, Riccardo, Tommaso, Edoardo, Matteo, Giuseppe, Antonio, Marco, Luca, Davide, Stefano, Simone, Federico, Nicola, Paolo, Pietro, Emanuele, Giacomo, Salvatore, Vincenzo, Fabio, Dario, Enrico, Massimo</Given>
+		<Given Gender="F">Sofia, Giulia, Aurora, Alice, Ginevra, Emma, Giorgia, Beatrice, Chiara, Francesca, Martina, Sara, Elena, Valentina, Alessia, Federica, Silvia, Paola, Roberta, Serena, Ilaria, Camilla, Arianna, Bianca, Carlotta, Noemi, Viola, Lucia, Marta, Rebecca</Given>
+		<Surnames Weight="3">Rossi, Russo, Ferrari, Esposito, Bianchi, Romano, Colombo, Ricci, Marino, Greco, Bruno, Gallo, Conti, De Luca, Mancini, Costa, Giordano, Rizzo, Lombardi, Moretti, Barbieri, Fontana, Santoro, Mariani, Rinaldi, Caruso, Ferrara, Galli, Martini, Leone, Longo, Gentile, Martinelli, Vitale, Lombardo, Serra, Coppola, De Santis, D'Angelo, Marchetti, Parisi, Villa, Conte, Ferraro, Ferri, Fabbri, Bianco, Marini, Grasso, Valentini, Messina, Sala, De Angelis, Gatti, Pellegrini, Palumbo, Sanna, Farina, Rizzi, Monti, Cattaneo, Morelli, Amato, Silvestri, Mazza, Testa, Grassi, Pellegrino, Carbone, Giuliani, Benedetti, Barone, Rossetti, Caputo, Montanari, Guerra, Palmieri, Bernardi, Martino, Fiore, De Rosa, Ferretti, Bellini, Basile, Riva, Donati, Piras, Vitali, Battaglia, Sartori, Neri, Costantini, Milani, Pagano, Sorrentino, D'Amico, Orlando, Negri</Surnames>
+		<Compound Weight="3">
+			<Roots>Bell, Bianc, Bon, Brun, Cald, Capp, Castell, Cav, Cerr, Col, Cont, Cors, Fabbr, Falc, Ferr, Font, Gall, Gatt, Giord, Grass, Lanz, Lomb, Lup, Manc, March, Mar, Mart, Mazz, Mont, Mor, Negr, Orl, Pagan, Pell, Picc, Pier, Pin, Ross, Sal, Sant, Serr, Silv, Spin, Ton, Vall, Vent, Vill, Zan, Bott, Cann, Carl, Croc, Feder, Guid, Lucc, Nard, Rom, Sacc, Tass, Vacc, Barb, Bert, Cast, Donat, Franc, Marc, Ottav, Rinald</Roots>
+			<Suffixes>i, elli, etti, ini, one, ucci, ato, ardi, otti, azzi, esi, ieri, oni, ello, ino, ari, uzzi, acci, ero, asso</Suffixes>
+		</Compound>
+		<Forbid RootEnds="ll,rr,zz,cc,tt" Suffixes="elli,etti,otti,azzi,uzzi,acci,asso" />
+		<Forbid RootEnds="z" Suffixes="azzi,uzzi" />
+		<Junction RootEnds="c" SuffixStarts="e,i" Replace="ch" />
+		<Junction RootEnds="g" SuffixStarts="e,i" Replace="gh" />
+	</Culture>
+	<Culture Name="Hispanic" Weight="10" Donor="2" Double="0.45">
+		<Given Gender="M">Mateo, Santiago, Sebastian, Diego, Alejandro, Javier, Carlos, Miguel, Pablo, Alvaro, Adrian, Manuel, Sergio, Jorge, Andres, Emilio, Rafael, Joaquin, Tomas, Ignacio, Rodrigo, Gonzalo, Esteban, Felipe, Ramon, Marcos, Nicolas, Julian, Eduardo, Alonso, Cristobal, Hector, Ruben, Mauricio</Given>
+		<Given Gender="F">Lucia, Sofia, Martina, Valentina, Camila, Isabella, Paula, Elena, Carmen, Daniela, Alba, Julia, Noa, Marina, Ximena, Valeria, Mariana, Gabriela, Natalia, Adriana, Beatriz, Rocio, Pilar, Esperanza, Graciela, Lorena, Paloma, Veronica, Catalina, Renata, Alejandra, Mercedes, Nuria, Montserrat</Given>
+		<Surnames Weight="6">Garcia, Rodriguez, Gonzalez, Fernandez, Lopez, Martinez, Sanchez, Perez, Gomez, Martin, Jimenez, Ruiz, Hernandez, Diaz, Moreno, Alvarez, Munoz, Romero, Alonso, Gutierrez, Navarro, Torres, Dominguez, Vazquez, Ramos, Gil, Ramirez, Serrano, Blanco, Suarez, Molina, Morales, Ortega, Delgado, Castro, Ortiz, Rubio, Marin, Sanz, Nunez, Iglesias, Medina, Garrido, Cortes, Castillo, Santos, Lozano, Guerrero, Cano, Prieto, Mendez, Cruz, Calvo, Gallego, Vidal, Leon, Marquez, Herrera, Pena, Flores, Cabrera, Campos, Vega, Fuentes, Carrasco, Diez, Caballero, Reyes, Nieto, Aguilar, Pascual, Santana, Herrero, Montero, Hidalgo, Gimenez, Ibanez, Ferrer, Duran, Benitez, Mora, Vicente, Vargas, Arias, Carmona, Crespo, Roman, Pastor, Soto, Saez, Velasco, Moya, Soler, Parra, Bravo, Gallardo, Rojas, Pardo, Merino, Franco, Espinosa, Lara, Rivas, Rivera, Arroyo, Redondo, Camacho, Rey, Vera, Otero, Luque, Galan, Montes, Rios, Sierra, Segura, Carrillo, Soriano, Mendoza, Salazar, Figueroa, Valdez, Escobar, Paredes, Quintero, Villegas, Zamora, Beltran, Barrios, Acosta, Aguirre, Echeverria, Ochoa, Olmedo, Salinas, Uribe, Zapata, Ybarra</Surnames>
+		<Compound Weight="1" Particle="de la">
+			<Suffixes>Cruz, Vega, Torre, Fuente, Rosa, Pena, Serna, Paz, Sierra, Mata, Hoz, Garza, Cuesta, Llave</Suffixes>
+		</Compound>
+		<Compound Weight="1" Particle="del">
+			<Suffixes>Rio, Campo, Valle, Castillo, Monte, Pino, Toro, Olmo, Real, Pozo, Prado, Moral, Arco, Mar, Hierro</Suffixes>
+		</Compound>
+		<Surnames Weight="1">Villanueva, Villalobos, Villafranca, Villaverde, Villamayor, Villarreal, Villalba, Villasenor, Montenegro, Montesinos, Montealegre, Monteverde, Montemayor, Valdivia, Bustamante, Santamaria, Casanova, Buenaventura</Surnames>
+	</Culture>
+	<Culture Name="Lusophone" Weight="5" Double="0.4">
+		<Given Gender="M">Joao, Pedro, Tiago, Rafael, Gabriel, Lucas, Mateus, Rodrigo, Bruno, Diogo, Andre, Miguel, Gustavo, Leonardo, Thiago, Vinicius, Caio, Renato, Marcelo, Fabio, Henrique, Afonso, Duarte, Rui, Nuno, Otavio</Given>
+		<Given Gender="F">Ana, Beatriz, Mariana, Ines, Leonor, Carolina, Camila, Larissa, Juliana, Fernanda, Gabriela, Leticia, Bianca, Isabela, Luana, Tatiana, Renata, Vitoria, Clara, Helena, Raquel, Joana, Marta, Rita, Sofia, Yara</Given>
+		<Surnames Weight="5">Silva, Santos, Ferreira, Pereira, Oliveira, Costa, Rodrigues, Martins, Sousa, Fernandes, Goncalves, Gomes, Lopes, Marques, Alves, Almeida, Ribeiro, Pinto, Carvalho, Teixeira, Moreira, Correia, Mendes, Nunes, Soares, Vieira, Monteiro, Cardoso, Rocha, Neves, Coelho, Cruz, Cunha, Pires, Ramos, Reis, Simoes, Antunes, Matos, Fonseca, Machado, Araujo, Barbosa, Tavares, Lourenco, Castro, Figueiredo, Azevedo, Freitas, Barros, Brandao, Campos, Dias, Duarte, Esteves, Faria, Guerra, Lima, Macedo, Magalhaes, Miranda, Morais, Moura, Nogueira, Paiva, Queiroz, Rebelo, Sampaio, Valente, Vasconcelos, Bezerra, Cavalcanti, Guimaraes, Medeiros</Surnames>
+		<Surnames Weight="2">da Silva, da Costa, dos Santos, da Cunha, da Rocha, da Cruz, de Sousa, de Almeida, de Oliveira, da Fonseca, dos Reis, da Mota, de Castro, de Freitas, do Carmo, do Nascimento, da Luz, de Lima</Surnames>
+	</Culture>
+	<Culture Name="Greek" Weight="2">
+		<Given Gender="M">Giorgos, Dimitris, Konstantinos, Nikos, Yannis, Christos, Panagiotis, Vasilis, Kostas, Andreas, Alexandros, Stavros, Thanasis, Spyros, Manolis, Petros, Michalis, Stelios, Theodoros, Lefteris, Aris, Orestis</Given>
+		<Given Gender="F">Maria, Eleni, Katerina, Sofia, Georgia, Anna, Ioanna, Vasiliki, Despina, Dimitra, Christina, Angeliki, Eirini, Fotini, Athina, Zoe, Kalliopi, Stavroula, Myrto, Danae, Ariadne, Chrysa</Given>
+		<Surnames Weight="2">Papadopoulos, Pappas, Oikonomou, Georgiou, Karagiannis, Vlachos, Makris, Nikolaou, Athanasiou, Angelopoulos, Dimitriou, Konstantinou, Christodoulou, Economou, Lambrou, Samaras, Stathopoulos, Kouris, Galanis, Raptis</Surnames>
+		<Compound Weight="4">
+			<Roots>Papad, Georgi, Dimitr, Nikola, Konstantin, Christ, Vasil, Ioann, Pavl, Stavr, Panag, Theodor, Anton, Spyr, Mavr, Manol, Petr, Stephan, Kyriak, Alexandr, Karamal, Lefter, Makr, Tsak, Zachar, Andrian, Kallerg, Xanth</Roots>
+			<Suffixes>opoulos, idis, akis, adis, atos, ellis</Suffixes>
+		</Compound>
+		<Junction RootEnds="a" SuffixStarts="a" Replace="" />
+		<Feminine Ends="opoulos" Replace="opoulou" />
+		<Feminine Ends="idis" Replace="idou" />
+		<Feminine Ends="adis" Replace="adou" />
+		<Feminine Ends="akis" Replace="aki" />
+		<Feminine Ends="atos" Replace="atou" />
+		<Feminine Ends="ellis" Replace="elli" />
+		<Feminine Ends="nis" Replace="ni" />
+		<Feminine Ends="os" Replace="ou" />
+		<Feminine Ends="as" Replace="a" />
+		<Feminine Ends="is" Replace="i" />
+	</Culture>
+	<Culture Name="Nordic" Weight="5">
+		<Given Gender="M">Erik, Lars, Nils, Anders, Sven, Olav, Magnus, Gustav, Axel, Johan, Henrik, Emil, Oskar, Viktor, Mikkel, Rasmus, Frederik, Soren, Bjorn, Leif, Arne, Ivar, Knut, Stig, Rune, Ulf, Tor, Einar, Sigurd, Halvard</Given>
+		<Given Gender="F">Ingrid, Astrid, Freya, Sigrid, Linnea, Elsa, Maja, Ebba, Saga, Alva, Ida, Karin, Kristin, Hedda, Signe, Solveig, Liv, Tove, Siri, Maren, Nora, Thea, Ylva, Frida, Greta, Helga, Tuva, Vilde, Ronja, Ragnhild</Given>
+		<Compound Weight="3">
+			<Roots>Anders, Hans, Jens, Niels, Lars, Peder, Ole, Poul, Morten, Mikkel, Kristian, Jakob, Henrik, Erik, Halvor, Iver, Knud, Svend, Aksel, Karl, Johan, Nils, Olof, Per, Sven, Gustav, Petter, Bengt, Magnus, Jon, Ivar, Torben, Steffen, Frederik, Bjarne, Gunnar, Hakon, Ulrik, Einar, Arne</Roots>
+			<Suffixes>sen, sson</Suffixes>
+		</Compound>
+		<Compound Weight="3">
+			<Roots>Lind, Berg, Ek, Sjo, Strand, Holm, Dahl, Lund, Nord, Fors, Ask, Alm, Bjork, Gran, Sand, Sten, Wall, Ros, Asp, Lil, Ny, Sol, Ahl, Hag, Eng, Ljung, Mal, Sved, Wester, Oster, Soder, Norr, Blom, Hed, Kvarn, Rosen, Hall, Lo, Bla</Roots>
+			<Suffixes>berg, gren, lund, holm, qvist, strom, dahl, man, blad, stedt, vall, sten, mark, fors, by, gard, borg, ros, hall, ling</Suffixes>
+		</Compound>
+		<Surnames Weight="1">Berg, Dahl, Haugen, Hagen, Lund, Strand, Bakke, Moen, Aas, Solberg, Holm, Vik, Nygaard, Brekke, Eide, Lie, Fjeld, Rud, Hauge, Sandvik</Surnames>
+		<Forbid RootEnds="ll,ng" Suffixes="ling,lund,holm" />
+		<Junction RootEnds="s" SuffixStarts="s" Replace="" />
+	</Culture>
+	<Culture Name="Finnish" Weight="2">
+		<Given Gender="M">Mikko, Juha, Antti, Jukka, Timo, Matti, Pekka, Ville, Lauri, Eero, Aleksi, Onni, Eino, Vaino, Leevi, Veeti, Tapio, Kalle, Janne, Sami, Jari, Petri, Heikki, Olli, Niko</Given>
+		<Given Gender="F">Aino, Helmi, Eevi, Venla, Aada, Sanni, Pihla, Iida, Kaisa, Riikka, Minna, Satu, Tiina, Hanna, Sari, Noora, Elina, Anni, Maija, Outi, Leena, Hilla, Oona, Siiri, Veera</Given>
+		<Compound Weight="4">
+			<Roots>Virta, Korho, Niemi, Maki, Lehto, Saari, Salmi, Heino, Kinnu, Salo, Turu, Laiti, Tuomi, Ranta, Joki, Lahti, Aho, Koski, Jarvi, Heikki, Kivi, Metsa, Harju, Pelto, Vuori, Aalto, Leino, Suomi, Nurmi, Oja, Laakso, Hakka, Soini, Pulkki, Kauppi, Hyvo, Kettu, Mietti, Pitka, Hirvo, Karppi, Lampi, Hukka, Nyka, Paju</Roots>
+			<Suffixes>nen</Suffixes>
+		</Compound>
+		<Compound Weight="1">
+			<Roots>Matti, Hieta, Oja, Aho, Mikko, Antti, Heikki, Jussi, Paavo, Pelto, Uusita, Kalli</Roots>
+			<Suffixes>la</Suffixes>
+		</Compound>
+		<Surnames Weight="2">Laine, Niemi, Salo, Koski, Rinne, Halme, Laakso, Aalto, Vuori, Kallio, Nurmi, Lehto, Saari, Ranta, Harju, Kivi, Hamalainen, Savolainen, Karjalainen, Lindholm, Nordstrom, Lindqvist</Surnames>
+	</Culture>
+	<Culture Name="Russian" Weight="6">
+		<Given Gender="M">Alexei, Dmitri, Ivan, Mikhail, Nikolai, Sergei, Andrei, Pavel, Yuri, Viktor, Oleg, Konstantin, Artem, Maxim, Kirill, Roman, Anton, Denis, Egor, Ilya, Fyodor, Grigori, Leonid, Stanislav, Timur, Vadim, Vladislav, Yaroslav, Boris, Arkady</Given>
+		<Given Gender="F">Anastasia, Natalia, Olga, Tatiana, Irina, Ekaterina, Svetlana, Yelena, Anna, Maria, Daria, Polina, Ksenia, Alina, Sofia, Valeria, Veronika, Yulia, Marina, Galina, Lyudmila, Nadezhda, Vera, Larisa, Zhanna, Kira, Alisa, Milana, Vasilisa, Evgenia</Given>
+		<Compound Weight="5">
+			<Roots>Volk, Sokol, Orl, Bel, Grom, Kozl, Moroz, Novik, Petr, Ivan, Smirn, Kuznets, Pop, Zaits, Kotl, Bogdan, Tikhon, Karp, Sidor, Fedor, Gus, Tit, Makar, Zakhar, Semen, Egor, Stepan, Orekh, Voron, Zhuk, Kulik, Chern, Kryl, Byk, Vinograd, Rybak, Komar, Baran, Frol, Nazar, Gavril, Rodion, Trofim, Suvor, Kaban, Lapt</Roots>
+			<Suffixes>ov</Suffixes>
+		</Compound>
+		<Compound Weight="2">
+			<Roots>Vasili, Grigori, Serge, Andre, Yakovl, Lazar, Golub, Medved, Alekse, Nikola, Timofe, Matve, Afanasi, Koval, Pugach, Korol, Belya, Dement, Zinovi, Arsen, Kisel, Lebed, Sobol</Roots>
+			<Suffixes>ev</Suffixes>
+		</Compound>
+		<Compound Weight="2">
+			<Roots>Nikit, Fom, Kuzm, Zim, Belk, Borod, Lap, Mukh, Shishk, Utk, Galk, Sorok, Karpukh, Ilyush, Vasilk, Rogozh, Tyur, Lisits, Sinits, Golov</Roots>
+			<Suffixes>in</Suffixes>
+		</Compound>
+		<Feminine Ends="ov" Replace="ova" />
+		<Feminine Ends="ev" Replace="eva" />
+		<Feminine Ends="in" Replace="ina" />
+	</Culture>
+	<Culture Name="Ukrainian" Weight="3">
+		<Given Gender="M">Oleksandr, Andriy, Dmytro, Serhiy, Mykola, Taras, Bohdan, Yaroslav, Ostap, Vasyl, Yuriy, Ivan, Petro, Oleh, Maksym, Artem, Denys, Roman, Volodymyr, Vitaliy, Mykhailo, Stepan</Given>
+		<Given Gender="F">Olena, Oksana, Iryna, Nataliya, Kateryna, Yuliya, Svitlana, Halyna, Tetyana, Anastasiya, Mariya, Khrystyna, Solomiya, Zoryana, Lesya, Myroslava, Daryna, Yevheniya, Viktoriya, Nadiya, Ulyana, Bohdana</Given>
+		<Compound Weight="4">
+			<Roots>Koval, Bondar, Tkach, Kravch, Moroz, Petr, Savch, Rud, Levch, Pavl, Ivan, Fed, Taras, Ostap, Marchen, Lys, Hryts, Onyshch, Yarem, Dmytr, Mykhail, Symon, Oleks, Prokop, Yurch, Sydor, Stets</Roots>
+			<Suffixes>enko</Suffixes>
+		</Compound>
+		<Compound Weight="2">
+			<Roots>Koval, Polish, Yarosh, Semen, Stepan, Vasyl, Danyl, Andri, Kuzm, Mart, Oliy, Ivas, Prokop, Hnat, Fedor</Roots>
+			<Suffixes>chuk, yuk</Suffixes>
+		</Compound>
+		<Surnames Weight="1">Shevchuk, Melnyk, Boyko, Tkachuk, Oliynyk, Kovalenko, Bondar, Moroz, Kravets, Lytvyn, Zinchenko, Hrytsenko, Kostyuk, Horbach, Vovk, Kozak, Sokolyuk, Didenko</Surnames>
+		<Forbid Roots="Marchen" Suffixes="chuk,yuk" />
+		<Forbid RootNotEnds="n" Suffixes="yuk" />
+	</Culture>
+	<Culture Name="Polish" Weight="4">
+		<Given Gender="M">Jakub, Kacper, Szymon, Filip, Mateusz, Michal, Bartosz, Wojciech, Piotr, Tomasz, Krzysztof, Pawel, Marcin, Lukasz, Grzegorz, Adam, Dawid, Kamil, Maciej, Rafal, Karol, Jan, Stanislaw, Tadeusz, Zbigniew</Given>
+		<Given Gender="F">Zofia, Zuzanna, Julia, Maja, Hanna, Alicja, Aleksandra, Natalia, Wiktoria, Magdalena, Agnieszka, Katarzyna, Malgorzata, Joanna, Ewa, Monika, Karolina, Paulina, Justyna, Dorota, Beata, Weronika, Kinga, Marta, Iwona</Given>
+		<Compound Weight="4">
+			<Roots>Kowal, Lewandow, Jankow, Piotrow, Grabow, Wisniew, Dabrow, Zielin, Szyman, Kwiatkow, Wojciechow, Kamin, Sikor, Olszew, Jasin, Borkow, Nowakow, Wasilew, Tomaszew, Zalew, Malinow, Kozlow, Pawlow, Michalow, Ostrow, Sadow, Wilczyn, Rutkow, Baranow, Majew, Kalinow, Czaplin, Jablon, Sobolew, Gor</Roots>
+			<Suffixes>ski</Suffixes>
+		</Compound>
+		<Surnames Weight="3">Nowak, Wozniak, Kaczmarek, Krawczyk, Kowalczyk, Wojcik, Mazur, Dudek, Zajac, Pawlak, Walczak, Sikora, Baran, Wrobel, Krol, Wieczorek, Adamczyk, Stepien, Sobczak, Kubiak, Czarnecki, Zawadzki, Nowicki, Wysocki, Bielecki, Gorecki, Lewicki, Adamowicz, Sienkiewicz, Lukasiewicz, Jankiewicz, Stankiewicz, Wojtkiewicz, Szczepaniak, Jaworski, Michalak, Grabowski, Zielinski, Kaminski</Surnames>
+		<Feminine Ends="ki" Replace="ka" />
+	</Culture>
+	<Culture Name="Czech" Weight="2">
+		<Given Gender="M">Jakub, Jan, Tomas, Adam, Matej, Vojtech, Lukas, Ondrej, Filip, David, Petr, Martin, Jiri, Pavel, Michal, Josef, Marek, Radek, Stepan, Vaclav</Given>
+		<Given Gender="F">Tereza, Eliska, Anna, Adela, Natalie, Karolina, Kristyna, Barbora, Lucie, Veronika, Petra, Jana, Katerina, Hana, Lenka, Marketa, Zuzana, Klara, Simona, Alena</Given>
+		<Surnames Weight="1">Novak|Novakova, Svoboda|Svobodova, Novotny|Novotna, Dvorak|Dvorakova, Cerny|Cerna, Prochazka|Prochazkova, Kucera|Kucerova, Vesely|Vesela, Horak|Horakova, Nemec|Nemcova, Pokorny|Pokorna, Marek|Markova, Pospisil|Pospisilova, Hajek|Hajkova, Jelinek|Jelinkova, Kral|Kralova, Ruzicka|Ruzickova, Benes|Benesova, Fiala|Fialova, Sedlacek|Sedlackova, Dolezal|Dolezalova, Zeman|Zemanova, Kolar|Kolarova, Navratil|Navratilova, Cermak|Cermakova, Urban|Urbanova, Vanek|Vankova, Blazek|Blazkova, Kriz|Krizova, Kovar|Kovarova, Bartos|Bartosova, Vlcek|Vlckova, Polak|Polakova, Musil|Musilova, Kopecky|Kopecka, Simek|Simkova, Konecny|Konecna, Maly|Mala, Holub|Holubova, Stastny|Stastna</Surnames>
+	</Culture>
+	<Culture Name="Balkan" Weight="3">
+		<Given Gender="M">Luka, Marko, Nikola, Stefan, Filip, Lazar, Milos, Petar, Ivan, Dusan, Aleksandar, Vuk, Nemanja, Bogdan, Dragan, Goran, Zoran, Dejan, Mladen, Tomislav, Ante, Josip, Mirko, Stjepan, Branimir</Given>
+		<Given Gender="F">Ana, Milica, Jovana, Mila, Sara, Teodora, Marija, Katarina, Ivana, Jelena, Maja, Nina, Tamara, Vesna, Dragana, Snezana, Mirjana, Lana, Petra, Iva, Tea, Dunja, Nevena, Sanja, Zrinka</Given>
+		<Compound Weight="4">
+			<Roots>Jovan, Petr, Mark, Stojan, Pavl, Radovan, Stefan, Mil, Dragan, Bogdan, Vuk, Nikol, Lazar, Mihajl, Stank, Zivk, Rank, Jank, Mirk, Todor, Andrej, Matej, Obrad, Rad, Vasilj, Drag, Bog, Cvetk</Roots>
+			<Suffixes>ovic</Suffixes>
+		</Compound>
+		<Compound Weight="2">
+			<Roots>Nikol, Jur, Tod, Kovac, Horvat, Bab, Mar, Pav, Knezev, Tom, Luk, Mat, Grg, Petr, Vid, Rad, Sav, Kost, Il, Vukel, Blazev, Kovacev, Peris, Bos</Roots>
+			<Suffixes>ic</Suffixes>
+		</Compound>
+		<Surnames Weight="1">Djordjevic, Popovic, Novak, Horvat, Kovac, Vukovic, Kralj, Juric, Knezevic, Babic, Obradovic, Perisic, Radic, Savic, Kostic</Surnames>
+	</Culture>
+	<Culture Name="Hungarian" Weight="2">
+		<Given Gender="M">Bence, Mate, Levente, Balazs, Gergely, Zoltan, Laszlo, Adam, Daniel, David, Marton, Andras, Peter, Tamas, Istvan, Attila, Botond, Csaba, Gabor, Norbert</Given>
+		<Given Gender="F">Zsofia, Reka, Eszter, Anna, Dora, Katalin, Hanna, Lili, Luca, Petra, Boglarka, Fanni, Viktoria, Nora, Judit, Agnes, Ildiko, Krisztina, Timea, Szilvia</Given>
+		<Surnames Weight="1">Nagy, Kovacs, Toth, Szabo, Horvath, Varga, Kiss, Molnar, Nemeth, Farkas, Balogh, Papp, Takacs, Juhasz, Lakatos, Meszaros, Olah, Racz, Fekete, Szilagyi, Torok, Feher, Gal, Szucs, Kocsis, Pinter, Fodor, Szalai, Sipos, Magyar, Lukacs, Gulyas, Biro, Kiraly, Katona, Jakab, Soos, Fazekas, Kelemen, Antal, Vincze, Hegedus, Deak, Barta, Csizmadia, Szekely, Veres, Vass, Bodnar, Kertesz</Surnames>
+	</Culture>
+	<Culture Name="Japanese" Weight="5">
+		<Given Gender="M">Haruto, Yuto, Sota, Ren, Kaito, Riku, Hiroshi, Takeshi, Kenji, Daisuke, Shun, Kenta, Yuki, Ryota, Takumi, Sho, Kazuki, Naoki, Tatsuya, Shota, Hayato, Kosuke, Masato, Yusuke, Akira, Ryo, Jun, Taiga, Itsuki, Minato</Given>
+		<Given Gender="F">Yui, Aoi, Sakura, Hina, Mei, Yuna, Akari, Rin, Emi, Haruka, Nanami, Ayaka, Misaki, Kaori, Naomi, Yoko, Mio, Saki, Nana, Riko, Honoka, Asuka, Chihiro, Kana, Mai, Miyu, Natsuki, Rei, Shiori, Tomoko</Given>
+		<Surnames Weight="1">Sato, Suzuki, Ito, Kato, Saito, Endo, Ueno, Kondo, Goto, Abe, Ikeda, Ogawa, Kudo, Sakai, Mori, Hayashi, Kikuchi, Kaneko, Arai, Honda</Surnames>
+		<Compound Weight="4">
+			<Roots>Yama, Naka, Taka, Ta, Ishi, Kawa, Mori, Matsu, Ino, Ki, Oka, Kuro, Shira, Aki, Nishi, Kita, Hira, Iwa, Naga, Ya, Hoshi, Fuji, Kiku, Take, Kane, Mizu, Kami, Shimo, Sawa, Tsuru, Ara, Yoshi, Koba, Maru, Ichi, Sugi, Kura, Hashi, Tachi, Hori, Uchi, Kiri, Asa, Hama, Kuma, Nagi</Roots>
+			<Suffixes>moto, mura, da, ta, kawa, gawa, yama, hashi, bashi, no, saki, zaki, shima, jima, oka, mori, uchi, hara, bara, zawa, sawa, guchi, kubo, tani, ya, zono, numa, ike, ishi, tsuka, zuka, hata, bata, shita, ue, yashi, be, gaki, o</Suffixes>
+		</Compound>
+		<Forbid Roots="Ta,Ya,Ki" Suffixes="ta,ya,be,o,ue,ike" />
+		<Forbid Roots="Ki" Suffixes="ki,gi" />
+		<Forbid RootEnds="ka,ta,ya" Suffixes="ya,yashi" />
+		<StemEquiv Suffix="gawa" Stem="kawa" />
+		<StemEquiv Suffix="bashi" Stem="hashi" />
+		<StemEquiv Suffix="jima" Stem="shima" />
+		<StemEquiv Suffix="zaki" Stem="saki" />
+		<StemEquiv Suffix="da" Stem="ta" />
+		<StemEquiv Suffix="bara" Stem="hara" />
+		<StemEquiv Suffix="zawa" Stem="sawa" />
+		<StemEquiv Suffix="zuka" Stem="tsuka" />
+		<StemEquiv Suffix="bata" Stem="hata" />
+	</Culture>
+	<Culture Name="Chinese" Weight="8">
+		<GivenSyllables Single="0.3">
+			<First Gender="M">Wei, Jun, Hao, Yu, Ming, Lei, Jie, Tao, Chen, Bo, Kai, Yi, Ze, Rui, Hong, Zhi, Guo, Jian, Qiang, Peng, Long, Feng, Xuan, Han, Wen, Hua, Zi, Jia, Hao, Yong, Cheng, Tian, Xiang, Jin, Liang, Shen, Lin, Kang, Heng, Yang</First>
+			<First Gender="F">Xin, Yi, Mei, Jing, Yan, Xiu, Qing, Lan, Ying, Li, Xia, Ting, Yue, Shu, An, Hui, Ling, Fang, Min, Jia, Zi, Yu, Si, Wen, Lu, Qian, Xue, Lian, Na, Rou, Shan, Yun, Meng, Chun, Hua, Ning, Yao, Qi, Man, Xi</First>
+			<Second Gender="M">hao, yu, jun, ran, xuan, feng, wei, long, yang, hang, chen, yi, rui, tian, ming, kai, zhe, bin, xin, jie, han, lin, peng, hui, cheng, sheng, qiang, tao, bo, kang</Second>
+			<Second Gender="F">yi, han, xin, ting, yan, jing, hui, qi, xuan, yue, ning, lan, ling, mei, ying, wen, shan, yun, rou, xi, na, jia, fei, lu, ran, qing, xia, li, man, yao</Second>
+		</GivenSyllables>
+		<GivenBlock>Shenyang, Kaifeng, Hanyang, Lanzhou, Jinan</GivenBlock>
+		<Surnames Weight="1">Wang, Li, Zhang, Liu, Chen, Yang, Huang, Zhao, Wu, Zhou, Xu, Sun, Ma, Zhu, Hu, Guo, He, Lin, Luo, Gao, Zheng, Liang, Xie, Song, Tang, Han, Feng, Deng, Cao, Peng, Zeng, Xiao, Tian, Dong, Pan, Yuan, Cai, Jiang, Yu, Du, Ye, Cheng, Wei, Su, Lu, Ding, Ren, Shen, Yao, Jin, Tan, Zou, Qian, Fu, Kong, Bai, Mo, Qin, Shi, Xiong, Yin, Dai, Meng, Yan, Fang, Hou, Lei, Long, Duan, Hao, Shao, Wan, Qiu, Gu, Lai, Kang, Mao, Jia, Xia, Zhong, Ou, Tao, Hong, Nie, Wen, Gong</Surnames>
+	</Culture>
+	<Culture Name="Korean" Weight="3">
+		<GivenSyllables Single="0">
+			<First Gender="M">Min, Seo, Ji, Do, Jae, Sung, Hyun, Joon, Tae, Dong, Young, Sang, Woo, Jin, Jun, Kyung, Seung, Jung, Yoon, Ho, Chan, Gun, Hyuk, Won</First>
+			<First Gender="F">Seo, Ji, Ha, Ye, Hye, Eun, Soo, Yeon, Da, Yu, Chae, Min, Na, So, Yoon, Ga, Hee, Su, Mi, Jung, Ah, Bo, Se, Ye</First>
+			<Second Gender="M">jun, ho, woo, hoon, bin, seok, soo, hyun, jin, min, won, young, sung, ho, hwan, gyu, jae, tae, il, chul</Second>
+			<Second Gender="F">yeon, eun, jin, ah, rin, na, hee, young, ji, yun, kyung, ju, a, in, sol, bin, won, mi, ri, seo</Second>
+		</GivenSyllables>
+		<Surnames Weight="1">Kim, Lee, Park, Choi, Jung, Kang, Cho, Yoon, Jang, Lim, Han, Oh, Seo, Shin, Kwon, Hwang, Ahn, Song, Yoo, Hong, Jeon, Ko, Moon, Yang, Son, Bae, Baek, Heo, Nam, Shim, Noh, Ha, Kwak, Sung, Cha, Joo, Woo, Min, Ryu, Na, Jin, Ji, Chae, Won, Chun, Bang, Gong, Hyun</Surnames>
+	</Culture>
+	<Culture Name="Vietnamese" Weight="2">
+		<Given Gender="M">Minh, Anh, Huy, Khoa, Long, Nam, Phuc, Quang, Tuan, Duc, Bao, Hieu, Khang, Thanh, Trung, Vinh, Hung, Tam, Son, Dat</Given>
+		<Given Gender="F">Linh, Mai, Thao, Trang, Ngoc, Lan, Huong, Vy, Nhi, Hanh, Thu, Hoa, Yen, Chau, Phuong, Uyen, Diep, Quynh, Tien, Thuy</Given>
+		<Surnames Weight="1">Nguyen, Tran, Le, Pham, Hoang, Huynh, Phan, Vu, Vo, Dang, Bui, Do, Ho, Ngo, Duong, Ly, Truong, Dinh, Lam, Mai, Trinh, Cao, Luong, Ta</Surnames>
+	</Culture>
+	<Culture Name="SouthAsian" Weight="7">
+		<Given Gender="M">Arjun, Rohan, Vikram, Aditya, Rahul, Karan, Aarav, Vihaan, Ishaan, Kabir, Dev, Nikhil, Siddharth, Varun, Anil, Sanjay, Rajesh, Pranav, Harsh, Kunal, Manish, Amit, Tarun, Ravi, Suresh, Kiran, Naveen, Gaurav, Akash, Yash, Arnav, Dhruv</Given>
+		<Given Gender="F">Ananya, Priya, Diya, Aisha, Kavya, Meera, Neha, Riya, Saanvi, Aditi, Pooja, Shreya, Anika, Isha, Tara, Nisha, Divya, Lakshmi, Deepa, Sunita, Anjali, Kavita, Swati, Nandini, Radhika, Sneha, Pallavi, Aarti, Ishita, Maya, Zara, Roshni</Given>
+		<Surnames Weight="1">Sharma, Patel, Singh, Kumar, Gupta, Reddy, Rao, Iyer, Nair, Menon, Pillai, Das, Bose, Chatterjee, Banerjee, Mukherjee, Desai, Joshi, Kulkarni, Deshpande, Mehta, Shah, Kapoor, Malhotra, Chopra, Verma, Mishra, Pandey, Tiwari, Chauhan, Rathore, Bhatt, Naidu, Krishnan, Subramanian, Venkatesan, Agarwal, Bhatia, Sethi, Khanna, Saxena, Srivastava, Trivedi, Dubey, Yadav, Jain, Goswami, Ghosh, Sen, Dutta, Mitra, Sinha, Prasad, Chandra, Thakur, Gill, Sandhu, Dhillon, Sidhu, Grewal, Bajwa, Chaudhary, Rajan, Raman, Natarajan, Ramachandran, Balakrishnan, Gopalan, Hegde, Shetty, Kamath, Pai, Bhat, Nayak, Patil, Jadhav, Pawar, Shinde, Gaikwad, Chavan, Perera, Fernando, Silva, Jayasuriya, Wickramasinghe, Rahman, Hossain, Chowdhury, Qureshi, Siddiqui, Malik, Butt</Surnames>
+	</Culture>
+	<Culture Name="Arabic" Weight="5" Donor="1.5">
+		<Given Gender="M">Omar, Karim, Tariq, Yusuf, Samir, Nadim, Rami, Hassan, Idris, Faris, Zayd, Khalil, Malik, Nabil, Rashid, Sami, Walid, Amir, Bilal, Hamza, Ibrahim, Jamal, Kamal, Mahmoud, Mustafa, Nasser, Salim, Tarek, Yasin, Ziad</Given>
+		<Given Gender="F">Layla, Amira, Yasmin, Nadia, Samira, Rania, Dalia, Hana, Noor, Salma, Fatima, Mariam, Zainab, Huda, Lina, Maha, Reem, Sara, Yara, Dina, Farah, Jana, Lamia, Najwa, Rasha, Suha, Widad, Zahra, Aya, Leen</Given>
+		<Surnames Weight="3">Haddad, Khoury, Mansour, Nasser, Saleh, Hakim, Aziz, Qasim, Farouk, Karam, Habib, Hamdan, Issa, Jaber, Khalil, Najjar, Sabbagh, Said, Shami, Tamimi, Yassin, Zaidi, Abboud, Barakat, Darwish, Ghanem, Halabi, Hijazi, Kassab, Maalouf, Nassar, Rahal, Saad, Sayegh, Tannous, Zein, Awad, Bitar, Hadid, Khatib, Masri, Obeid, Qadri, Rizk, Salameh, Tahan</Surnames>
+		<Compound Weight="2" Particle="al-">
+			<Suffixes>Rashid, Amin, Hashimi, Masri, Sayed, Harbi, Otaibi, Qahtani, Shammari, Dosari, Ghamdi, Zahrani, Mutairi, Jabri, Najdi, Hakami, Azmi, Kindi, Baghdadi, Maliki, Sharif, Farsi, Suwaidi, Mansouri, Nuaimi</Suffixes>
+		</Compound>
+	</Culture>
+	<Culture Name="Persian" Weight="3">
+		<Given Gender="M">Dariush, Kian, Arash, Babak, Farhad, Kaveh, Navid, Ramin, Reza, Behnam, Omid, Payam, Sina, Kourosh, Arman, Bijan, Siavash, Shahin, Pouya, Mehran</Given>
+		<Given Gender="F">Shirin, Parisa, Soraya, Yasaman, Roya, Mina, Nasrin, Azadeh, Mahsa, Golnaz, Setareh, Negin, Sahar, Taraneh, Donya, Niloufar, Shadi, Ladan, Pegah, Anahita</Given>
+		<Compound Weight="1">
+			<Roots>Karim, Rahim, Ahmad, Hossein, Mohammad, Jafar, Sadegh, Amir, Nasir, Tehran, Shiraz, Tabriz, Esfahan, Kazem, Rostam, Mousav, Hashem, Akbar, Jalal, Kamal, Bahram, Farah, Shams, Rezai, Najaf, Mirza, Ghaffar, Soltan, Yazd, Golest</Roots>
+			<Suffixes>i, zadeh, pour, nejad, ian, ifar, irad</Suffixes>
+		</Compound>
+		<Forbid RootEnds="i" SuffixStarts="i" />
+		<Forbid Roots="Tehran,Shiraz,Tabriz,Esfahan,Yazd" Suffixes="zadeh,pour,nejad,ifar,irad" />
+	</Culture>
+	<Culture Name="Turkish" Weight="3">
+		<Given Gender="M">Emre, Burak, Can, Mert, Kerem, Deniz, Ahmet, Mehmet, Omer, Arda, Berk, Cem, Efe, Emir, Eren, Hakan, Kaan, Onur, Ozan, Serkan, Tolga, Umut, Volkan, Baris, Selim, Tuna, Alp, Doruk, Yigit, Koray</Given>
+		<Given Gender="F">Elif, Zeynep, Ayse, Ece, Selin, Defne, Ebru, Merve, Buse, Asli, Derya, Gizem, Irem, Melis, Nazli, Pinar, Seda, Sibel, Tugba, Yagmur, Esra, Dilara, Cansu, Beren, Ada, Ela, Nisa, Duru, Hande, Ipek</Given>
+		<Surnames Weight="2">Yilmaz, Kaya, Demir, Sahin, Celik, Yildiz, Yildirim, Ozturk, Aydin, Ozdemir, Arslan, Dogan, Kilic, Aslan, Cetin, Kara, Koc, Kurt, Ozkan, Simsek, Polat, Korkmaz, Erdem, Tekin, Unal, Aksoy, Bulut, Guler, Keskin, Turan, Yavuz, Tas, Ekinci, Sonmez, Uysal</Surnames>
+		<Compound Weight="2">
+			<Roots>Ak, Kara, Ay, Gok, Oz, Tas, Er, Bas, Tan, Kurt, Demir, Kaya, Dag, Sen, Ata, Yuce, Bal, Uz, Kil, Gul, Tok, Sari, Bozk, Kocak</Roots>
+			<Suffixes>han, tas, soy, demir, kaya, oglu, er, can, dag, gul, ay, yurt, alp, kurt, turk, man, dogan, ci, su, oz, tekin, el</Suffixes>
+		</Compound>
+		<Forbid Roots="Bozk,Kocak" Suffixes="han,ay,er,el,oz,su,ci" />
+		<Forbid RootEnds="a,i,u,e,o,y" Suffixes="ay,er,el,oz" />
+	</Culture>
+	<Culture Name="Nigerian" Weight="3">
+		<Given Gender="M">Tunde, Kunle, Femi, Segun, Chidi, Emeka, Obinna, Ifeanyi, Chinedu, Olumide, Babajide, Seyi, Dayo, Ayo, Tobi, Uche, Nnamdi, Kelechi, Ikenna, Tochukwu</Given>
+		<Given Gender="F">Ngozi, Chioma, Adaeze, Folake, Yetunde, Funmi, Bisola, Kemi, Ronke, Temi, Nneka, Ifeoma, Chiamaka, Titi, Adaora, Amaka, Ebele, Omolara, Simisola, Zainab</Given>
+		<Compound Weight="2">
+			<Roots>Ade, Ola, Olu, Ayo, Oye, Ogun, Fola, Akin, Oke</Roots>
+			<Suffixes>yemi, bayo, wale, tunde, kunle, dele, sola, dipo, kanmi, jide, femi, dayo, seun, lade, gbade, niyi, toye, sanya</Suffixes>
+		</Compound>
+		<Surnames Weight="2">Okonkwo, Nwosu, Eze, Obi, Chukwu, Okafor, Okeke, Nwachukwu, Onyeka, Okoro, Ibe, Uzor, Agu, Okoye, Nwankwo, Obiora, Onuoha, Anyanwu, Iwu, Njoku, Ogbu, Okpara, Udeh, Ugwu, Adeleke, Balogun, Bello, Ogunleye, Afolabi, Oyelaran</Surnames>
+	</Culture>
+	<Culture Name="Ghanaian" Weight="1.5">
+		<Given Gender="M">Kwame, Kofi, Kwesi, Yaw, Kojo, Kwabena, Kwaku, Kobina, Nana, Fiifi, Ekow, Kwadwo</Given>
+		<Given Gender="F">Ama, Akosua, Abena, Efua, Adwoa, Esi, Afua, Akua, Yaa, Adjoa, Ekua, Abla</Given>
+		<Surnames Weight="1">Mensah, Boateng, Owusu, Asante, Osei, Appiah, Agyeman, Ofori, Amoah, Darko, Bonsu, Adjei, Asamoah, Opoku, Frimpong, Gyamfi, Kyei, Sarpong, Yeboah, Acheampong, Addo, Antwi, Danso, Donkor, Ampofo, Ansah, Badu, Quaye, Tetteh, Quartey</Surnames>
+	</Culture>
+	<Culture Name="Sahel" Weight="1.5">
+		<Given Gender="M">Moussa, Ousmane, Mamadou, Ibrahima, Souleymane, Amadou, Cheikh, Lamine, Idrissa, Modou, Abdoulaye, Alioune, Boubacar, Samba, Seydou, Babacar</Given>
+		<Given Gender="F">Aminata, Fatou, Awa, Mariama, Aissatou, Khadija, Coumba, Ndeye, Rokhaya, Astou, Binta, Oumou, Kadiatou, Djeneba, Mame, Adama</Given>
+		<Surnames Weight="1">Diallo, Diop, Ndiaye, Sow, Ba, Fall, Faye, Gueye, Sy, Toure, Traore, Keita, Coulibaly, Konate, Diarra, Sissoko, Camara, Cisse, Sarr, Mbaye, Seck, Dieng, Kane, Balde, Barry, Bah, Sylla, Kouyate, Dembele, Doumbia</Surnames>
+	</Culture>
+	<Culture Name="EastAfrican" Weight="2">
+		<Given Gender="M">Baraka, Juma, Jabari, Omari, Amani, Kibet, Kiprono, Mosi, Zuberi, Hamisi, Rashidi, Daudi, Musa, Kevin, Brian, Dennis, Collins, Tumaini, Kamau, Otieno</Given>
+		<Given Gender="F">Zawadi, Imani, Nia, Wanjiru, Njeri, Wambui, Achieng, Akinyi, Atieno, Chebet, Neema, Rehema, Subira, Halima, Faith, Mercy, Joy, Nyambura, Wairimu, Makena</Given>
+		<Surnames Weight="1">Otieno, Kamau, Mwangi, Njoroge, Ochieng, Odhiambo, Kiprop, Kimani, Mutua, Wafula, Wekesa, Onyango, Owino, Kariuki, Githinji, Macharia, Kiprotich, Rotich, Langat, Mbugua, Njenga, Massawe, Mushi, Mrema, Swai, Lyimo, Kimaro, Mutai, Korir, Chege</Surnames>
+	</Culture>
+	<Culture Name="Ethiopian" Weight="1">
+		<Given Gender="M">Abebe, Dawit, Tesfaye, Bekele, Girma, Haile, Yonas, Mesfin, Tewodros, Kidus, Biruk, Nahom, Eyob, Solomon, Henok</Given>
+		<Given Gender="F">Selam, Meron, Hanna, Tigist, Hiwot, Betelhem, Rahel, Saba, Liya, Mahlet, Tsion, Eden, Feven, Selamawit, Almaz</Given>
+		<Surnames Weight="1">Tesfaye, Bekele, Haile, Girma, Alemu, Tadesse, Abebe, Worku, Desta, Kebede, Mulugeta, Getachew, Assefa, Wolde, Tefera, Demissie, Gebre, Negash, Yohannes, Mekonnen, Tsegaye, Berhane, Hailu, Mengesha, Asfaw</Surnames>
+	</Culture>
+</Names>

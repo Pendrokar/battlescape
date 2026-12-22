@@ -10,8 +10,9 @@
                 <CollisionFile>$Dev/Ships/SFC-Cruiser/Debris/51984de1.insm</CollisionFile>
 				<CollisionScale>1</CollisionScale>
                 <Collisions>true</Collisions>
-                <Bounce>0.25</Bounce>
-                <Friction>0.01</Friction>
+                <Bounce>0.1</Bounce>
+                <Friction>0.8</Friction>
+                <BounceVel>0.0005</BounceVel>
             </PhysicsBody>
 			<Module>
 		        <Class>Indestructible</Class>
@@ -25,8 +26,9 @@
                 <CollisionFile>$Dev/Ships/SFC-Cruiser/Debris/51984de1.insm</CollisionFile>
 				<CollisionScale>1</CollisionScale>
                 <Collisions>true</Collisions>
-                <Bounce>0.25</Bounce>
-                <Friction>0.01</Friction>
+                <Bounce>0.1</Bounce>
+                <Friction>0.8</Friction>
+                <BounceVel>0.0005</BounceVel>
             </PhysicsBody>
 			<Module>
 		        <Class>Indestructible</Class>

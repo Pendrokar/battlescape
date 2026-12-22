@@ -19,6 +19,7 @@
 				<Name>Omni001</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>6000000</Lumens>
+				<SourceRadius>0.00135</SourceRadius>
 				<position x="0.041430011391639709473" y="-0.018838208168745040894" z="0.25636887550354003906" Type="3dsMax"/>
 				<Cutoff>2048</Cutoff>
 			</Light>
@@ -27,6 +28,7 @@
 				<Name>Omni002</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>6000000</Lumens>
+				<SourceRadius>0.00135</SourceRadius>
 				<position x="0.041430011391639709473" y="0.019904991611838340759" z="0.25637280941009521484" Type="3dsMax"/>
 				<Cutoff>2048</Cutoff>
 			</Light>
@@ -35,6 +37,7 @@
 				<Name>Omni003</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>6000000</Lumens>
+				<SourceRadius>0.00135</SourceRadius>
 				<position x="0.089152500033378601074" y="0.019904991611838340759" z="0.25634995102882385254" Type="3dsMax"/>
 				<Cutoff>2048</Cutoff>
 			</Light>
@@ -43,6 +46,7 @@
 				<Name>Omni004</Name>
 				<Color X="0.996079" Y="0.764706" Z="0.686275" />
 				<Lumens>6000000</Lumens>
+				<SourceRadius>0.00135</SourceRadius>
 				<position x="0.089152500033378601074" y="-0.01883820071816444397" z="0.25641655921936035156" Type="3dsMax"/>
 				<Cutoff>2048</Cutoff>
 			</Light>
@@ -51,6 +55,7 @@
 				<Name>Omni005</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<position x="-0.059435237199068069458" y="0.17556200921535491943" z="0.25591433048248291016" Type="3dsMax"/>
 				<Cutoff>2048</Cutoff>
 			</Light>
@@ -59,6 +64,7 @@
 				<Name>Omni006</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>100000000</Lumens>
+				<SourceRadius>0.00551</SourceRadius>
 				<position x="0.060962978750467300415" y="0.17556200921535491943" z="0.25591433048248291016" Type="3dsMax"/>
 				<Cutoff>2048</Cutoff>
 			</Light>
@@ -67,6 +73,7 @@
 				<Name>Spot001</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.003896</SourceRadius>
 				<Innercone>20.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.0040103644132614135742" y="-0.060752909630537033081" z="0.12648572027683258057" Type="3dsMax"/>
@@ -79,6 +86,7 @@
 				<Name>Spot002</Name>
 				<Color X="0.996079" Y="0.941177" Z="0.72549" />
 				<Lumens>50000000</Lumens>
+				<SourceRadius>0.003896</SourceRadius>
 				<Innercone>20.0</Innercone>
 				<Outercone>45.0</Outercone>
 				<position x="-0.0040103551000356674194" y="0.11542442440986633301" z="0.12648573517799377441" Type="3dsMax"/>
@@ -94,7 +102,10 @@
 				<MapToPlanet>true</MapToPlanet>
 				<SpawnNameTag>HUD_Hangar</SpawnNameTag>
 				<SpawnNamePos X="0" Y="0.21" Z="0.2" />
-				<Name>UI_Module_LargeHangar</Name>
+				<Name>UI_Module_SmallHangar</Name>
+				<IconName>SI_Wrench</IconName>
+				<IconOffset X="0" Y="0.21" Z="0" />
+				<IconSize>8.0</IconSize>
 				<MarkerMesh>Structures/LandingMarkers/SM_FactoryHangar</MarkerMesh>
 			    <Spawn>
 					<Type>Fighter</Type>

@@ -52,6 +52,9 @@
 			<ServerModule>
 				<CreditsReward>20</CreditsReward>
 				<OnDestroyedPopupText>Server_Destroyed_Module_DefenseTower_Text_Self</OnDestroyedPopupText>
+				<DeathEffectName>ModuleDeathDefenseTowerSmall</DeathEffectName>
+				<DeathEffectScale>2.0</DeathEffectScale>
+				<DeathEffectOffset X="0" Y="0.01" Z="0" />
 			</ServerModule>
 		</TransformNode>
 	</Condition>

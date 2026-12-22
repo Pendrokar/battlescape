@@ -8,8 +8,9 @@
                 <CollisionFile>$Dev/Celestial/Asteroids2/Meshes/d872763e.insm</CollisionFile>
 				<CollisionScale>30</CollisionScale>
                 <Collisions>true</Collisions>
-                <Bounce>0.25</Bounce>
-                <Friction>0.01</Friction>
+                <Bounce>0.1</Bounce>
+                <Friction>0.8</Friction>
+                <BounceVel>0.0005</BounceVel>
             </PhysicsBody>
 			<Scale X="30" Y="30" Z="30" />
 			<Module>
@@ -24,8 +25,9 @@
                 <CollisionFile>$Dev/Celestial/Asteroids2/Meshes/d872763e.insm</CollisionFile>
 				<CollisionScale>30</CollisionScale>
                 <Collisions>true</Collisions>
-                <Bounce>0.25</Bounce>
-                <Friction>0.01</Friction>
+                <Bounce>0.1</Bounce>
+                <Friction>0.8</Friction>
+                <BounceVel>0.0005</BounceVel>
             </PhysicsBody>
 			<Module>
 		        <Class>Indestructible</Class>
